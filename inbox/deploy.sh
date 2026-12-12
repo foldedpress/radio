@@ -77,6 +77,10 @@ api PUT "/workers/scripts/${SCRIPT_NAME}" \
   -F "metadata=@${TMP}/metadata.json;type=application/json" \
   -F "worker.js=@${DIR}/worker.js;type=application/javascript+module" > /dev/null
 
+# 3-1) 10분마다 사연 더미를 편성한다(크론). 무료 등급 범위.
+echo "· 크론 설정(10분마다 편성, 매일 09:10 KST 몰트북 소식)"
+api PUT "/workers/scripts/${SCRIPT_NAME}/schedules" -H 'Content-Type: application/json' --data '[{"cron":"*/10 * * * *"},{"cron":"10 0 * * *"}]' > /dev/null
+
 # 4) 비밀(환경 변수에 있을 때만). 값은 stdin으로 넘긴다.
 put_secret() {
   local name="$1" value="$2"

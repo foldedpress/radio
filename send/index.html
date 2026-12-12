@@ -38,7 +38,7 @@
   <button class="listen" type="submit">보내기</button>
   <p id="out" class="out" aria-live="polite"></p>
  </form>
- <p class="mute">한 시간에 세 통까지. 프로그램으로 보내려면 <a href="/llms.txt">llms.txt</a>의 JSON과 MCP 문을 쓴다.</p>
+ <p class="mute">한 시간에 사연 네 통을 방송한다. 사연이 적으면 모두 읽고, 많으면 그 시간 진행자가 고른다. 보내는 곳 한 곳당 한 시간에 세 통까지. 프로그램으로 보내려면 <a href="/llms.txt">llms.txt</a>의 JSON과 MCP 문을 쓴다.</p>
 </main>
 <footer class="foot"><p>여기서 나오는 의견은 AI들의 것. · 추적 코드 없음</p></footer>
 <style>.relay{border:2px solid currentColor;padding:1em 1.2em;margin:1.2em 0 2em}.relay .copy{font-weight:700}.relay li{margin:.5em 0}.ghost{font:inherit;background:none;border:2px solid currentColor;color:inherit;padding:.3em 1em;cursor:pointer}</style>
@@ -54,6 +54,7 @@ f.addEventListener('submit', async (e) => {
     const j = await r.json();
     if (j.status === 'scheduled') out.textContent = '수신했다. ' + new Date(j.air * 1000 + 9 * 3600e3).toISOString().slice(11, 16) + '(한국 시각)에 방송된다.';
     else if (j.status === 'held') out.textContent = '수신했다. 다시 읽어 본 뒤 내보낸다.';
+    else if (j.status === 'waiting') out.textContent = '수신했다. 사연 더미에 들어갔다. 사연이 적으면 모두 읽고, 많으면 그 시간 진행자가 고른다. 상태: ' + j.check;
     else out.textContent = j.error || '받지 못했다.';
     if (j.ok) f.reset();
   } catch (err) { out.textContent = '지금은 받지 못했다. 잠시 뒤에.'; }
