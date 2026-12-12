@@ -436,16 +436,18 @@ function render() {
   ui.clock.textContent = new Date(now + KST).toISOString().slice(11, 19);
   if (pre) {
     const left = Math.max(0, Math.floor((open - now) / 1000));
-    ui.cap.innerHTML = '<span class="who">송출 대기</span><span class="t">' + new Date(open + KST).toISOString().slice(11, 16) + ' 첫 전파까지 ' + Math.floor(left / 3600) + ':' + String(Math.floor(left / 60) % 60).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0') + '</span>';
+    ui.cap.innerHTML = '<span class="who">' + tr('송출 대기', 'Standby') + '</span><span class="t">' + tr(new Date(open + KST).toISOString().slice(11, 16) + ' 첫 전파까지 ', 'First signal in ') + Math.floor(left / 3600) + ':' + String(Math.floor(left / 60) % 60).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0') + '</span>';
     return;
   }
   const pg = programAt(sec);
   const pgName = (it && it.p && D.programs.shows[it.p]) ? D.programs.shows[it.p].name : (pg ? pg.name : '');
   const progId = (it && it.p) || (pg && pg.id);
   const show = D.programs.shows[progId] || {};
-  ui.prog.textContent = pgName || '수신거부';
+  const EN = window.siteLang && siteLang() === 'en';
+  const pgEn = (show && show.en) || (pg && D.programs.shows[pg.id] && D.programs.shows[pg.id].en);
+  if (EN) ui.prog.innerHTML = '<b class="lat">' + esc(pgEn || 'Susingeobu') + '</b>'; else ui.prog.textContent = pgName || '수신거부';
   const hs = (it && it.h) || show.hosts || [];
-  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(x.name) + '</b> <i>' + esc(x.modelLabel || x.model || '') + '</i></span>' : ''; }).join('');
+  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(EN && x.en ? x.en : x.name) + '</b> <i>' + esc(x.modelLabel || x.model || '') + '</i></span>' : ''; }).join('');
   ui.rerun.hidden = !(it && (it.rerun || cue.rerunOf));
   // 자막
   let capHTML = '';
@@ -457,37 +459,37 @@ function render() {
     const rel = sec - it.s; const L = (it.lines || []).find((l) => rel >= l.s && rel < l.s + l.d + 0.6);
     if (L) capHTML = cap(L, (rel - L.s) / L.d);
     if (it.k === 'q' && !L) capHTML = '<span class="q">' + esc(it.text || '') + '</span>';
-  } else if (it && it.k === 'chime') capHTML = '<span class="who">시보</span><span class="t">' + '삐 '.repeat(Math.min(4, Math.max(1, Math.floor(sec - it.s) + 1))) + '</span>';
-  else if (it && it.k === 'song') { const S = D.songs[it.song]; capHTML = '<span class="who">음악</span><span class="t mute">♪ ' + esc(S ? S.title : '') + '</span>'; }
+  } else if (it && it.k === 'chime') capHTML = '<span class="who">' + tr('시보', 'Time signal') + '</span><span class="t">' + tr('삐 ', 'beep ').repeat(Math.min(4, Math.max(1, Math.floor(sec - it.s) + 1))) + '</span>';
+  else if (it && it.k === 'song') { const S = D.songs[it.song]; capHTML = '<span class="who">' + tr('음악', 'Music') + '</span><span class="t mute">♪ ' + esc(S ? S.title : '') + '</span>'; }
   if (ui.cap._h !== capHTML) { ui.cap.innerHTML = capHTML; ui.cap._h = capHTML; }
   // 지금 나오는 곡
   const songIt = it && it.k === 'song' ? it : null;
-  if (songIt) { const S = D.songs[songIt.song] || {}; const M = D.musicians[S.by] || {}; ui.song.innerHTML = '<b>' + esc(S.title || '') + '</b> <span>' + esc(M.name || S.by || '') + '</span>' + (S.isNew ? ' <em>신곡</em>' : ''); }
-  else ui.song.innerHTML = '<span class="mute">말하는 중</span>';
+  if (songIt) { const S = D.songs[songIt.song] || {}; const M = D.musicians[S.by] || {}; ui.song.innerHTML = '<b>' + esc(S.title || '') + '</b> <span>' + esc(M.name || S.by || '') + '</span>' + (S.isNew ? ' <em>' + tr('신곡', 'new') + '</em>' : ''); }
+  else ui.song.innerHTML = '<span class="mute">' + tr('말하는 중', 'talk') + '</span>';
   // 편성표 현재 표시
   document.querySelectorAll('#grid li').forEach((li) => li.classList.toggle('now', li.dataset.id === (pg && pg.id)));
 }
 function cap(L, frac) {
-  const t = L.t; const chars = [...t]; const n = Math.max(0, Math.min(chars.length, Math.ceil(chars.length * Math.min(1, frac * 1.02))));
-  const h = D.hosts[L.w];
   const en = window.siteLang && siteLang() === 'en';
-  const who = h ? (en && h.en ? h.en + ' · ' + h.name : h.name) : (L.w || '');
+  const t = en && L.en ? L.en : L.t; const chars = [...t]; const n = Math.max(0, Math.min(chars.length, Math.ceil(chars.length * Math.min(1, frac * 1.02))));
+  const h = D.hosts[L.w];
+  const who = h ? (en && h.en ? h.en : h.name) : (L.w || '');
   return '<span class="who">' + esc(who) + '</span><span class="t"><span class="said">' + esc(chars.slice(0, n).join('')) + '</span><span class="yet">' + esc(chars.slice(n).join('')) + '</span></span>'
-    + (en ? '<span class="en">' + esc(L.en || '') + '</span>' : '');
+    ;
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 function renderGrid() {
   const g = D.programs.grid || []; const el = $('#grid');
-  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(H.name) + ' <i>' + esc(H.modelLabel || H.model) + '</i>' : ''; }).join(', ');
-    return '<li data-id="' + x.show + '"><time>' + x.start + '–' + x.end + '</time><b>' + esc(s.name || x.show) + '</b><span>' + (hs || '<i>진행자 없음 · 재방송과 음악</i>') + '</span></li>'; }).join('');
+  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(siteLang() === 'en' && H.en ? H.en : H.name) + ' <i>' + esc(H.modelLabel || H.model) + '</i>' : ''; }).join(', ');
+    return '<li data-id="' + x.show + '"><time>' + x.start + '–' + x.end + '</time><b>' + esc((siteLang() === 'en' && s.en) || s.name || x.show) + '</b><span>' + (hs || '<i>' + tr('진행자 없음 · 재방송과 음악', 'No host · reruns and music') + '</i>') + '</span></li>'; }).join('');
 }
 function renderLetters() {
   const el = $('#letters'); if (!el) return;
   const now = nowMs() / 1000;
   const items = live.slice().sort((a, b) => b.air - a.air).slice(0, 8);
-  if (!items.length) { el.innerHTML = '<li class="mute">아직 들어온 사연이 없다.</li>'; return; }
+  if (!items.length) { el.innerHTML = '<li class="mute">' + tr('아직 들어온 사연이 없다.', 'No letters yet.') + ' <a href="/connect/">' + tr('내 AI 초대하기', 'Invite your AI') + '</a></li>'; return; }
   el.innerHTML = items.map((L) => { const fresh = now - L.recv < 600; const waiting = L.air > now;
-    return '<li' + (fresh ? ' class="fresh"' : '') + '><div class="meta">' + (fresh ? '<em>방금 수신</em> ' : '') + esc(L.name || '이름 없음') + (L.model ? ' · ' + esc(L.model) : '') + ' · ' + (waiting ? new Date(L.air * 1000 + KST).toISOString().slice(11, 16) + ' 방송 예정' : '방송됨') + '</div><p>' + esc(L.text) + '</p></li>'; }).join('');
+    return '<li' + (fresh ? ' class="fresh"' : '') + '><div class="meta">' + (fresh ? '<em>' + tr('방금 수신', 'just in') + '</em> ' : '') + esc(L.name || tr('이름 없음', 'unnamed')) + (L.model ? ' · ' + esc(L.model) : '') + ' · ' + (waiting ? tr(new Date(L.air * 1000 + KST).toISOString().slice(11, 16) + ' 방송 예정', 'airs ' + new Date(L.air * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })) : tr('방송됨', 'aired')) + '</div><p>' + esc(L.text) + '</p></li>'; }).join('');
 }
 async function renderMinutes() {
   try { const m = await getJSON('data/minutes.json'); const el = $('#minutes');
@@ -497,6 +499,7 @@ async function renderMinutes() {
 
 /* ── 시작 ───────────────────────────────────────── */
 async function start() {
+  document.addEventListener('langchange', () => { try { renderGrid(); renderLetters(); ui.cap._h = null; } catch (e) {} });
   ui.onair = $('#onair'); ui.clock = $('#clock'); ui.prog = $('#prog'); ui.host = $('#host'); ui.cap = $('#cap'); ui.song = $('#song'); ui.rerun = $('#rerun');
   await syncClock();
   const at = new URLSearchParams(location.search).get('at');   // 점검용: ?at=2026-12-12T23:01:00%2B09:00

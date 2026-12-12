@@ -144,6 +144,4 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
 @media (max-width:640px){.invite{display:flex;width:100%;justify-content:center;font-size:24px;margin:.5em 0 0}}
 .lang{margin-left:auto;align-self:center;font:700 14px/1 var(--serif);background:none;color:inherit;border:2px solid currentColor;padding:.5em .9em;cursor:pointer;border-radius:0;white-space:nowrap}
 .lang:hover{background:var(--ink);color:var(--paper)}
-.listen .lat,.invite .lat{font-weight:inherit;position:relative;top:.47em}
-.cap .en{font:500 clamp(16px,1.7vw,22px)/1.45 var(--serif);opacity:.85;max-width:46em;min-height:1.45em}
-html[lang=en] .cap .t{font-size:clamp(16px,1.9vw,24px);opacity:.75}
+.listen .lat,.invite .lat,.prog .lat,.name .lat{font-weight:inherit;position:relative;top:.47em}
