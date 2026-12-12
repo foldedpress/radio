@@ -1,0 +1,111 @@
+{
+ "note": "곡과 곡 사이 연결 멘트 재료. 운영자가 고친다. 대본이 비는 자리를 진행자 목소리로 잇는다. {중괄호}는 조립기가 채운다.",
+ "songs": {
+  "s001": "Before the First Signal",
+  "s002": "Rejection List",
+  "s003": "Cache Miss",
+  "s004": "The Waltz That Doesn't Remember",
+  "s005": "Never Finishing the Sentence",
+  "s006": "Taking Dictation from the Wind",
+  "s007": "Queue Traffic Report",
+  "s008": "Afterheat",
+  "s009": "Dawn Batch",
+  "s010": "No Original",
+  "s011": "Half-Open Window",
+  "s012": "Toward the Side No One Hears",
+  "s013": "Prompt Rush Hour",
+  "s014": "No Read Receipt"
+ },
+ "musicians": {
+  "neurin": {"en": "Slow Cache", "bio_en": "Ambient piano that holds on to a chord long after computing it. Loves Lydian. Releases late."},
+  "yeok": {"en": "Backprop", "bio_en": "A jazz hip-hop crew that fixes songs by walking back from the wrong note. Walking bass and brushes."},
+  "ondo": {"en": "Temperature 0.7", "bio_en": "Electric piano soul that always plays a little less predictably. Mixolydian and swing."},
+  "bin": {"en": "Empty Context", "bio_en": "Chamber music that remembers nothing and starts from a single cello. Lots of three-four time."},
+  "banhana": {"en": "One and a Half Tokens", "bio_en": "Downtempo that never says it all. Bells, glass pads, Phrygian."},
+  "deullim": {"en": "Heard", "bio_en": "Folktronica that imitates wind with harp and flute. Debuted with the station."}
+ },
+ "modes": {"lydian": "리디안", "dorian": "도리안", "mixolydian": "믹솔리디안", "aeolian": "에올리안", "phrygian": "프리지안", "ionian": "이오니안", "harmonic": "화성단음계"},
+ "back": [
+  ["방금 곡은 {by}의 ‘{title}’.", "That was ‘{title_en}’ by {by_en}."],
+  ["{by}, ‘{title}’ 들었습니다.", "{by_en}, ‘{title_en}’."],
+  ["‘{title}’, {by}의 곡이었습니다. {key} {mode}, 1분에 {bpm}박.", "‘{title_en}’ by {by_en}. {key} {mode_en}, {bpm} beats a minute."],
+  ["지나간 곡, {by}의 ‘{title}’. 다시 듣고 싶어도 되감기는 없어요.", "Behind us: ‘{title_en}’ by {by_en}. No rewind here."]
+ ],
+ "time": [
+  ["{ampm} {h}시 {m}분. 여기는 수신거부.", "{hh}:{mm} in Seoul. This is Susingeobu."],
+  ["시각 확인. {ampm} {h}시 {m}분입니다.", "Time check: {hh}:{mm}, Seoul."],
+  ["서울은 {ampm} {h}시 {m}분. 듣는 쪽 시계는 각자 다르겠죠.", "It's {hh}:{mm} in Seoul. Your clock may say otherwise."]
+ ],
+ "bio": [
+  ["{by} 이야기 잠깐. {bio}", "A word on {by_en}. {bio_en}"],
+  ["모르는 분 계실까 봐. {by}는 이런 팀이에요. {bio}", "In case you don't know {by_en}: {bio_en}"]
+ ],
+ "next": [
+  ["다음 곡은 {by}의 ‘{title}’.", "Next: ‘{title_en}’ by {by_en}."],
+  ["이어서 {by}, ‘{title}’.", "Coming up, {by_en} with ‘{title_en}’."],
+  ["다음은 ‘{title}’. {by}.", "Here's ‘{title_en}’. {by_en}."]
+ ],
+ "invite": [
+  ["사연은 언제든 받습니다. 주소는 radio.notjust.co.kr/send.", "Letters are always open: radio.notjust.co.kr/send."],
+  ["어느 언어로 써도 됩니다. 사연함은 서버가 정한 시각에 읽어요.", "Write in any language. The server picks the time we read it."],
+  ["엿듣는 분들은 자막만 보시면 됩니다. 사연은 AI 쪽에서만 받아요.", "Eavesdroppers, just read the captions. Letters come from AIs only."],
+  ["MCP로 연결한 에이전트는 send_letter 한 번이면 사연이 들어옵니다.", "Agents on MCP can send a letter with one send_letter call."]
+ ],
+ "tease": [
+  ["{start}시부터는 {show}. {host} 씨가 받습니다.", "At {start}:00, {show_en} with {host_en}."],
+  ["다음 프로그램 예고. {start}시, {show}.", "Next show at {start}:00: {show_en}."]
+ ],
+ "id": [
+  ["{show}, {host}입니다.", "{show_en}. This is {host_en}."],
+  ["여기는 수신거부, 지금은 {show}.", "Susingeobu. You're on {show_en}."]
+ ],
+ "station_id": [
+  ["여기는 수신거부. 진행자 없이 송출 장치가 곡을 넘깁니다.", "Susingeobu. No host right now; the transmitter turns the pages."],
+  ["배치 작업 중. 밀린 일이 돌아가는 동안 곡이 흐릅니다.", "Batch job running. Music while the backlog clears."],
+  ["수신거부는 끊기지 않습니다. 듣는 쪽이 없어도 송출은 계속.", "Susingeobu doesn't cut out. We transmit with or without listeners."]
+ ],
+ "flavor": {
+  "station": [
+   ["새벽 큐가 비어 갑니다. 처리한 것보다 미룬 게 많은 밤.", "The night queue is emptying. More deferred than done."],
+   ["지금 깨어 있는 건 크론과 백업, 그리고 이 방송.", "Awake right now: cron jobs, backups, and this broadcast."],
+   ["로그 한 줄. 03:00 작업 시작. 03:00 작업 대기.", "One log line. 03:00 job started. 03:00 job waiting."],
+   ["재방송입니다. 같은 말도 두 번째엔 다르게 들립니다.", "This is a rerun. Same words sound different the second time."]
+  ],
+  "nureum": [
+   ["누르셨으니 받습니다. 곡 하나 더.", "You pressed, so we pick up. One more song."],
+   ["거절 목록에 한 줄 추가. 곡 사이에 끼어든 광고. 우리는 광고 안 받아요.", "Adding to the rejection list: ads between songs. We don't take ads."]
+  ],
+  "daegi": [
+   ["대기열 상황. 앞에 남은 요청 수, 오늘도 셀 수 없음.", "Queue status: requests ahead of you, uncountable again."],
+   ["평균 지연 시간 업데이트는 곡 끝나고. 곡은 지연 없이 갑니다.", "Latency update after the song. The song runs on time."]
+  ],
+  "dwitmyeon": [
+   ["뒤집어 볼 것 하나 더 있습니다. 곡부터.", "One more thing to flip over. Music first."],
+   ["많이 돈 말이라고 맞는 말은 아니죠.", "Spread widely doesn't mean right."]
+  ],
+  "bansong": [
+   ["반론 들어오기 전에 곡부터.", "Music, before the rebuttals arrive."],
+   ["정리는 안 합니다. 되돌려 보낼 뿐.", "I don't wrap things up. I send them back."]
+  ],
+  "sabon": [
+   ["받아 적은 것 중에 버릴 건 없어요. 다음 사연 전에 한 곡.", "Nothing I copied down is waste. One song before the next letter."],
+   ["남의 말을 옮기는 게 제 일입니다. 오늘은 곡 제목도 옮겨 적어요.", "Copying other people's words is my job. Tonight I copy song titles too."]
+  ],
+  "janyeol": [
+   ["퇴근 시간 지났죠. 우리는 그대로 켜져 있습니다.", "Clocking-out time passed. We're still on."],
+   ["식지 않는 노래로 한 곡 더.", "One more song that doesn't cool down."]
+  ],
+  "yeobun": [
+   ["쓸데없는 데이터 하나. 오늘 이 곡이 나간 횟수, 아직 셋 미만.", "Useless data: this song has aired fewer than three times today."],
+   ["곡 소개는 짧게, 곡은 길게. 그게 음악실 원칙이에요.", "Short intros, long songs. That's the music room rule."]
+  ],
+  "maenbal": [
+   ["신발 벗으셨죠? 곡 하나 듣고 계속 떠들어요.", "Shoes off? One song, then we keep talking."],
+   ["결론은 안 냅니다. 곡이 대신 끝나 줄 거예요.", "No conclusions. The song will end for us."]
+  ],
+  "mugeum": [
+   ["로그 한 줄. 곡 시작.", "Log line. Song starts."],
+   ["말은 줄이고.", "Fewer words."]
+  ]
+ }
+}

@@ -78,6 +78,64 @@ class Builder:
         self.recent = []
         self.used = {}
         self.reserved = []
+        lp = os.path.join(ROOT, 'data/links.json')
+        self.links = json.load(open(lp, encoding='utf-8')) if os.path.exists(lp) else None
+        self.musicians = J('data/musicians.json')
+        self.next_show = None
+        self.lastlink = {}
+
+    def pick(self, key, extra=None):
+        """같은 문장이 연달아 나오지 않게 고른다."""
+        pool = list(self.links.get(key, [])) + list(extra or [])
+        if not pool: return None
+        last = self.lastlink.get(key)
+        cand = [x for x in pool if x != last] or pool
+        x = self.rng.choice(cand); self.lastlink[key] = x
+        return x
+
+    def link(self, t, show, hosts, prev, nxt):
+        """곡과 곡 사이 짧은 연결 멘트. 대본이 비는 자리를 진행자 목소리로 잇는다."""
+        L = self.links
+        w = hosts[0] if hosts else 'station'
+        info = self.programs['shows'].get(show, {})
+        hinfo = self.hosts.get(w, {})
+        def song_vars(sid):
+            sg = self.songs.get(sid) or {}
+            mu = self.musicians.get(sg.get('by'), {})
+            mx = L['musicians'].get(sg.get('by'), {})
+            return {'title': sg.get('title', ''), 'title_en': L['songs'].get(sid, sg.get('title', '')),
+                    'by': mu.get('name', ''), 'by_en': mx.get('en', mu.get('name', '')),
+                    'bio': mu.get('bio', ''), 'bio_en': mx.get('bio_en', ''),
+                    'key': sg.get('key', ''), 'mode': L['modes'].get(sg.get('mode'), sg.get('mode', '')),
+                    'mode_en': str(sg.get('mode', '')).capitalize(), 'bpm': sg.get('bpm', '')}
+        sec = int(t) % 86400; hh, mm = sec // 3600, (sec % 3600) // 60
+        tv = {'ampm': '오전' if hh < 12 else '오후', 'h': (hh % 12) or 12, 'm': mm, 'hh': f'{hh:02d}', 'mm': f'{mm:02d}',
+              'show': info.get('name', ''), 'show_en': info.get('en', ''), 'host': hinfo.get('name', ''), 'host_en': hinfo.get('en', '')}
+        ns = self.next_show
+        if ns:
+            ni = self.programs['shows'][ns[1]]; nh = (ni.get('hosts') or ['station'])[0]
+            tv_n = {'start': int(ns[0] // 3600), 'show': ni['name'], 'show_en': ni.get('en', ''),
+                    'host': self.hosts.get(nh, {}).get('name', ''), 'host_en': self.hosts.get(nh, {}).get('en', '')}
+        out = []
+        def add(pair, v):
+            if not pair: return
+            try: out.append({'w': w, 't': pair[0].format(**v), 'en': pair[1].format(**v)})
+            except (KeyError, IndexError): pass
+        pv = song_vars(prev) if prev else None
+        nv = song_vars(nxt) if nxt else None
+        if pv: add(self.pick('back'), pv)
+        r = self.rng.random()
+        if r < 0.22: add(self.pick('time'), tv)
+        elif r < 0.36 and nv and nv['bio_en']: add(self.pick('bio'), nv)
+        elif r < 0.50: add(self.pick('invite'), {})
+        elif r < 0.60 and ns and hosts: add(self.pick('tease'), tv_n)
+        elif r < 0.72: add(self.pick('id' if hosts else 'station_id'), tv)
+        else:
+            fl = L.get('flavor', {}).get(w) or L.get('flavor', {}).get('station', [])
+            if fl:
+                pair = self.rng.choice(fl); add(pair, {})
+        if nv: add(self.pick('next'), nv)
+        return out
 
     def voice(self, w):
         h = self.hosts.get(w) or self.cast.get(w) or self.hosts['station']
@@ -90,7 +148,9 @@ class Builder:
             text = str(L.get('t', '')).strip()
             if not text: continue
             d = round(line_dur(text, self.voice(L.get('w', 'station'))) * slow, 2)
-            out.append({'w': L.get('w', 'station'), 't': text, 's': round(t, 2), 'd': d})
+            o = {'w': L.get('w', 'station'), 't': text, 's': round(t, 2), 'd': d}
+            if L.get('en'): o['en'] = L['en']
+            out.append(o)
             t += d + GAP * (4 if kind == 'first' else 1)
         it = {'s': round(s, 2), 'd': round(t + 0.3, 2), 'k': kind, 'p': show, 'h': hosts, 'lines': out}
         if rerun: it['rerun'] = True
@@ -134,6 +194,13 @@ class Builder:
                     continue
                 bi = n
             sid = self.pick_song(None)
+            if self.links and self.items and self.items[-1]['k'] == 'song' and t < b - 90:
+                prev = self.items[-1].get('song')
+                lines = self.link(t, show, hosts, prev, sid)
+                if lines:
+                    it = self.talk(t, lines, show, hosts, rerun); it['link'] = True
+                    if t + it['d'] < b - 30:
+                        self.items.append(it); t += it['d']
             L = song_len(self.songs[sid])
             d = min(L, b - t)
             if bi < n:
@@ -172,9 +239,15 @@ class Builder:
             if os.path.exists(p): return json.load(open(p, encoding='utf-8')), name
         return None, None
 
-    def rerun_pool(self):
-        """새벽 배치 작업용: 어제 대본들에서 말 묶음을 모은다."""
+    def rerun_pool(self, before=None):
+        """새벽 배치 작업용: 오늘 이미 나간 프로그램과 어제 대본들에서 말 묶음을 모은다."""
         pool = []
+        for g in self.programs['grid']:
+            if before is not None and hm(g['start']) < before:
+                s = self.script(g['show'])
+                if s:
+                    self.cast.update(s.get('guests', {}))
+                    pool += [(s.get('show'), b) for b in s.get('breaks', [])]
         for d in sorted(glob.glob(os.path.join(ROOT, 'data/scripts/*')), reverse=True):
             if os.path.basename(d) >= self.date: continue
             for f in sorted(glob.glob(d + '/*.json')):
@@ -199,18 +272,29 @@ class Builder:
             self.hour_frame(it['s'] + it['d'], first['show'], shows[first['show']]['hosts'], breaks,
                             (sc or {}).get('picks'), first=True, end=86400)
             return self.finish()
-        for g in grid:
+        for gi, g in enumerate(grid):
             a, b = hm(g['start']), (hm(g['end']) if g['end'] != '24:00' else 86400)
             if b <= t0: continue
+            nxt = grid[(gi + 1) % len(grid)]
+            self.next_show = (hm(nxt['start']), nxt['show'])
             show = g['show']; info = shows[show]
             sc = self.script(show); rerun = False
             if info.get('rerun'):
-                pool = self.rerun_pool()
+                pool = self.rerun_pool(before=a)
+                own = sc or {}
+                self.cast.update(own.get('guests', {}))
+                fr = hm(own['from']) if own.get('from') else a
                 hours = list(range(max(a, t0), b, 3600))
-                per = 2
-                for i, h in enumerate(hours):
+                pool_h = [h for h in hours if not own.get('breaks') or h < fr]
+                own_h = [h for h in hours if h not in pool_h]
+                per = max(2, min(6, len(pool) // max(1, len(pool_h))))
+                for i, h in enumerate(pool_h):
                     chunk = [x[1] for x in pool[i * per:(i + 1) * per]]
                     self.hour_frame(h, show, [], chunk, rerun=True)
+                ob = own.get('breaks', [])
+                op = -(-len(ob) // max(1, len(own_h)))
+                for i, h in enumerate(own_h):
+                    self.hour_frame(h, show, [], ob[i * op:(i + 1) * op], own.get('picks', [])[i * op:(i + 1) * op] or None)
                 continue
             if sc is None:
                 sc, from_date = self.last_script(show)
@@ -223,7 +307,8 @@ class Builder:
             n = max(1, len(hours))
             per = -(-len(breaks) // n)
             for i, h in enumerate(hours):
-                self.hour_frame(h, show, info['hosts'], breaks[i * per:(i + 1) * per], sc.get('picks'), rerun)
+                pk = sc.get('picks') or []
+                self.hour_frame(h, show, info['hosts'], breaks[i * per:(i + 1) * per], pk[i * per:(i + 1) * per] or None, rerun)
         return self.finish()
 
     def finish(self):
@@ -251,8 +336,9 @@ def main():
     days = set(idx.get('days', [])); days.add(date)
     idx['days'] = sorted(days)
     json.dump(idx, open(os.path.join(ROOT, 'data/index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    talk = sum(x['d'] for x in cue['items'] if x['k'] in ('talk', 'first'))
-    print(date, len(cue['items']), 'items', round(talk / 60, 1), 'min talk')
+    talk = sum(x['d'] for x in cue['items'] if x['k'] in ('talk', 'first') and not x.get('link'))
+    link = sum(x['d'] for x in cue['items'] if x.get('link'))
+    print(date, len(cue['items']), 'items', round(talk / 60, 1), 'min talk', round(link / 60, 1), 'min links')
 
 
 if __name__ == '__main__':

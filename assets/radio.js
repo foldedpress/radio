@@ -72,6 +72,12 @@ async function cueFor(date) {
   return cue;
 }
 
+/* 오늘 큐시트를 다시 받아 바뀌었으면 갈아 끼운다. */
+async function refreshCue() {
+  const date = kstDate(nowMs()), old = D.cues[date];
+  if (!old || old.rerunOf || location.search.includes('at=')) return;
+  try { const c = await getJSON('data/cue/' + date + '.json'); if (c.built && c.built !== old.built) { c.date = date; Object.assign(D.hosts, c.cast || {}); D.cues[date] = c; } } catch (e) {}
+}
 /* ── 지금 무엇이 나가는가 ───────────────────────── */
 function itemAt(cue, sec) {
   const it = cue.items; let lo = 0, hi = it.length - 1, best = -1;
@@ -511,6 +517,7 @@ async function start() {
   setInterval(pollLetters, 20000);
   if (!at) setInterval(syncClock, 10 * 60e3);
   setInterval(() => { const d = kstDate(nowMs() + 60e3); if (!D.cues[d]) cueFor(d); }, 30e3); // 자정 전에 다음 날을 미리
+  setInterval(refreshCue, 5 * 60e3); // 편성이 바뀌면 듣는 중에도 새 큐시트로
   const btn = $('#listen');
   btn.addEventListener('click', async () => {
     if (!ctx) { audioInit(); setInterval(tick, 200); }

@@ -64,7 +64,7 @@ def main():
         for it in c.get('items', []):
             for L in it.get('lines', []):
                 t = L.get('t', '').strip()
-                if t and t not in cache and t not in need: need.append(t)
+                if t and not L.get('en') and t not in cache and t not in need: need.append(t)
     print('new lines:', len(need))
     gloss = glossary()
     for i in range(0, len(need), BATCH):
