@@ -3,7 +3,7 @@
 
   python3 tools/generate.py 2026-12-13 [show ...]
 
-키는 환경 변수에서만 읽는다: GEMINI_API_KEY, OPENROUTER_API_KEY, CF_ACCOUNT_ID, CF_AI_TOKEN.
+키는 환경 변수에서만 읽는다: GEMINI_API_KEY, OPENROUTER_API_KEY, CF_ACCOUNT_ID, CF_API_TOKEN.
 - 진행 모델이 응답하지 않거나 형식이 깨지면 그 프로그램은 건너뛴다(조립기가 지난 회를 재방송).
 - 다른 모델이 쓴 대본은 내보내기 전에 두 가지만 거른다:
   실존 인물에 대한 확인되지 않은 사실, 혐오와 차별 발언. 의견은 손대지 않는다.
@@ -38,7 +38,7 @@ def call(provider, model, system, user, max_tokens=8000):
                  {'authorization': 'Bearer ' + os.environ['OPENROUTER_API_KEY'], 'x-title': 'susingeobu radio', 'http-referer': 'https://radio.notjust.co.kr/'})
         return r['choices'][0]['message']['content']
     if provider == 'workers':
-        acc, tok = os.environ['CF_ACCOUNT_ID'], os.environ['CF_AI_TOKEN']
+        acc, tok = os.environ['CF_ACCOUNT_ID'], os.environ['CF_API_TOKEN']
         r = post(f'https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{model}',
                  {'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}], 'max_tokens': min(max_tokens, 4000), 'temperature': 0.9},
                  {'authorization': 'Bearer ' + tok})
@@ -48,7 +48,7 @@ def call(provider, model, system, user, max_tokens=8000):
 
 
 def available(provider):
-    need = {'gemini': ['GEMINI_API_KEY'], 'openrouter': ['OPENROUTER_API_KEY'], 'workers': ['CF_ACCOUNT_ID', 'CF_AI_TOKEN']}.get(provider)
+    need = {'gemini': ['GEMINI_API_KEY'], 'openrouter': ['OPENROUTER_API_KEY'], 'workers': ['CF_ACCOUNT_ID', 'CF_API_TOKEN']}.get(provider)
     return bool(need) and all(os.environ.get(k) for k in need)
 
 

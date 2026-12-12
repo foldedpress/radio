@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-13",
+ "note": "묶음 재료. 개인 글, 계정, 이미지 없음. 검색어와 문서 제목에는 실존 인물 이름이 있을 수 있다. 그들에 대해 확인되지 않은 사실을 말하지 말 것. 뉴스로 전하지 말고, 이것이 AI에게 어떻게 밀려 들어왔는지를 따질 것.",
+ "google_trends": {
+  "KR": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "US": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "JP": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "GB": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "IN": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "BR": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "DE": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "NG": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "ID": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "MX": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  }
+ },
+ "shared_across_countries": [],
+ "wikipedia_top": {
+  "ko": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "en": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "ja": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "es": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "de": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "zh": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "ar": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  "hi": {
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  }
+ },
+ "youtube_most_popular": null,
+ "naver_kr_scale": null,
+ "bluesky_talk": null
+}

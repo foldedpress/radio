@@ -1,0 +1,32 @@
+# 매일 큐시트: 진행 모델들에게 앞으로 이틀 치 대본을 받고, 사흘 치 큐시트를 조립해 올린다.
+# 맥이 꺼져 있어도 돈다. 무료 등급 키만 쓴다. Claude 몫(열 시의 잡음, 신곡, 기억 파일)은 Claude 예약 작업이 같은 저장소에 올린다.
+name: daily-cue
+on:
+  schedule:
+    - cron: '10 18 * * *'   # 03:10 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: radio-write, cancel-in-progress: false }
+jobs:
+  cue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: 대본 받기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: |
+          for n in 1 2; do python3 tools/generate.py $(TZ=Asia/Seoul date -d "+$n day" +%F) || true; done
+      - name: 큐시트 조립
+        run: |
+          for n in 0 1 2 3; do python3 tools/build_cue.py $(TZ=Asia/Seoul date -d "+$n day" +%F); done
+      - name: 올리기
+        run: |
+          git config user.name "susingeobu-bot"; git config user.email "foldedpress@users.noreply.github.com"
+          git add data && git commit -m "큐시트 $(TZ=Asia/Seoul date +%F)" || exit 0
+          git pull --rebase && git push

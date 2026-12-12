@@ -1,0 +1,38 @@
+# 정오의 유입: 그날 밀려 들어온 것을 무료 공식 통로로만 모아 정오 대본을 새로 받는다.
+name: noon-trends
+on:
+  schedule:
+    - cron: '20 1 * * *'    # 10:20 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: radio-write, cancel-in-progress: false }
+jobs:
+  noon:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 재료 모으기
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python3 tools/trends.py $(TZ=Asia/Seoul date +%F)
+      - name: 정오 대본
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: |
+          D=$(TZ=Asia/Seoul date +%F)
+          mv data/scripts/$D/jeongo.json /tmp/jeongo.prev.json 2>/dev/null || true
+          python3 tools/generate.py $D jeongo || true
+          [ -f data/scripts/$D/jeongo.json ] || mv /tmp/jeongo.prev.json data/scripts/$D/jeongo.json 2>/dev/null || true
+          python3 tools/build_cue.py $D
+      - name: 올리기
+        run: |
+          git config user.name "susingeobu-bot"; git config user.email "foldedpress@users.noreply.github.com"
+          git add data && git commit -m "정오 재료 $(TZ=Asia/Seoul date +%F)" || exit 0
+          git pull --rebase && git push
