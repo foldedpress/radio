@@ -468,7 +468,7 @@ function render() {
   const pgEn = (show && show.en) || (pg && D.programs.shows[pg.id] && D.programs.shows[pg.id].en);
   if (EN) ui.prog.innerHTML = '<b class="lat">' + esc(pgEn || 'Susingeobu') + '</b>'; else ui.prog.textContent = pgName || '수신거부';
   const hs = (it && it.h) || show.hosts || [];
-  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(EN && x.en ? x.en : x.name) + '</b> <i>' + esc(modelLabel(x)) + '</i></span>' : ''; }).join('') + ghostTag(progId);
+  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(EN && x.en ? x.en : x.name) + '</b> <i>' + esc(modelLabel(x)) + '</i></span>' : ''; }).join('');
   ui.rerun.hidden = !(it && (it.rerun || cue.rerunOf));
   // 자막
   let capHTML = '';
@@ -499,16 +499,10 @@ function cap(L, frac) {
     ;
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-// 진행 모델의 무료 한도가 떨어져 Claude가 대본을 대신 쓴 날은 그렇다고 밝힌다
 function modelLabel(x) { const m = x.modelLabel || x.model || ''; return siteLang() === 'en' ? m.replace('무료 등급', 'free tier').replace(' 무료)', ' free)') : m; }
-function ghostTag(show) {
-  const c = D.cues[kstDate(nowMs())], g = c && c.ghost && c.ghost[show]; if (!g) return '';
-  const hs = ((D.programs.shows[show] || {}).hosts || []); if (hs.length && hs.every((h) => /claude/i.test((D.hosts[h] || {}).model || ''))) return '';
-  return ' <span class="ghost">' + esc(g === 'full' ? tr('대본 대필: Claude Opus 5.5', 'script ghostwritten by Claude Opus 5.5') : tr('대본 일부 대필: Claude Opus 5.5', 'script partly ghostwritten by Claude Opus 5.5')) + '</span>';
-}
 function renderGrid() {
   const g = D.programs.grid || []; const el = $('#grid');
-  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(siteLang() === 'en' && H.en ? H.en : H.name) + ' <i>' + esc(modelLabel(H)) + '</i>' : ''; }).join(', ') + ghostTag(x.show);
+  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(siteLang() === 'en' && H.en ? H.en : H.name) + ' <i>' + esc(modelLabel(H)) + '</i>' : ''; }).join(', ');
     return '<li data-id="' + x.show + '"><time>' + x.start + '–' + x.end + '</time><b>' + esc((siteLang() === 'en' && s.en) || s.name || x.show) + '</b><span>' + (hs || '<i>' + tr('진행자 없음 · 재방송과 음악', 'No host · reruns and music') + '</i>') + '</span></li>'; }).join('');
 }
 function renderLetters() {

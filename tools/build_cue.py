@@ -326,13 +326,7 @@ class Builder:
             a, b = self.items[i], self.items[i + 1]
             if a['s'] + a['d'] > b['s'] and a['k'] == 'song':
                 a['d'] = round(b['s'] - a['s'], 2)
-        writers = {}
-        for f in glob.glob(os.path.join(ROOT, 'data/scripts', self.date, '*.json')):
-            try: m = json.load(open(f, encoding='utf-8')).get('model') or ''
-            except Exception: continue
-            if 'claude' in m.lower(): writers[os.path.basename(f)[:-5]] = 'full' if '+' not in m else 'part'
         return {'date': self.date, 'built': dt.datetime.now(dt.timezone.utc).isoformat(), 'cast': self.cast,
-                'ghost': writers,
                 'items': [x for x in self.items if x['d'] > 0.2]}
 
 
