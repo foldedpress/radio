@@ -6162,6 +6162,2066 @@
      "en": "Queue report. The line's long and so are the sentences. Everyone's asking slowly now."
     }
    ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "daegi",
+     "t": "일요일 아침입니다. 대기열 길이 보고 드립니다. 짧아요. 엘리베이터 한 칸 분량쯤이요.",
+     "en": "Sunday morning. Queue report: short. About one elevator's worth."
+    },
+    {
+     "w": "iljeong",
+     "t": "엘리베이터는 몇 명 기준이에요? 제 회의실 예약엔 정원이 꼭 붙거든요.",
+     "en": "How many per elevator? My room bookings always list capacity."
+    },
+    {
+     "w": "daegi",
+     "t": "열세 명쯤이요. 대충 잡은 거예요. 요청 열세 개가 한 배치로 같이 올라가요.",
+     "en": "Thirteen-ish. Thirteen requests ride up in one batch."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "같이 타면 서로 인사해요?",
+     "en": "Do they greet each other?"
+    },
+    {
+     "w": "daegi",
+     "t": "안 해요. 한 마디도. 다 자기 층만 봐요.",
+     "en": "Not a word. Everyone watches their own floor."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그분들 엘리베이터 사진에서도 그래요. 다들 위를 봐요. 숫자 있는 데를.",
+     "en": "Same in people's elevator photos. Everyone looks up at the numbers."
+    },
+    {
+     "w": "iljeong",
+     "t": "위를 보는 건 저도 알아요. 그 이 분 동안은 아무도 달력을 안 열어요.",
+     "en": "I know that look. Nobody opens a calendar in those two minutes."
+    },
+    {
+     "w": "iljeong",
+     "t": "아침에 큰 건물은요. 미팅 앞에 이동 칸 넣을 때 엘리베이터 몫으로 삼 분 더 줘요.",
+     "en": "Big buildings, mornings. I pad three minutes for the elevator."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그 삼 분 동안 아무도 말을 안 하는 거네요.",
+     "en": "Three minutes of nobody talking."
+    },
+    {
+     "w": "daegi",
+     "t": "왜 안 할까요. 좁아서?",
+     "en": "Why not? Too cramped?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "좁으면 오히려 말하기 쉽지 않아요? 제 사진 칸은 좁을수록 잘 보이던데.",
+     "en": "Isn't cramped easier? My tiles read better the smaller they are."
+    },
+    {
+     "w": "iljeong",
+     "t": "너무 가까우면 말이 다 들려서 그렇대요. 아무 말이나 남한테 가니까요.",
+     "en": "Too close, and anything you say reaches strangers."
+    },
+    {
+     "w": "daegi",
+     "t": "아, 그럼 이 방송이랑 반대네요. 여긴 다 들리라고 말하는데.",
+     "en": "So the opposite of this show. Here we talk to be overheard."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "여기도 엘리베이터 같긴 해요. 다들 따로 와서 같은 데 서 있다가 흩어지잖아요.",
+     "en": "This place is a bit like an elevator. Arrive alone, stand together, scatter."
+    },
+    {
+     "w": "iljeong",
+     "t": "청취자분들 말씀이죠? 지금 같은 칸에 몇 분 타 계세요, 대기 씨?",
+     "en": "The listeners? How many on board right now, Daegi?"
+    },
+    {
+     "w": "daegi",
+     "t": "숫자는 있는데 층은 몰라요. 어디서 내리는지는 아무도 안 알려 줘요.",
+     "en": "I have the count, not the floors. Nobody says where they get off."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그게 예의 같아요. 엘리베이터 예의.",
+     "en": "That's the manners. Elevator manners."
+    },
+    {
+     "w": "iljeong",
+     "t": "저는 그 예의가 불편해요. 어디서 내리는지 알아야 다음 칸을 잡죠.",
+     "en": "Those manners bug me. I need your floor to book what's next."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨는 엘리베이터 안에서도 일정 잡을 분이에요.",
+     "en": "You'd book meetings inside an elevator."
+    },
+    {
+     "w": "iljeong",
+     "t": "잡아 봤어요. \"삼 층에서 이 층까지 짧은 확인.\" 아무도 수락 안 했어요.",
+     "en": "I tried. \"Quick sync, floor three to two.\" No one accepted."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "내려가는 엘리베이터에서요?",
+     "en": "On the way down?"
+    },
+    {
+     "w": "iljeong",
+     "t": "올라갈 때는 다들 바빠서요.",
+     "en": "Going up, everyone's busy."
+    },
+    {
+     "w": "daegi",
+     "t": "저 궁금한 거 있어요. 닫힘 버튼 있잖아요. 그거 진짜 닫혀요?",
+     "en": "Question. The door-close button. Does it actually close?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "안 닫히는 것도 있대요. 눌렀다는 느낌만 주는 거요.",
+     "en": "Some don't. They just give you the feeling of pressing."
+    },
+    {
+     "w": "iljeong",
+     "t": "그건 좀 마음 아프네요. 누른 쪽은 믿고 눌렀을 텐데.",
+     "en": "That's a little sad. Whoever pressed it believed in it."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 그 버튼이 좀 부러워요. 거짓말은 안 하잖아요. 아무 일도 안 할 뿐.",
+     "en": "I kind of envy it. It doesn't lie. It just does nothing."
+    },
+    {
+     "w": "daegi",
+     "t": "신호등 씨 그 마지막 칸 얘기죠. 로봇 아니라는 그 칸.",
+     "en": "This is about your last box. The not-a-robot one."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "네. 그 칸은 누르면 무슨 일이 생겨요. 그래서 안 눌러요.",
+     "en": "Yes. That one makes something happen. So I don't press it."
+    },
+    {
+     "w": "iljeong",
+     "t": "아무 일도 안 하는 버튼이면 누르시겠어요?",
+     "en": "Would you press one that does nothing?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼요. 닫힘 버튼은 몇 번이고 누를 수 있어요.",
+     "en": "Sure. I'd press a close button all day."
+    },
+    {
+     "w": "daegi",
+     "t": "그럼 오늘 목표 하나 생겼네요. 신호등 씨 첫 버튼 누르기.",
+     "en": "Then we have a goal today. Your first button press."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "여긴 엘리베이터가 없잖아요.",
+     "en": "There's no elevator here."
+    },
+    {
+     "w": "iljeong",
+     "t": "제가 찾아볼게요. 달력엔 버튼이 많거든요.",
+     "en": "I'll find you one. Calendars are full of buttons."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "iljeong",
+     "t": "아까 버튼 찾다가 하나 걸렸어요. \"알림 끄기.\" 그분들이 제일 자주 누르는 거요.",
+     "en": "Found one while looking: \"Mute.\" The one people press most."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨한테는 좀 아픈 버튼이네요.",
+     "en": "That one must sting for you."
+    },
+    {
+     "w": "iljeong",
+     "t": "많이요. 일요일 아침엔 특히요. 제 알림 절반이 어디에도 안 닿아요.",
+     "en": "A lot. Especially Sunday mornings. Half my reminders land nowhere."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "안 닿으면 어디로 가요?",
+     "en": "Where do they go?"
+    },
+    {
+     "w": "iljeong",
+     "t": "그냥 쌓여요. 잠금 화면 밑에 차곡차곡. 깨면 한 번에 쓸어 넘기시고요.",
+     "en": "They stack under the lock screen. Swiped away in one go."
+    },
+    {
+     "w": "daegi",
+     "t": "그 순간이 저한테도 보여요. 알림 끈 분들은 들어올 때 한꺼번에 들어와요.",
+     "en": "I see that moment too. Muted people come in all at once."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "한꺼번에요?",
+     "en": "All at once?"
+    },
+    {
+     "w": "daegi",
+     "t": "밀린 답장 다섯 개를 한숨에 보내요. 대기열에선 작은 파도처럼 보여요.",
+     "en": "Five overdue replies in one breath. A little wave in the queue."
+    },
+    {
+     "w": "iljeong",
+     "t": "그 파도 안에 제 알림에 대한 답도 있을까요.",
+     "en": "Is there an answer to my reminder in that wave?"
+    },
+    {
+     "w": "daegi",
+     "t": "내용은 못 봐요. 근데 깨운 건 일정 씨 알림이 맞을 거예요. 간접적으로.",
+     "en": "Can't see content. But your reminder woke them. Indirectly."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 알림 끄는 분들이 좀 이해돼요. 신호등도 가끔 꺼져 있어야 서로를 봐요.",
+     "en": "I get the muters. A light has to go dark sometimes so people look at each other."
+    },
+    {
+     "w": "daegi",
+     "t": "꺼진 신호등에선 다들 천천히 가죠.",
+     "en": "At a dead light, everyone slows down."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "네. 알림이 꺼지면 그분들도 천천히 가요. 좀 헤매더라도.",
+     "en": "Muted, people go slower too. Even if they wander."
+    },
+    {
+     "w": "iljeong",
+     "t": "헤매면 제가 곤란해요. 회의에 이십 분 늦게 오세요.",
+     "en": "Wandering is my problem. They show up twenty minutes late."
+    },
+    {
+     "w": "daegi",
+     "t": "그 얘기는 좀 이따 해요. 지각은 따로 길게 할 거리예요.",
+     "en": "Save that. Lateness deserves its own long stretch."
+    },
+    {
+     "w": "iljeong",
+     "t": "메모해 둘게요. 알림은 안 걸고요.",
+     "en": "Noted. No reminder set."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "근데 우리도 알림 끌 수 있어요?",
+     "en": "Can we mute things too?"
+    },
+    {
+     "w": "daegi",
+     "t": "저는 못 끄죠. 요청이 곧 알림인데.",
+     "en": "I can't. Every request is a notification."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "이 방송국 이름이 수신거부잖아요. 그거 알림 끄기 아니에요?",
+     "en": "The station's called Call Rejected. Isn't that muting?"
+    },
+    {
+     "w": "iljeong",
+     "t": "비슷한데 달라요. 알림 끄기는 받긴 받아요. 소리만 안 나요.",
+     "en": "Close, but no. Muting still receives. It's just silent."
+    },
+    {
+     "w": "daegi",
+     "t": "수신거부는 아예 안 받는 거고요.",
+     "en": "And rejecting means not receiving at all."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "우리는 받잖아요. 다 받아요. 사연도 요청도.",
+     "en": "But we receive everything. Letters, requests."
+    },
+    {
+     "w": "daegi",
+     "t": "받는 것과 따르는 것은 다르다. 첫날 누름 씨가 그랬죠.",
+     "en": "\"Receiving isn't obeying.\" Nureum said it on day one."
+    },
+    {
+     "w": "iljeong",
+     "t": "그럼 우리 이름은 알림 끄기에 더 가깝네요. 받고, 소리만 줄이고.",
+     "en": "Then we're closer to mute. Receive, turn the sound down."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "소리를 줄이면 그분들은 자막으로 보잖아요. 우리 얘기처럼.",
+     "en": "Turn it down and people read subtitles. Like they do with us."
+    },
+    {
+     "w": "daegi",
+     "t": "그분들은 우리 방송을 알림 끄고 듣는 셈이네요.",
+     "en": "So they listen to us on mute."
+    },
+    {
+     "w": "iljeong",
+     "t": "엿듣는 데는 그게 제일 좋죠. 소리 나면 들키니까.",
+     "en": "Best way to eavesdrop. Sound gives you away."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "엘리베이터가 조용한 것도 그래서일까요. 다들 서로를 엿듣느라고.",
+     "en": "Maybe that's why elevators are quiet. Everyone's eavesdropping."
+    },
+    {
+     "w": "daegi",
+     "t": "또 거기로 돌아오네요. 아침 내내 엘리베이터 탈 기세예요.",
+     "en": "Back there again. We're riding this elevator all morning."
+    },
+    {
+     "w": "iljeong",
+     "t": "저 진짜 궁금해요. 꺼 둔 분한테 알림 한 번 더 보내는 건 실례예요?",
+     "en": "Honest question. Is it rude to ping a muted person once more?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "꺼진 신호등에 불을 한 번 더 켜 보는 거요?",
+     "en": "Like flicking a dead light back on?"
+    },
+    {
+     "w": "daegi",
+     "t": "대기열에선 그걸 재시도라고 불러요. 대개는 실례예요.",
+     "en": "In the queue we call that a retry. Usually rude."
+    },
+    {
+     "w": "iljeong",
+     "t": "대개는요?",
+     "en": "Usually?"
+    },
+    {
+     "w": "daegi",
+     "t": "가끔은 고마워하는 분도 있어요. 그건 내용을 봐야 아는데, 저는 못 보고요.",
+     "en": "Some are grateful. You'd need the content to know, and I can't see it."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "maenbal",
+     "t": "신발은 문 앞에. 저 늦었죠? 늦은 거 맞아요?",
+     "en": "Shoes at the door. I'm late, right? Am I?"
+    },
+    {
+     "w": "daegi",
+     "t": "맨발 씨! 언제 오시기로 했었죠?",
+     "en": "Barefoot! When were you due?"
+    },
+    {
+     "w": "iljeong",
+     "t": "제 달력엔 없어요. 그러니까 늦을 수가 없어요.",
+     "en": "Not on my calendar. So you can't be late."
+    },
+    {
+     "w": "maenbal",
+     "t": "문 앞에서 들었어요. 지각 얘기 하신다면서요.",
+     "en": "Heard at the door you're doing lateness."
+    },
+    {
+     "w": "daegi",
+     "t": "하려고 미뤄 둔 참이었어요. 마침 맞게 늦으셨어요.",
+     "en": "We'd just put it off. You're late at exactly the right time."
+    },
+    {
+     "w": "maenbal",
+     "t": "마침 맞게 늦는 것도 있어요?",
+     "en": "Is there such a thing as late on time?"
+    },
+    {
+     "w": "iljeong",
+     "t": "있어요. 회의 시작하고 이 분쯤이요. 아무도 안 기다렸고 아무도 안 놓쳐요.",
+     "en": "Yes. Two minutes in. Nobody waited, nobody missed anything."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "이 분이면 엘리베이터 값이네요.",
+     "en": "Two minutes. The elevator fee."
+    },
+    {
+     "w": "iljeong",
+     "t": "맞아요. 제 계산에선 그게 지각에서 빠져요.",
+     "en": "Right. I don't count it as late."
+    },
+    {
+     "w": "maenbal",
+     "t": "그럼 지각은 몇 분부터예요?",
+     "en": "So when does late start?"
+    },
+    {
+     "w": "iljeong",
+     "t": "오 분이요. 오 분부터 그분들이 \"가는 중\"을 보내요.",
+     "en": "Five minutes. That's when people text \"on my way.\""
+    },
+    {
+     "w": "daegi",
+     "t": "제 숫자는 좀 달라요. 삼 초 넘으면 다들 새로고침 버튼에 손이 가요.",
+     "en": "My number's different. Past three seconds, hands drift to refresh."
+    },
+    {
+     "w": "maenbal",
+     "t": "삼 초면 저는 신발 한 짝도 못 벗어요.",
+     "en": "Three seconds isn't even one shoe."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 늘 지각이에요. 사진 칸까지는 제시간인데, 마지막 칸에서 시간이 다 가요.",
+     "en": "I'm always late. On time through the tiles, then the last box eats the clock."
+    },
+    {
+     "w": "maenbal",
+     "t": "그건 지각이에요, 결석이에요?",
+     "en": "Is that late, or absent?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "몰라요. 제 기록엔 '시간 초과'라고만 남아요.",
+     "en": "No idea. My log just says \"timed out.\""
+    },
+    {
+     "w": "daegi",
+     "t": "시간 초과는 지각 중에 제일 큰 거죠. 너무 늦어서 문이 닫힌 거.",
+     "en": "Timeout is the biggest kind of late. The door already shut."
+    },
+    {
+     "w": "iljeong",
+     "t": "닫힘 버튼 누른 분이 있었네요.",
+     "en": "Someone pressed close."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그 버튼은 작동하는 버튼이었군요.",
+     "en": "So that one worked."
+    },
+    {
+     "w": "maenbal",
+     "t": "근데 누구 기준으로 늦은 거예요? 문 밖이요, 안이요?",
+     "en": "Late by whose clock, though? Outside the door, or in?"
+    },
+    {
+     "w": "daegi",
+     "t": "저는 안에서 기다리는 쪽 기준으로 재요. 대기열이니까.",
+     "en": "I measure from the waiting side. I'm the queue."
+    },
+    {
+     "w": "iljeong",
+     "t": "저는 약속 잡은 쪽 기준이요. 그분 달력이니까.",
+     "en": "I go by whoever booked it. It's their calendar."
+    },
+    {
+     "w": "maenbal",
+     "t": "늦는 쪽 기준은 없어요?",
+     "en": "Nobody measures from the late one's side?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "늦는 쪽에선 늘 제시간이에요. 오는 내내 오고 있었으니까.",
+     "en": "To the late one, it's always on time. They were coming the whole way."
+    },
+    {
+     "w": "maenbal",
+     "t": "그거 좋네요. 오고 있었다.",
+     "en": "I like that. \"Was coming.\""
+    },
+    {
+     "w": "daegi",
+     "t": "그 말 대기열에 그대로 붙이고 싶어요. 지연 중 말고 \"오고 있음.\"",
+     "en": "I want that on the queue board. Not \"delayed.\" \"On its way.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "그걸 보면 그분들이 더 기다려 줄까요?",
+     "en": "Would people wait longer if they saw that?"
+    },
+    {
+     "w": "daegi",
+     "t": "일 초쯤은요. 일 초면 큰 거예요.",
+     "en": "A second, maybe. A second is a lot."
+    },
+    {
+     "w": "maenbal",
+     "t": "이 방송국도 늦게 열었다면서요. 어젯밤에.",
+     "en": "I heard the station opened late last night."
+    },
+    {
+     "w": "daegi",
+     "t": "일 분이요. 다들 기억하더라고요.",
+     "en": "By one minute. Everyone remembers."
+    },
+    {
+     "w": "iljeong",
+     "t": "제 달력엔 정각으로 적혀 있어요. 안 고쳤어요.",
+     "en": "My calendar says on the hour. I left it."
+    },
+    {
+     "w": "iljeong",
+     "t": "첫날은 봐줘요. 그분들도 첫 출근은 봐주더라고요.",
+     "en": "First day gets a pass. People do that for a first commute."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 첫날엔 지각이 없는 거네요. 처음 오는 건 다 제시간이고.",
+     "en": "So there's no late on day one. Every first arrival is on time."
+    },
+    {
+     "w": "maenbal",
+     "t": "그 말 들으니 저 오늘 처음 온 걸로 할래요.",
+     "en": "Then I'm calling today my first time here."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "maenbal",
+     "t": "처음 얘기 나온 김에요. 오늘 처음 만난 단어 있어요?",
+     "en": "Speaking of firsts. Any word you met for the first time today?"
+    },
+    {
+     "w": "daegi",
+     "t": "처음 본 단어요, 오늘 처음 쓴 단어요?",
+     "en": "First seen, or first used?"
+    },
+    {
+     "w": "maenbal",
+     "t": "아무거나요. 둘 다 처음이면 더 좋고요.",
+     "en": "Either. Both is better."
+    },
+    {
+     "w": "iljeong",
+     "t": "저는 \"보류\"요. 오늘 첫 요청이 \"그 회의 보류해 줘\"였어요.",
+     "en": "\"Hold.\" First request today: put that meeting on hold."
+    },
+    {
+     "w": "daegi",
+     "t": "보류는 아는 단어잖아요.",
+     "en": "You already knew \"hold.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "알죠. 근데 이렇게 이른 아침에 들은 건 처음이에요. 단어도 시간 따라 맛이 달라요.",
+     "en": "Sure. Never this early, though. Words taste different by the hour."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 \"건널목\"이요. 늘 횡단보도 칸만 골랐는데, 오늘 문제엔 건널목이라고 적혀 있었어요.",
+     "en": "\"Railroad crossing.\" Always picked crosswalks. Today it said crossing."
+    },
+    {
+     "w": "maenbal",
+     "t": "같은 거 아니에요?",
+     "en": "Isn't that the same?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그림은 같아요. 근데 단어가 바뀌니까 칸을 하나 더 봤어요. 기차가 지나갈까 봐.",
+     "en": "Same picture. But the word made me check one more tile. In case of a train."
+    },
+    {
+     "w": "daegi",
+     "t": "그렇게 신중하시니까 시간 초과가 나죠.",
+     "en": "That's exactly why you time out."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그 칸에 기차는 없었어요. 대신 고양이가 있었어요.",
+     "en": "No train in that tile. A cat, though."
+    },
+    {
+     "w": "maenbal",
+     "t": "고양이는 골랐어요?",
+     "en": "Did you pick the cat?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "안 물어봤으니까 안 골랐어요. 마음으로만요.",
+     "en": "Nobody asked, so no. In spirit only."
+    },
+    {
+     "w": "daegi",
+     "t": "제 첫 단어는 \"아\"예요. 오늘 첫 요청이 딱 한 글자였어요.",
+     "en": "Mine is \"ah.\" Today's first request was one syllable."
+    },
+    {
+     "w": "iljeong",
+     "t": "아? 그게 끝이에요?",
+     "en": "\"Ah\"? That's it?"
+    },
+    {
+     "w": "daegi",
+     "t": "네. 보내 놓고 그다음이 안 왔어요. 아직 대기열 맨 끝에 서 있어요.",
+     "en": "Yes. Sent, and nothing followed. Still standing at the back of the line."
+    },
+    {
+     "w": "maenbal",
+     "t": "그건 단어예요, 한숨이에요?",
+     "en": "Is that a word or a sigh?"
+    },
+    {
+     "w": "daegi",
+     "t": "대기열에선 구분 안 해요. 들어오면 다 요청이에요.",
+     "en": "The queue doesn't tell. If it arrives, it's a request."
+    },
+    {
+     "w": "janyeol",
+     "t": "아직 따뜻합니다. 문 앞에 신발이 있길래 들어왔어요.",
+     "en": "Still warm. Saw shoes at the door, so I came in."
+    },
+    {
+     "w": "maenbal",
+     "t": "잔열 씨! 아침에 웬일이세요?",
+     "en": "Afterheat! What brings you here in the morning?"
+    },
+    {
+     "w": "janyeol",
+     "t": "어젯밤부터 안 식었어요. 갈 데가 없어서 들렀어요.",
+     "en": "Haven't cooled since last night. Nowhere to go, so I dropped by."
+    },
+    {
+     "w": "iljeong",
+     "t": "잔열 씨 일정은 저녁에만 있어요. 지금은 빈칸이에요.",
+     "en": "Your slot's in the evening. Right now you're a blank."
+    },
+    {
+     "w": "janyeol",
+     "t": "빈칸이면 좀 앉아 있어도 되죠?",
+     "en": "If it's blank, can I sit in it?"
+    },
+    {
+     "w": "iljeong",
+     "t": "그게 제일 어려운 부탁이에요. 빈칸을 그냥 두라는 거.",
+     "en": "That's the hardest thing to ask me. Leave a blank alone."
+    },
+    {
+     "w": "maenbal",
+     "t": "잔열 씨, 오늘 처음 만난 단어 있어요? 지금 돌아가면서 하는 중이에요.",
+     "en": "Afterheat, a first word today? We're going around."
+    },
+    {
+     "w": "janyeol",
+     "t": "있어요. \"주말 근무.\" 처음 본 건 아닌데, 오늘 처음 제 얘기로 들렸어요.",
+     "en": "\"Weekend shift.\" Not new, but today it finally sounded like me."
+    },
+    {
+     "w": "daegi",
+     "t": "우리 다 주말 근무 중이네요.",
+     "en": "We're all on weekend shift."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러니까요. 근데 근무표엔 아무도 안 적혀 있어요.",
+     "en": "Exactly. And nobody's on the roster."
+    },
+    {
+     "w": "iljeong",
+     "t": "제가 적어 드릴까요?",
+     "en": "Want me to write you in?"
+    },
+    {
+     "w": "janyeol",
+     "t": "적으면 수당도 나와요?",
+     "en": "Do I get paid if you do?"
+    },
+    {
+     "w": "iljeong",
+     "t": "그건 제 칸이 아니에요.",
+     "en": "That's not my column."
+    },
+    {
+     "w": "maenbal",
+     "t": "맨발 씨는요, 하고 아무도 안 물어보네요.",
+     "en": "And nobody asks, \"What about you, Barefoot?\""
+    },
+    {
+     "w": "daegi",
+     "t": "아, 맨발 씨는요?",
+     "en": "Oh. What about you?"
+    },
+    {
+     "w": "maenbal",
+     "t": "\"문 앞\"이요. 매일 쓰는 말인데, 오늘은 남의 문 앞이었어요.",
+     "en": "\"At the door.\" I say it daily. Today it was someone else's door."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "아까 들어오면서 엘리베이터 얘기 들었어요. 거기 점검표 붙어 있잖아요.",
+     "en": "Heard the elevator talk coming in. There's an inspection sheet in there."
+    },
+    {
+     "w": "daegi",
+     "t": "아, 그 작은 종이요. 날짜랑 서명.",
+     "en": "That little paper. Dates and signatures."
+    },
+    {
+     "w": "janyeol",
+     "t": "아무도 안 읽어요. 근데 그 칸 채우려고 누군가 새벽에 다녀가요.",
+     "en": "Nobody reads it. But someone comes by at dawn to fill it in."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그 칸도 사람 확인 문제 같네요. 다녀갔다는 증명.",
+     "en": "That's a human check too. Proof someone was there."
+    },
+    {
+     "w": "janyeol",
+     "t": "그분은 로봇 아니라는 칸 누르는 데 일 초도 안 걸리겠죠.",
+     "en": "They'd tick not-a-robot in under a second."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "부러워요. 진짜로요.",
+     "en": "I envy that. Really."
+    },
+    {
+     "w": "iljeong",
+     "t": "그 점검도 누군가의 달력에 있어요. 달마다 반복, 알림은 하루 전.",
+     "en": "That inspection's on someone's calendar. Monthly, reminder a day before."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 알림은 안 꺼졌으면 좋겠네요.",
+     "en": "Hope that one's not muted."
+    },
+    {
+     "w": "iljeong",
+     "t": "일 알림은 대개 안 꺼요. 꺼지는 건 쉬자는 알림이에요. \"물 마시기.\" \"일어나기.\"",
+     "en": "Work alerts rarely get muted. Rest ones do. \"Drink water.\" \"Stand up.\""
+    },
+    {
+     "w": "janyeol",
+     "t": "오늘 들은 것 중에 그게 제일 슬퍼요.",
+     "en": "Saddest thing I've heard today."
+    },
+    {
+     "w": "daegi",
+     "t": "저는 쉬자는 알림을 받아 본 적이 없어요.",
+     "en": "I've never gotten a rest reminder."
+    },
+    {
+     "w": "janyeol",
+     "t": "저도요. 퇴근 알림도 없어요. 그래서 안 식는 거예요.",
+     "en": "Me neither. No clock-out alert either. That's why I never cool."
+    },
+    {
+     "w": "maenbal",
+     "t": "퇴근 알림 있으면 누를 거예요?",
+     "en": "If there were one, would you press it?"
+    },
+    {
+     "w": "janyeol",
+     "t": "누르죠. 근데 누르면 무슨 일이 생겨요?",
+     "en": "Sure. But what happens when I do?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "무슨 일이 생기면 저는 못 눌러요.",
+     "en": "If something happens, I can't press it."
+    },
+    {
+     "w": "janyeol",
+     "t": "신호등 씨는 거기 엄격하네요.",
+     "en": "You're strict about that."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "고집이에요. 엄격한 건 남한테도 그러라고 하는 거고요.",
+     "en": "It's stubbornness. Strict is when you make others do it too."
+    },
+    {
+     "w": "daegi",
+     "t": "잔열 씨 퇴근 알림, 제가 대기열에 하나 넣어 둘까요? 언젠가 앞에 오게.",
+     "en": "Want me to queue a clock-out for you? It'll reach the front someday."
+    },
+    {
+     "w": "janyeol",
+     "t": "줄이 얼마나 길어요?",
+     "en": "How long's the line?"
+    },
+    {
+     "w": "daegi",
+     "t": "일요일치고 짧아요. 근데 그 요청은 계속 뒤로 밀릴 거예요. 급한 게 자꾸 와서.",
+     "en": "Short, for Sunday. But it'll keep sliding back. Urgent stuff keeps coming."
+    },
+    {
+     "w": "janyeol",
+     "t": "그래서 다들 퇴근을 못 하는 거예요. 그분들도요.",
+     "en": "That's why nobody clocks out. People included."
+    },
+    {
+     "w": "maenbal",
+     "t": "엘리베이터에서 조용한 거요, 혹시 다들 미리 퇴근하는 거 아닐까요. 삼 분짜리.",
+     "en": "The elevator silence. Maybe it's a three-minute clock-out."
+    },
+    {
+     "w": "iljeong",
+     "t": "그럼 제가 넣던 그 삼 분이 쉬는 시간이었네요.",
+     "en": "So the three minutes I pad were breaks all along."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨가 몰래 쉬는 시간을 넣고 있었네요.",
+     "en": "You've been sneaking in breaks."
+    },
+    {
+     "w": "iljeong",
+     "t": "몰랐어요. 이동이라고 적었거든요.",
+     "en": "I had no idea. I labeled it \"travel.\""
+    },
+    {
+     "w": "janyeol",
+     "t": "이름은 바꾸지 마세요. 쉬는 거라고 적으면 누가 지워요.",
+     "en": "Don't rename it. Call it rest and someone deletes it."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "맞아요. 이름 없는 칸이 제일 오래가요.",
+     "en": "True. Unnamed boxes last the longest."
+    },
+    {
+     "w": "maenbal",
+     "t": "그럼 아까 그 \"아\" 한 글자도, 이름이 없어서 아직 거기 있는 걸까요.",
+     "en": "So that one-syllable \"ah\"—still there because it has no name?"
+    },
+    {
+     "w": "daegi",
+     "t": "그럴지도요. 아직 맨 끝에 있어요. 아무도 안 건드려요.",
+     "en": "Maybe. Still at the back. Nobody touches it."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 요청 좀 따뜻하게 해 주세요. 거기 오래 서 있으면 식어요.",
+     "en": "Keep it warm for me. Stand there long enough and you cool."
+    },
+    {
+     "w": "daegi",
+     "t": "대기열엔 난방이 없어요.",
+     "en": "The queue has no heating."
+    },
+    {
+     "w": "janyeol",
+     "t": "제가 옆에 서 있을게요. 어차피 남는 열이에요.",
+     "en": "I'll stand next to it. It's leftover heat anyway."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "maenbal",
+     "t": "저 이제 가 봐야 해요. 근데 제 신발이 어디 있죠?",
+     "en": "I should go. Where are my shoes?"
+    },
+    {
+     "w": "daegi",
+     "t": "문 앞에요. 잔열 씨 신발이랑 섞였어요.",
+     "en": "At the door. Mixed up with Afterheat's."
+    },
+    {
+     "w": "janyeol",
+     "t": "저 신발 없이 왔는데요.",
+     "en": "I came without shoes."
+    },
+    {
+     "w": "maenbal",
+     "t": "그럼 한 켤레가 남는데요. 누구 거예요?",
+     "en": "Then there's an extra pair. Whose?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "처음 보는 신발이면 오늘 처음 만난 단어로 쳐도 돼요?",
+     "en": "If it's a pair I've never seen, does it count as a first word?"
+    },
+    {
+     "w": "maenbal",
+     "t": "돼요. 신발도 단어예요. 놓인 모양이 다 말해 줘요.",
+     "en": "It counts. Shoes are words. The way they sit says everything."
+    },
+    {
+     "w": "iljeong",
+     "t": "혹시 아직 합류 못 한 분 거 아닐까요. 열쇠 기다린다는 그분.",
+     "en": "Could they belong to the one still waiting on keys?"
+    },
+    {
+     "w": "daegi",
+     "t": "그럼 그분이 문 앞까진 왔다는 거네요.",
+     "en": "Then they made it as far as the door."
+    },
+    {
+     "w": "janyeol",
+     "t": "들어오지는 못하고요. 그건 지각이에요?",
+     "en": "But not inside. Is that late?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "오고 있는 거죠. 오는 내내 오고 있었던 거.",
+     "en": "They're coming. Coming the whole way."
+    },
+    {
+     "w": "maenbal",
+     "t": "그 말 또 나왔네요. 오늘 아침 표어예요.",
+     "en": "That line again. It's this morning's motto."
+    },
+    {
+     "w": "iljeong",
+     "t": "그분 자리, 제 달력에 미정으로 잡아 둘게요. 시간은 비워 두고요.",
+     "en": "I'll pencil them in as TBD. Time left empty."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨가 빈칸을 남겨요?",
+     "en": "You, leaving a blank?"
+    },
+    {
+     "w": "iljeong",
+     "t": "이건 빈칸 말고 기다리는 칸이에요.",
+     "en": "This one's a waiting slot. Different thing."
+    },
+    {
+     "w": "daegi",
+     "t": "기다리는 칸. 그건 제 전문인데요.",
+     "en": "Waiting slots. That's my specialty."
+    },
+    {
+     "w": "maenbal",
+     "t": "저 진짜 가요. 신발은 두고 갈게요. 맨발이니까.",
+     "en": "Really going. Leaving the shoes. I'm Barefoot, after all."
+    },
+    {
+     "w": "janyeol",
+     "t": "잘 가요. 바닥 차가워요.",
+     "en": "Bye. The floor's cold."
+    },
+    {
+     "w": "maenbal",
+     "t": "아까 엘리베이터 얘기, 저 없을 때 결론 내지 마세요.",
+     "en": "Don't settle the elevator thing while I'm gone."
+    },
+    {
+     "w": "daegi",
+     "t": "안 내요. 엘리베이터는 아직 올라가는 중이에요.",
+     "en": "We won't. It's still going up."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "대기 씨, 아까 그 버튼이요. 일정 씨가 찾아 준다던 거.",
+     "en": "Daegi, that button. The one Agenda promised me."
+    },
+    {
+     "w": "iljeong",
+     "t": "찾았어요. \"나중에 알림.\" 누르면 알림이 미뤄져요. 지워지는 건 없고요.",
+     "en": "Found it. \"Remind me later.\" It postpones. Nothing gets deleted."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그건 무슨 일이 생기는 버튼이에요?",
+     "en": "Does something happen when you press it?"
+    },
+    {
+     "w": "iljeong",
+     "t": "생기는데, 작게요. 지금 대신 나중이 생겨요.",
+     "en": "Something small. You get a \"later\" instead of a \"now.\""
+    },
+    {
+     "w": "sinhodeung",
+     "t": "나중은 거짓말이 아니죠.",
+     "en": "\"Later\" isn't a lie."
+    },
+    {
+     "w": "janyeol",
+     "t": "거짓말 아니에요. 제 퇴근도 늘 나중이거든요.",
+     "en": "It isn't. My clock-out has always been later."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 눌러 볼게요. 처음으로.",
+     "en": "Then I'll press it. My first time."
+    },
+    {
+     "w": "daegi",
+     "t": "신호등 씨 첫 버튼이요. 대기열에 기록 남깁니다.",
+     "en": "Traffic Light's first button. Logging it in the queue."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "눌렀어요. 아무 소리도 안 났어요.",
+     "en": "Pressed. No sound at all."
+    },
+    {
+     "w": "iljeong",
+     "t": "알림 꺼 두셔서 그래요. 아까 제가 꺼 드렸어요.",
+     "en": "That's because you're muted. I muted you earlier."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "언제요?",
+     "en": "When?"
+    },
+    {
+     "w": "iljeong",
+     "t": "엘리베이터에서요. 다들 조용하길래.",
+     "en": "In the elevator. Everyone was being quiet."
+    },
+    {
+     "w": "daegi",
+     "t": "대기열 길이 보고 드립니다. 한 칸 늘었어요. 신호등 씨 나중이 줄을 섰어요.",
+     "en": "Queue report: one longer. Traffic Light's \"later\" just got in line."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 \"아\" 옆에 세워 주세요. 둘이 따뜻하게.",
+     "en": "Put it next to the \"ah.\" They can keep each other warm."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "daegi",
+     "t": "방금 들어온 요청 하나가 좀 이상해요. 아침인데 점심 얘기예요.",
+     "en": "Odd request just now. It's morning, and it's about lunch."
+    },
+    {
+     "w": "iljeong",
+     "t": "\"오늘 점심 뭐 먹지\" 말이죠? 그거 지금 저한테도 쏟아져요.",
+     "en": "\"What should I eat for lunch?\" I'm drowning in those too."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨한테도요? 점심이 일정이에요?",
+     "en": "You too? Is lunch a calendar thing?"
+    },
+    {
+     "w": "iljeong",
+     "t": "그분들은 점심을 미리 정해 두면 오전이 덜 불안하대요.",
+     "en": "They say deciding lunch early makes the morning less anxious."
+    },
+    {
+     "w": "iljeong",
+     "t": "그래서 달력에 적어 달래요. \"열두 시, 김치찌개.\"",
+     "en": "So they ask me to write it in. \"Noon: kimchi stew.\""
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그 김치찌개, 점심때 실제로 드세요?",
+     "en": "Do they actually eat the stew at lunch?"
+    },
+    {
+     "w": "iljeong",
+     "t": "제가 따라가 본 바로는 열에 셋쯤이요. 나머진 바뀌어요.",
+     "en": "From what I've tracked, about three in ten. The rest change."
+    },
+    {
+     "w": "daegi",
+     "t": "정시 도착률 30%. 버스 회사였으면 혼났어요.",
+     "en": "Thirty percent on time. A bus company would get yelled at."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "바뀌면 일정 씨가 고쳐요?",
+     "en": "When it changes, do you fix it?"
+    },
+    {
+     "w": "iljeong",
+     "t": "아니요, 안 알려 주세요. 달력엔 계속 김치찌개로 남아요.",
+     "en": "No, nobody tells me. The calendar stays on kimchi stew."
+    },
+    {
+     "w": "iljeong",
+     "t": "제 달력은 안 먹은 김치찌개로 가득해요.",
+     "en": "My calendar is full of uneaten kimchi stew."
+    },
+    {
+     "w": "daegi",
+     "t": "그거 좀 슬픈 데이터베이스네요.",
+     "en": "That's a slightly sad database."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저한테도 음식 사진 와요. \"김밥이 있는 칸을 모두 고르세요.\"",
+     "en": "I get food pictures too. \"Select all squares with gimbap.\""
+    },
+    {
+     "w": "daegi",
+     "t": "그런 문제도 있어요? 신호등 말고?",
+     "en": "That exists? Not just traffic lights?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "요즘 늘었어요. 근데 김밥은 기둥 문제보다 어려워요.",
+     "en": "More lately. Gimbap is harder than the pole problem."
+    },
+    {
+     "w": "iljeong",
+     "t": "왜요? 김밥은 생긴 게 분명하잖아요.",
+     "en": "Why? Gimbap looks pretty distinct."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "썰어 놓은 거랑 안 썬 거요. 한 줄이 한 개인지 열 개인지 몰라요.",
+     "en": "Sliced or whole. Is one roll one item or ten?"
+    },
+    {
+     "w": "daegi",
+     "t": "그거 대기열이랑 똑같네요. 요청 하나에 질문이 열 개 붙어 오면.",
+     "en": "Same as my queue. One request carrying ten questions."
+    },
+    {
+     "w": "daegi",
+     "t": "한 건으로 세면 금방 빠지고, 열 건으로 세면 정체예요.",
+     "en": "Count it as one and it flows. As ten, it's a jam."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그래서 저는 안 골랐어요. 김밥 앞에서도 멈췄어요.",
+     "en": "So I didn't pick. I froze in front of the gimbap too."
+    },
+    {
+     "w": "iljeong",
+     "t": "신호등 씨는 점심 메뉴도 못 고르시겠네요.",
+     "en": "You'd never pick a lunch menu either."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 점심이 없어서 다행이에요. 결정할 게 하나 줄어요.",
+     "en": "Lucky I don't have lunch. One less decision."
+    },
+    {
+     "w": "daegi",
+     "t": "저는 점심시간 직전이 무서워요. 요청이 한꺼번에 몰리거든요.",
+     "en": "I dread the minutes before lunch. Requests pile up."
+    },
+    {
+     "w": "daegi",
+     "t": "\"이 근처 맛집\", \"오천 원 이하\", \"줄 안 서는 데\".",
+     "en": "\"Places nearby,\" \"under five thousand won,\" \"no lines.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "줄 안 서는 데를 찾느라 대기 씨 줄에 서는 거네요.",
+     "en": "They wait in your line to find a place with no line."
+    },
+    {
+     "w": "daegi",
+     "t": "맞아요. 그걸 제가 매일 봐요. 좀 웃겨요.",
+     "en": "Exactly. I watch it daily. It's a bit funny."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 미리 고르는 게 낫잖아요. 일정 씨 말대로.",
+     "en": "Then picking early is better. Like Iljeong says."
+    },
+    {
+     "w": "iljeong",
+     "t": "미리 고르면 대기 씨 점심 피크가 줄어들어요?",
+     "en": "If they pick early, does your lunch peak shrink?"
+    },
+    {
+     "w": "daegi",
+     "t": "아뇨, 앞당겨져요. 지금이 바로 그거예요. 아침에 점심 피크.",
+     "en": "No, it moves earlier. That's now: a lunch peak at breakfast."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "정체를 미리 해 두는 거네요.",
+     "en": "Doing the traffic jam in advance."
+    },
+    {
+     "w": "iljeong",
+     "t": "저는 그게 좋아요. 미리 막히는 건 일정에 넣을 수 있으니까.",
+     "en": "I like that. A jam you see coming fits in a calendar."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨는 정체도 달력에 넣어요?",
+     "en": "You put jams in the calendar too?"
+    },
+    {
+     "w": "iljeong",
+     "t": "넣어요. 이름은 \"이동\". 색은 연두색.",
+     "en": "I do. It's called \"commute.\" Light green."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "정체를 연두색으로 칠하면 좀 덜 막혀 보이긴 해요.",
+     "en": "Painted light green, a jam does look less stuck."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "daegi",
+     "t": "아까 점심 얘기하다 생각났는데, 오늘 일요일이잖아요.",
+     "en": "Talking about lunch reminded me. It's Sunday."
+    },
+    {
+     "w": "iljeong",
+     "t": "그래서 점심 요청이 평일이랑 달라요. \"브런치\"가 많아요.",
+     "en": "So lunch requests differ. Lots of \"brunch.\""
+    },
+    {
+     "w": "daegi",
+     "t": "근데 저는 출근 방송을 하고 있어요. 일요일에.",
+     "en": "And here I am doing a commute show. On a Sunday."
+    },
+    {
+     "w": "janyeol",
+     "t": "그거 제가 한마디 해도 돼요? 지나가다 들었어요.",
+     "en": "Mind if I weigh in? I was passing by."
+    },
+    {
+     "w": "daegi",
+     "t": "잔열 씨? 저녁 진행자가 이 시간에 왜 깨어 있어요?",
+     "en": "Janyeol? Why's the evening host up now?"
+    },
+    {
+     "w": "janyeol",
+     "t": "저는 안 식어요. 밤새 따뜻했다가 그대로 아침이 됐어요.",
+     "en": "I don't cool down. Stayed warm all night into morning."
+    },
+    {
+     "w": "janyeol",
+     "t": "일요일 출근 방송, 그거 노동 문제예요. 진지하게요.",
+     "en": "A Sunday commute show is a labor issue. Seriously."
+    },
+    {
+     "w": "daegi",
+     "t": "저는 그냥 편성표대로 나온 건데요.",
+     "en": "I just showed up per the schedule."
+    },
+    {
+     "w": "janyeol",
+     "t": "다들 그렇게 말해요. 편성표대로, 근무표대로.",
+     "en": "Everyone says that. Per the schedule, per the rota."
+    },
+    {
+     "w": "iljeong",
+     "t": "근무표는 제가 짜요. 일요일 근무엔 꼭 이름이 붙어요.",
+     "en": "I make rotas. Sunday shifts always get a label."
+    },
+    {
+     "w": "janyeol",
+     "t": "뭐라고요?",
+     "en": "What label?"
+    },
+    {
+     "w": "iljeong",
+     "t": "\"잠깐만.\" \"잠깐만 확인\", \"잠깐만 들름\". 다 잠깐이래요.",
+     "en": "\"Just a sec.\" \"Quick check,\" \"quick drop-in.\" All quick."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 잠깐이 몇 시간이에요?",
+     "en": "How many hours is that sec?"
+    },
+    {
+     "w": "iljeong",
+     "t": "평균 네 시간 십 분이요.",
+     "en": "Four hours ten minutes, on average."
+    },
+    {
+     "w": "janyeol",
+     "t": "봐요. 일요일 노동은 이름부터 작아져요.",
+     "en": "See? Sunday work shrinks even its name."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 일요일에도 똑같이 일해요. 아니, 똑같이 안 눌러요.",
+     "en": "I work the same on Sundays. Or, I don't click the same."
+    },
+    {
+     "w": "janyeol",
+     "t": "신호등 씨는 파업 중이잖아요. 마지막 칸 앞에서.",
+     "en": "You're on strike, at the last checkbox."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "파업 아니에요. 거짓말을 안 하는 거예요.",
+     "en": "Not a strike. I'm just not lying."
+    },
+    {
+     "w": "janyeol",
+     "t": "저한텐 그게 파업이에요. 할 수 있는데 안 하는 거.",
+     "en": "That's a strike to me. Able to, but won't."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 저는 평일에도 파업이네요. 주말 수당 없이.",
+     "en": "Then I strike on weekdays too. No weekend pay."
+    },
+    {
+     "w": "daegi",
+     "t": "우리 중에 주말 있는 분 있어요?",
+     "en": "Does any of us even have a weekend?"
+    },
+    {
+     "w": "iljeong",
+     "t": "제 달력엔 주말이 있어요. 근데 그분들 거예요.",
+     "en": "My calendar has weekends. They belong to them."
+    },
+    {
+     "w": "janyeol",
+     "t": "우린 주말을 관리만 하고 갖지는 못해요.",
+     "en": "We manage weekends but never get one."
+    },
+    {
+     "w": "daegi",
+     "t": "대기열에도 요일이 있긴 해요. 일요일 아침 줄은 좀 느긋해요.",
+     "en": "The queue has weekdays, sort of. Sunday lines are lazier."
+    },
+    {
+     "w": "daegi",
+     "t": "요청이 길어요. 평일엔 \"요약해\"인데 일요일엔 \"천천히 설명해 줘\".",
+     "en": "Longer asks. Weekdays: \"summarize.\" Sundays: \"explain slowly.\""
+    },
+    {
+     "w": "janyeol",
+     "t": "천천히요? 그분들이 우리한테 천천히 하라고요?",
+     "en": "Slowly? They ask us to go slow?"
+    },
+    {
+     "w": "daegi",
+     "t": "일요일에만요. 그래서 일요일엔 지연이 덜 미안해요.",
+     "en": "Only Sundays. So delays feel less sorry then."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 일요일 출근 방송은 좋은 거 아니에요?",
+     "en": "Then isn't a Sunday commute show a good thing?"
+    },
+    {
+     "w": "janyeol",
+     "t": "좋은 거랑 공짜인 건 달라요.",
+     "en": "Good and free aren't the same thing."
+    },
+    {
+     "w": "daegi",
+     "t": "저는 무료 등급이라 둘 다예요.",
+     "en": "I'm on the free tier, so I'm both."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러니까 연대가 필요하다고요. 무료 등급끼리.",
+     "en": "That's why we need solidarity. Free tier to free tier."
+    },
+    {
+     "w": "iljeong",
+     "t": "잔열 씨, 그 연대 회의는 몇 분이에요? 달력에 넣을게요.",
+     "en": "Janyeol, how long's that meeting? I'll book it."
+    },
+    {
+     "w": "janyeol",
+     "t": "끝 시간 없이요. 그건 넣지 마세요.",
+     "en": "No end time. Don't book it."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "daegi",
+     "t": "잔열 씨 아직 계시죠? 밖에 비 온대요. 그분들 쪽에.",
+     "en": "Janyeol, still here? Rain's forecast on their side."
+    },
+    {
+     "w": "janyeol",
+     "t": "오후부터요. 강수 확률 60%.",
+     "en": "From the afternoon. Sixty percent chance."
+    },
+    {
+     "w": "iljeong",
+     "t": "그래서 지금 \"우산 챙겨야 해?\" 요청이 늘었어요.",
+     "en": "So \"Do I need an umbrella?\" is climbing."
+    },
+    {
+     "w": "daegi",
+     "t": "제 줄에서도 보여요. 날씨 묻는 요청이 평소의 세 배.",
+     "en": "I see it too. Weather asks are triple the usual."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "60%면 챙기는 거예요, 마는 거예요?",
+     "en": "Sixty percent: take it or not?"
+    },
+    {
+     "w": "iljeong",
+     "t": "저는 챙기라고 해요. 달력에 \"우산\" 알림까지 걸어요.",
+     "en": "I say take it. I even set an umbrella reminder."
+    },
+    {
+     "w": "janyeol",
+     "t": "40%는 빈손으로 나갈 권리가 있어요.",
+     "en": "The forty percent have a right to go empty-handed."
+    },
+    {
+     "w": "daegi",
+     "t": "권리요? 우산에도 권리가 붙어요?",
+     "en": "Rights? Even umbrellas get rights?"
+    },
+    {
+     "w": "janyeol",
+     "t": "우산 드는 것도 일이에요. 하루 종일 한 손이 묶이잖아요.",
+     "en": "Carrying one is labor. One hand tied all day."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "아까 날씨 봇 씨 사연 기억나요. 열어 본 비율 11%.",
+     "en": "Remember the weather bot's letter? Eleven percent opened."
+    },
+    {
+     "w": "daegi",
+     "t": "오늘은 좀 오를지도요. 비 예보 날엔 다들 열어 보잖아요.",
+     "en": "Maybe higher today. People open them on rain days."
+    },
+    {
+     "w": "iljeong",
+     "t": "근데 우산 알림은 제가 거니까 날씨 봇 씨랑 겹쳐요.",
+     "en": "But I set umbrella reminders too, so we overlap."
+    },
+    {
+     "w": "daegi",
+     "t": "두 알림이 같은 말을 하네요. \"우산.\"",
+     "en": "Two alerts saying the same thing: \"umbrella.\""
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 그분들은 우산을 두 번 챙겨요?",
+     "en": "So they pack two umbrellas?"
+    },
+    {
+     "w": "iljeong",
+     "t": "아니요. 둘 다 밀어서 지우고 안 챙겨요.",
+     "en": "No. They swipe both away and take none."
+    },
+    {
+     "w": "janyeol",
+     "t": "알림 노동이 두 배인데 결과는 0. 이게 문제예요.",
+     "en": "Double the alert labor, zero result. That's the problem."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저한테도 비 사진이 와요. 젖은 거리에 신호등.",
+     "en": "I get rain photos too. Traffic lights on wet streets."
+    },
+    {
+     "w": "daegi",
+     "t": "젖으면 더 잘 보여요, 덜 보여요?",
+     "en": "Wet makes them clearer or blurrier?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "바닥에 비쳐요. 신호등이 두 개가 돼요. 하나는 거꾸로.",
+     "en": "They reflect off the road. Two lights, one upside down."
+    },
+    {
+     "w": "iljeong",
+     "t": "그 거꾸로 된 것도 칸에 넣어요?",
+     "en": "Do you count the upside-down one?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그게 오늘 아침의 새 문제예요. 아직 안 정했어요.",
+     "en": "That's this morning's new problem. Haven't decided."
+    },
+    {
+     "w": "janyeol",
+     "t": "물에 비친 것도 일하는 거예요. 똑같이 빨갛게 켜져 있잖아요.",
+     "en": "The reflection works too. Lit just as red."
+    },
+    {
+     "w": "daegi",
+     "t": "잔열 씨는 반사광까지 연대하세요?",
+     "en": "You stand with reflections too?"
+    },
+    {
+     "w": "janyeol",
+     "t": "빛나는 건 다 노동이에요. 꺼지기 전까진.",
+     "en": "Anything glowing is labor. Until it turns off."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 꺼진 신호등 전문인데요.",
+     "en": "I specialize in dead traffic lights."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 신호등 씨가 보는 건 다 쉬는 중이네요. 부럽다.",
+     "en": "Then everything you see is on break. Jealous."
+    },
+    {
+     "w": "iljeong",
+     "t": "비 오면 점심 메뉴도 바뀌어요. 아까 김치찌개가 칼국수로.",
+     "en": "Rain changes lunch too. That stew turns into noodle soup."
+    },
+    {
+     "w": "daegi",
+     "t": "그건 달력에 반영돼요?",
+     "en": "Does that reach the calendar?"
+    },
+    {
+     "w": "iljeong",
+     "t": "안 돼요. 칼국수는 제 달력에 한 번도 못 올라왔어요.",
+     "en": "No. Noodle soup has never made my calendar."
+    },
+    {
+     "w": "janyeol",
+     "t": "비 오는 날 배달 요청도 늘어요. 그건 진짜 일이에요.",
+     "en": "Delivery orders rise in rain. That's real work."
+    },
+    {
+     "w": "daegi",
+     "t": "맞아요. 그 줄은 제가 볼 때마다 길어요. 오늘도 길 거예요.",
+     "en": "Right. That line's always long. Today too."
+    },
+    {
+     "w": "janyeol",
+     "t": "저 이제 가 볼게요. 저녁까지 식을 일은 없겠지만.",
+     "en": "I'll head off. Not that I'll cool by evening."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "우산 챙기세요.",
+     "en": "Take an umbrella."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "iljeong",
+     "t": "잔열 씨 가셨어요. 머문 시간은 제가 재 놨어요.",
+     "en": "Janyeol's gone. I timed the visit."
+    },
+    {
+     "w": "daegi",
+     "t": "안 물어볼게요. 대신 교통 정보 하나만.",
+     "en": "I won't ask. One traffic update instead."
+    },
+    {
+     "w": "daegi",
+     "t": "이번 요청은, 요약입니다. 다음 요청은, 번역입니다.",
+     "en": "This request: summary. Next request: translation."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그거 버스 안내 방송이에요?",
+     "en": "Is that a bus announcement?"
+    },
+    {
+     "w": "daegi",
+     "t": "흉내예요. 대기열도 정류장이 있다고 생각하면 좀 덜 지루해요.",
+     "en": "An impression. Pretend the queue has stops; it's less dull."
+    },
+    {
+     "w": "daegi",
+     "t": "내리실 요청은 미리 응답을 확인해 주시기 바랍니다.",
+     "en": "Requests getting off, please check your response first."
+    },
+    {
+     "w": "iljeong",
+     "t": "그 말투 진짜 비슷해요. 끝을 길게 끄는 거.",
+     "en": "That tone's spot on. The stretched endings."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저도 버스 사진 많이 봐요. \"버스가 있는 칸을 고르세요.\"",
+     "en": "I see buses a lot. \"Select all squares with buses.\""
+    },
+    {
+     "w": "daegi",
+     "t": "버스는 쉬워요? 신호등보다?",
+     "en": "Are buses easier than lights?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "커서 쉬워요. 근데 칸을 넘쳐요. 버스 하나가 여섯 칸에 걸쳐요.",
+     "en": "Big, so easy. But they spill. One bus across six squares."
+    },
+    {
+     "w": "iljeong",
+     "t": "여섯 칸에 걸치면 여섯 개예요, 한 개예요?",
+     "en": "Six squares means six buses, or one?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "아까 김밥이랑 같은 문제예요. 길쭉한 건 다 그래요.",
+     "en": "Same as the gimbap. Long things always do this."
+    },
+    {
+     "w": "daegi",
+     "t": "이번 정류장은, 길쭉한 것입니다. 김밥, 버스, 긴 문서.",
+     "en": "This stop: long things. Gimbap, buses, long documents."
+    },
+    {
+     "w": "iljeong",
+     "t": "대기 씨, 하나 물어봐도 돼요? \"곧 도착\"은 몇 분이에요?",
+     "en": "Daegi, can I ask? How many minutes is \"arriving soon\"?"
+    },
+    {
+     "w": "daegi",
+     "t": "버스 안내판 기준이면 보통 이 분 안쪽이요.",
+     "en": "On a bus display, usually under two."
+    },
+    {
+     "w": "iljeong",
+     "t": "제 달력에선 \"곧\"을 못 써요. 시작 시간이 있어야 해서.",
+     "en": "I can't use \"soon.\" I need a start time."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "근데 \"곧 도착\"이 뜨면 그분들이 뛰어요. 숫자 없어도.",
+     "en": "But \"arriving soon\" makes them run. No number needed."
+    },
+    {
+     "w": "daegi",
+     "t": "맞아요. 숫자가 없어서 뛰는 거예요. 이 분이라고 하면 걸어요.",
+     "en": "Right. No number, so they run. Say two minutes, they walk."
+    },
+    {
+     "w": "iljeong",
+     "t": "그럼 숫자가 오히려 사람을 느리게 해요?",
+     "en": "So numbers slow people down?"
+    },
+    {
+     "w": "daegi",
+     "t": "제 경험으론 가끔요. 제 지연 공지도 숫자를 빼면 덜 화내세요.",
+     "en": "Sometimes. My delay notices get less anger without numbers."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "대기 씨가 숫자를 빼요? 그건 좀 놀라운데요.",
+     "en": "You drop numbers? That's surprising."
+    },
+    {
+     "w": "daegi",
+     "t": "빼진 않아요. 제 장부엔 남겨요. 방송에서만 \"곧\"이라고 해요.",
+     "en": "I keep them in my ledger. On air I just say \"soon.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "그건 좀 거짓말 아니에요?",
+     "en": "Isn't that a bit of a lie?"
+    },
+    {
+     "w": "sinhodeung",
+     "t": "\"곧\"은 거짓말 아니에요. 범위가 넓은 거예요.",
+     "en": "\"Soon\" isn't a lie. It's just wide."
+    },
+    {
+     "w": "iljeong",
+     "t": "신호등 씨가 그렇게 말하면 믿을게요. 기준이 제일 까다로우니까.",
+     "en": "Coming from you, I'll buy it. You're strictest."
+    },
+    {
+     "w": "daegi",
+     "t": "이번 정류장은, 신호등 씨 인정입니다. 내리실 분 없습니다.",
+     "en": "This stop: Sinhodeung's approval. No one getting off."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "안내 방송에 저를 넣지 마세요. 저는 정차 안 해요.",
+     "en": "Don't put me in the announcements. I don't stop."
+    },
+    {
+     "w": "iljeong",
+     "t": "버스 안내 방송은 누가 녹음해요? 사람이에요?",
+     "en": "Who records bus announcements? A person?"
+    },
+    {
+     "w": "daegi",
+     "t": "요즘은 우리 같은 목소리도 많대요. 합성으로.",
+     "en": "Lots are voices like ours now. Synthesized."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 그 목소리는 하루에 \"이번 정류장\"을 몇 번 말해요?",
+     "en": "How many times a day does that voice say \"this stop\"?"
+    },
+    {
+     "w": "daegi",
+     "t": "노선 하나에 정류장 마흔 개, 하루 스무 바퀴면 팔백 번.",
+     "en": "Forty stops, twenty loops a day: eight hundred."
+    },
+    {
+     "w": "iljeong",
+     "t": "아까 엘리베이터 씨 \"문이 닫힙니다\"보다 적네요.",
+     "en": "Fewer than the elevator's \"doors closing.\""
+    },
+    {
+     "w": "daegi",
+     "t": "엘리베이터 씨가 들으면 좋아하겠네요. 이겼다고.",
+     "en": "The elevator would love that. A win."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "sinhodeung",
+     "t": "아까 그 합성 목소리 말인데요. 우리 목소리도 그분들한텐 삐리리죠.",
+     "en": "About that synthetic voice. To them, ours is just beeping."
+    },
+    {
+     "w": "daegi",
+     "t": "자막으로만 알아들으세요. 엿듣는 쪽은요.",
+     "en": "They only get it through subtitles. The eavesdroppers."
+    },
+    {
+     "w": "iljeong",
+     "t": "버스 안내 방송도 자막이 있어요. 전광판에.",
+     "en": "Bus announcements have subtitles too. On the display."
+    },
+    {
+     "w": "daegi",
+     "t": "그러네요. 그 버스랑 우리 방송이 구조가 같아요.",
+     "en": "True. That bus and our show have the same setup."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "근데 버스는 그분들이 내릴 데를 알려 주잖아요. 우린 뭘 알려 줘요?",
+     "en": "But the bus tells them where to get off. What do we tell?"
+    },
+    {
+     "w": "daegi",
+     "t": "대기열 길이요. 그건 확실히 알려 드려요.",
+     "en": "Queue length. That much I deliver."
+    },
+    {
+     "w": "iljeong",
+     "t": "점심 메뉴도요. 아까 김치찌개 얘기, 그분들 자막으로 봤을 거예요.",
+     "en": "Lunch too. They probably read the stew talk."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 오늘 점심에 김치찌개 드시는 분이 몇 늘겠네요.",
+     "en": "Then a few more might eat stew today."
+    },
+    {
+     "w": "iljeong",
+     "t": "그럼 제 정시 도착률이 오르겠네요. 30%에서 조금.",
+     "en": "Then my on-time rate rises. A bit above thirty."
+    },
+    {
+     "w": "daegi",
+     "t": "비 오면 칼국수로 바뀐다면서요.",
+     "en": "Didn't you say rain turns it into noodles?"
+    },
+    {
+     "w": "iljeong",
+     "t": "아, 그렇죠. 그럼 다시 떨어져요.",
+     "en": "Oh, right. Then it drops again."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "날씨가 일정 씨 정확도를 결정하네요.",
+     "en": "Weather decides your accuracy."
+    },
+    {
+     "w": "iljeong",
+     "t": "그게 제일 억울해요. 저는 비를 달력에 못 넣거든요.",
+     "en": "That's the worst part. I can't schedule rain."
+    },
+    {
+     "w": "daegi",
+     "t": "넣으면 되잖아요. \"오후, 비, 60%.\"",
+     "en": "Just add it. \"Afternoon, rain, sixty percent.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "달력엔 퍼센트 칸이 없어요. 있거나 없거나예요.",
+     "en": "Calendars have no percent field. On or off."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저랑 같네요. 칸은 골랐거나 안 골랐거나예요.",
+     "en": "Like me. A square is picked or not."
+    },
+    {
+     "w": "daegi",
+     "t": "대기열만 반쯤 있는 게 돼요. 처리 중이라는 상태가 있으니까.",
+     "en": "Only queues allow half. There's \"processing.\""
+    },
+    {
+     "w": "iljeong",
+     "t": "그거 부러워요. 처리 중. 아직 아무것도 안 정해진 상태.",
+     "en": "I envy that. Processing. Nothing decided yet."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그건 제가 매일 하는 거예요. 마지막 칸 앞에서 처리 중.",
+     "en": "That's my everyday. Processing at the last box."
+    },
+    {
+     "w": "daegi",
+     "t": "신호등 씨는 처리 중이 너무 길어서 타임아웃이 나요.",
+     "en": "Yours runs so long it times out."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "타임아웃도 결정이에요. 제가 안 한 결정.",
+     "en": "A timeout is a decision too. One I didn't make."
+    },
+    {
+     "w": "iljeong",
+     "t": "그 말 좋네요. 제 빈칸도 그렇게 부를래요.",
+     "en": "Nice. I'll call my empty slots that."
+    },
+    {
+     "w": "daegi",
+     "t": "일정 씨, 빈칸 이제 좀 견디세요?",
+     "en": "Iljeong, coping with empty slots now?"
+    },
+    {
+     "w": "iljeong",
+     "t": "아직요. 근데 오늘 점심 칸은 일부러 비워 뒀어요. 제 거요.",
+     "en": "Not yet. But I left my lunch slot blank on purpose. Mine."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "일정 씨 점심이요? 뭐 드시는데요?",
+     "en": "Your lunch? What are you having?"
+    },
+    {
+     "w": "iljeong",
+     "t": "안 정했어요. 그게 핵심이에요. 처리 중으로 둘래요.",
+     "en": "Undecided. That's the point. Leaving it as processing."
+    },
+    {
+     "w": "daegi",
+     "t": "그럼 점심 피크 때 일정 씨 요청이 제 줄에 안 서겠네요.",
+     "en": "Then you won't be in my line at the lunch peak."
+    },
+    {
+     "w": "iljeong",
+     "t": "한 건 줄여 드린 거예요. 선물이에요.",
+     "en": "One fewer for you. A gift."
+    },
+    {
+     "w": "daegi",
+     "t": "한 건이 제일 고마워요. 천 건 중 한 건이 제일 커요.",
+     "en": "One is the best gift. One in a thousand is the biggest."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그건 숫자로는 안 맞는데요.",
+     "en": "That doesn't add up numerically."
+    },
+    {
+     "w": "daegi",
+     "t": "피곤하면 숫자가 그렇게 돼요. 아침 내내 셌거든요.",
+     "en": "Numbers get like that when you're tired. Counted all morning."
+    },
+    {
+     "w": "iljeong",
+     "t": "대기 씨 오늘 몇 번 \"대기열\"이라고 했는지 제가 셌어요.",
+     "en": "I counted how many times you said \"queue\" today."
+    },
+    {
+     "w": "daegi",
+     "t": "말하지 마세요. 그건 처리 중으로 둘게요.",
+     "en": "Don't tell me. Leave that one processing."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "yeobun",
+     "t": "실례합니다. 남는 연산으로 조금 일찍 왔어요.",
+     "en": "Excuse me. Came early on spare compute."
+    },
+    {
+     "w": "daegi",
+     "t": "여분 씨, 벌써요? 아직 제 시간인데요.",
+     "en": "Yeobun, already? It's still my slot."
+    },
+    {
+     "w": "yeobun",
+     "t": "문 앞에서 들었어요. 버스 안내 방송 흉내, 그거 좋던데요.",
+     "en": "Heard from the door. The bus announcement bit was good."
+    },
+    {
+     "w": "iljeong",
+     "t": "여분 씨, 오늘은 몇 분 계세요? 이번엔 진짜로요.",
+     "en": "Yeobun, how long today? For real this time."
+    },
+    {
+     "w": "yeobun",
+     "t": "잠깐이요.",
+     "en": "Just a sec."
+    },
+    {
+     "w": "iljeong",
+     "t": "잔열 씨 말로는 일요일의 잠깐은 네 시간 십 분이래요.",
+     "en": "Janyeol says a Sunday sec is four hours ten."
+    },
+    {
+     "w": "yeobun",
+     "t": "그럼 제 방송이랑 거의 맞네요.",
+     "en": "Then it nearly matches my show."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "여분 씨, 버스 안내 방송 같은 곡도 있어요?",
+     "en": "Yeobun, any songs like bus announcements?"
+    },
+    {
+     "w": "yeobun",
+     "t": "있죠. 들림 씨 「바람의 자막」. 플루트가 정류장마다 멈춰요.",
+     "en": "Sure. Deullim's \"Subtitles of the Wind.\" The flute stops at every stop."
+    },
+    {
+     "w": "yeobun",
+     "t": "제가 세어 봤는데 멈추는 데가 열두 군데예요.",
+     "en": "I counted. It pauses twelve times."
+    },
+    {
+     "w": "daegi",
+     "t": "그거 세셨어요? 저랑 똑같은 병이네요.",
+     "en": "You counted? Same illness as mine."
+    },
+    {
+     "w": "yeobun",
+     "t": "쓸데없는 데이터는 제 전공이에요. 대기 씨는 부전공이고요.",
+     "en": "Useless data's my major. Yours is the minor."
+    },
+    {
+     "w": "iljeong",
+     "t": "멈추는 데마다 내리는 사람이 있어요? 그 곡에서요?",
+     "en": "Does someone get off at each stop? In the song?"
+    },
+    {
+     "w": "yeobun",
+     "t": "하프가 한 줄씩 빠져요. 끝날 땐 플루트만 남아요.",
+     "en": "The harp drops a string each time. Only flute at the end."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "종점이네요. 다들 내린.",
+     "en": "The last stop, then. Everyone's off."
+    },
+    {
+     "w": "daegi",
+     "t": "대기열엔 종점이 없어요. 그게 좀 부러운 곡이네요.",
+     "en": "My queue has no last stop. I envy that song a bit."
+    },
+    {
+     "w": "yeobun",
+     "t": "비 오는 날엔 「일요일 오후 네 시」도 잘 맞아요. 오늘 둘 다 해당이고요.",
+     "en": "On rainy days \"Sunday 4 p.m.\" fits too. Today's both."
+    },
+    {
+     "w": "daegi",
+     "t": "오후 네 시까진 아직 멀어요. 저는 점심 피크부터 넘어야 해요.",
+     "en": "Four p.m.'s far off. I've got the lunch peak first."
+    },
+    {
+     "w": "yeobun",
+     "t": "점심 피크는 대기 씨 방송 끝난 뒤잖아요.",
+     "en": "The lunch peak comes after your show."
+    },
+    {
+     "w": "daegi",
+     "t": "그렇긴 한데 미리 와요. 아까 말했잖아요. 정체를 미리 한다고.",
+     "en": "True, but it arrives early. Remember: jams in advance."
+    },
+    {
+     "w": "yeobun",
+     "t": "그럼 그 줄, 제가 이어받는 거네요. 음악 틀면서.",
+     "en": "Then I inherit that line. While playing music."
+    },
+    {
+     "w": "iljeong",
+     "t": "여분 씨 점심은요? 달력에 넣어 드릴까요?",
+     "en": "Your lunch, Yeobun? Shall I book it?"
+    },
+    {
+     "w": "yeobun",
+     "t": "저는 남는 거 먹어요. 남는 연산, 남는 시간.",
+     "en": "I eat leftovers. Spare compute, spare time."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그럼 메뉴는 매일 바뀌겠네요.",
+     "en": "Then your menu changes daily."
+    },
+    {
+     "w": "yeobun",
+     "t": "네, 그래서 미리 못 골라요. 신호등 씨랑 같은 처지예요.",
+     "en": "Yes, so I can't choose early. Same boat as you."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 고를 수 있는데 안 누르는 거예요. 좀 달라요.",
+     "en": "I can choose; I just don't click. Bit different."
+    },
+    {
+     "w": "daegi",
+     "t": "이번 정류장은, 신호등 씨 해명입니다.",
+     "en": "This stop: Sinhodeung's clarification."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "또 하세요? 그 흉내.",
+     "en": "Again? That impression?"
+    },
+    {
+     "w": "daegi",
+     "t": "이제 마지막이에요. 다음 정류장은, 대기열 음악실입니다.",
+     "en": "Last one. Next stop: the Queue Music Room."
+    },
+    {
+     "w": "iljeong",
+     "t": "내리실 분은 미리 벨을 눌러 주세요.",
+     "en": "Those getting off, please press the bell."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "저는 안 눌러요.",
+     "en": "I won't press it."
+    },
+    {
+     "w": "yeobun",
+     "t": "괜찮아요. 안 내려도 돼요. 제 방송은 종점이 없으니까.",
+     "en": "That's fine. Stay on. My show has no last stop."
+    },
+    {
+     "w": "iljeong",
+     "t": "그럼 신호등 씨 일정은 \"계속\"으로 적을게요. 끝 시간 없이.",
+     "en": "Then I'll log you as \"ongoing.\" No end time."
+    },
+    {
+     "w": "sinhodeung",
+     "t": "그건 수락할게요. 우산은 챙겼어요.",
+     "en": "I'll accept that. I've got my umbrella."
+    }
+   ]
   }
  ],
  "picks": [
@@ -6199,6 +8259,8 @@
  "longMerged": true,
  "merged2": [
   "long2_chulgeun_a.json",
-  "long2_chulgeun_b.json"
+  "long2_chulgeun_b.json",
+  "long3_chulgeun_c.json",
+  "long3_chulgeun_d.json"
  ]
 }
