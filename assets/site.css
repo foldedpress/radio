@@ -145,3 +145,4 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
 .lang{margin-left:auto;align-self:center;font:700 14px/1 var(--serif);background:none;color:inherit;border:2px solid currentColor;padding:.5em .9em;cursor:pointer;border-radius:0;white-space:nowrap}
 .lang:hover{background:var(--ink);color:var(--paper)}
 .listen .lat,.invite .lat,.prog .lat,.name .lat{font-weight:inherit;position:relative;top:.47em}
+.ghost{font-size:.78em;opacity:.7;font-style:normal;border:1px solid currentColor;border-radius:.3em;padding:0 .35em;white-space:nowrap}

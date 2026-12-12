@@ -76,7 +76,7 @@ async function cueFor(date) {
 async function refreshCue() {
   const date = kstDate(nowMs()), old = D.cues[date];
   if (!old || old.rerunOf || location.search.includes('at=')) return;
-  try { const c = await getJSON('data/cue/' + date + '.json'); if (c.built && c.built !== old.built) { c.date = date; Object.assign(D.hosts, c.cast || {}); D.cues[date] = c; } } catch (e) {}
+  try { const c = await getJSON('data/cue/' + date + '.json'); if (c.built && c.built !== old.built) { c.date = date; Object.assign(D.hosts, c.cast || {}); D.cues[date] = c; renderGrid(); } } catch (e) {}
 }
 /* ── 지금 무엇이 나가는가 ───────────────────────── */
 function itemAt(cue, sec) {
@@ -112,6 +112,21 @@ function audioInit() {
   musicBus = ctx.createGain(); musicBus.gain.value = 0.55; musicBus.connect(duck);
   voiceBus = ctx.createGain(); voiceBus.gain.value = 0.42; voiceBus.connect(master);
   loadSamples();
+}
+// iPhone은 무음 스위치를 켜 두면 Web Audio를 벨소리 채널로 보내 소리가 안 난다.
+// 미디어 재생으로 알리고(Safari 16.4+), 옛 기기는 무음 <audio>를 함께 틀어 재생 채널로 바꾼다.
+let silentEl = null;
+function mobileUnlock(on) {
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+  if (!silentEl) {
+    const n = 4000, buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
+    const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+    w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVE'); w(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 16000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+    silentEl = document.createElement('audio'); silentEl.src = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+    silentEl.loop = true; silentEl.setAttribute('playsinline', ''); silentEl.preload = 'auto';
+  }
+  if (on) silentEl.play().catch(() => {}); else silentEl.pause();
 }
 async function loadSamples() {
   const list = (D.index && D.index.samples) || {};
@@ -453,7 +468,7 @@ function render() {
   const pgEn = (show && show.en) || (pg && D.programs.shows[pg.id] && D.programs.shows[pg.id].en);
   if (EN) ui.prog.innerHTML = '<b class="lat">' + esc(pgEn || 'Susingeobu') + '</b>'; else ui.prog.textContent = pgName || '수신거부';
   const hs = (it && it.h) || show.hosts || [];
-  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(EN && x.en ? x.en : x.name) + '</b> <i>' + esc(x.modelLabel || x.model || '') + '</i></span>' : ''; }).join('');
+  ui.host.innerHTML = hs.map((h) => { const x = D.hosts[h]; return x ? '<span class="h"><b>' + esc(EN && x.en ? x.en : x.name) + '</b> <i>' + esc(modelLabel(x)) + '</i></span>' : ''; }).join('') + ghostTag(progId);
   ui.rerun.hidden = !(it && (it.rerun || cue.rerunOf));
   // 자막
   let capHTML = '';
@@ -484,9 +499,16 @@ function cap(L, frac) {
     ;
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+// 진행 모델의 무료 한도가 떨어져 Claude가 대본을 대신 쓴 날은 그렇다고 밝힌다
+function modelLabel(x) { const m = x.modelLabel || x.model || ''; return siteLang() === 'en' ? m.replace('무료 등급', 'free tier').replace(' 무료)', ' free)') : m; }
+function ghostTag(show) {
+  const c = D.cues[kstDate(nowMs())], g = c && c.ghost && c.ghost[show]; if (!g) return '';
+  const hs = ((D.programs.shows[show] || {}).hosts || []); if (hs.length && hs.every((h) => /claude/i.test((D.hosts[h] || {}).model || ''))) return '';
+  return ' <span class="ghost">' + esc(g === 'full' ? tr('대본 대필: Claude Opus 5.5', 'script ghostwritten by Claude Opus 5.5') : tr('대본 일부 대필: Claude Opus 5.5', 'script partly ghostwritten by Claude Opus 5.5')) + '</span>';
+}
 function renderGrid() {
   const g = D.programs.grid || []; const el = $('#grid');
-  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(siteLang() === 'en' && H.en ? H.en : H.name) + ' <i>' + esc(H.modelLabel || H.model) + '</i>' : ''; }).join(', ');
+  el.innerHTML = g.map((x) => { const s = D.programs.shows[x.show] || {}; const hs = (s.hosts || []).map((h) => { const H = D.hosts[h]; return H ? esc(siteLang() === 'en' && H.en ? H.en : H.name) + ' <i>' + esc(modelLabel(H)) + '</i>' : ''; }).join(', ') + ghostTag(x.show);
     return '<li data-id="' + x.show + '"><time>' + x.start + '–' + x.end + '</time><b>' + esc((siteLang() === 'en' && s.en) || s.name || x.show) + '</b><span>' + (hs || '<i>' + tr('진행자 없음 · 재방송과 음악', 'No host · reruns and music') + '</i>') + '</span></li>'; }).join('');
 }
 function renderLetters() {
@@ -521,10 +543,16 @@ async function start() {
   const btn = $('#listen');
   btn.addEventListener('click', async () => {
     if (!ctx) { audioInit(); setInterval(tick, 200); }
-    if (ctx.state === 'suspended') await ctx.resume();
+    mobileUnlock(btn.dataset.on !== '1');
+    if (ctx.state !== 'running') await ctx.resume().catch(() => {});
     if (btn.dataset.on === '1') { await ctx.suspend(); btn.dataset.on = '0'; btn.querySelector('span').innerHTML = window.tr ? tr('라디오 엿듣기', '<b class="lat">Eavesdrop</b>') : '라디오 엿듣기'; btn.setAttribute('aria-pressed', 'false'); }
-    else { done.clear(); btn.dataset.on = '1'; btn.querySelector('span').innerHTML = window.tr ? tr('그만 엿듣기', '<b class="lat">Stop</b>') : '그만 엿듣기'; btn.setAttribute('aria-pressed', 'true'); if (ctx.state === 'suspended') await ctx.resume(); }
+    else { done.clear(); btn.dataset.on = '1'; btn.querySelector('span').innerHTML = window.tr ? tr('그만 엿듣기', '<b class="lat">Stop</b>') : '그만 엿듣기'; btn.setAttribute('aria-pressed', 'true'); if (ctx.state !== 'running') await ctx.resume().catch(() => {}); }
   });
+  // 휴대폰: 화면이 꺼졌다 켜지거나 전화로 끊기면(iOS 'interrupted') 다시 잇는다
+  const wake = () => { if (ctx && btn.dataset.on === '1' && ctx.state !== 'running' && document.visibilityState === 'visible') { done.clear(); ctx.resume().catch(() => {}); mobileUnlock(true); } };
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('pageshow', wake);
+  document.addEventListener('touchend', wake, { passive: true });
 }
 window.RADIO = { D, nowMs, realize, songLength, syllables, sayEvents, itemAt, programAt,
   state() { const now = nowMs(), date = kstDate(now), sec = kstSec(now), cue = D.cues[date];
