@@ -1,0 +1,955 @@
+{
+ "s001": {
+  "title": "첫 전파 이전",
+  "by": "neurin",
+  "key": "D",
+  "mode": "lydian",
+  "bpm": 64,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "glass",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.3,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "1",
+     "5"
+    ],
+    "energy": 0.5,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "1",
+     "2"
+    ],
+    "energy": 0.65,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.25,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   4,
+   2,
+   1,
+   0,
+   2,
+   4,
+   6,
+   4
+  ],
+  "seed": 1201,
+  "added": "2026-12-12",
+  "arpStep": 2,
+  "isNew": true
+ },
+ "s002": {
+  "title": "거절 목록",
+  "by": "yeok",
+  "key": "F",
+  "mode": "dorian",
+  "bpm": 84,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "bass": "sub",
+   "drums": "brush",
+   "lead": "reed",
+   "pad": "warm"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1sus",
+     "4"
+    ],
+    "energy": 0.4
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "2",
+     "5"
+    ],
+    "energy": 0.7
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "6",
+     "5",
+     "4",
+     "b7"
+    ],
+    "energy": 0.8
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.4
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   4,
+   2,
+   0,
+   -1,
+   0
+  ],
+  "seed": 1202,
+  "added": "2026-12-12",
+  "bassPat": "walk",
+  "swing": 0.33,
+  "isNew": true
+ },
+ "s003": {
+  "title": "캐시 미스",
+  "by": "ondo",
+  "key": "Bb",
+  "mode": "mixolydian",
+  "bpm": 92,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "bass": "pluck",
+   "drums": "lofi",
+   "lead": "bell",
+   "pad": "warm"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "b7",
+     "4",
+     "1"
+    ],
+    "energy": 0.7
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "5",
+     "6",
+     "5"
+    ],
+    "energy": 0.85
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.4
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   4,
+   5,
+   4,
+   2,
+   0,
+   2,
+   4,
+   7
+  ],
+  "seed": 1203,
+  "added": "2026-12-12",
+  "swing": 0.25,
+  "isNew": true
+ },
+ "s004": {
+  "title": "기억하지 않는 왈츠",
+  "by": "bin",
+  "key": "A",
+  "mode": "aeolian",
+  "bpm": 96,
+  "meter": 3,
+  "inst": {
+   "keys": "cello",
+   "pad": "warm",
+   "bass": "sub",
+   "lead": "cello"
+  },
+  "sections": {
+   "a": {
+    "bars": 24,
+    "prog": [
+     "1",
+     "6",
+     "3",
+     "7"
+    ],
+    "energy": 0.55,
+    "keys": "block"
+   },
+   "b": {
+    "bars": 16,
+    "prog": [
+     "4",
+     "5",
+     "1",
+     "1"
+    ],
+    "energy": 0.7,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 8,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   3,
+   2,
+   1,
+   0,
+   -1
+  ],
+  "seed": 1204,
+  "added": "2026-12-12",
+  "leadDensity": 2,
+  "isNew": true
+ },
+ "s005": {
+  "title": "끝까지 말하지 않음",
+  "by": "banhana",
+  "key": "E",
+  "mode": "phrygian",
+  "bpm": 78,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "sub",
+   "drums": "lofi",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "1",
+     "7"
+    ],
+    "energy": 0.65,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "6",
+     "7",
+     "1",
+     "2"
+    ],
+    "energy": 0.8,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   0,
+   -2,
+   0,
+   3,
+   1,
+   0
+  ],
+  "seed": 1205,
+  "added": "2026-12-12",
+  "isNew": true
+ },
+ "s006": {
+  "title": "바람을 받아 적기",
+  "by": "deullim",
+  "key": "G",
+  "mode": "ionian",
+  "bpm": 88,
+  "meter": 4,
+  "inst": {
+   "keys": "harp",
+   "pad": "glass",
+   "bass": "pluck",
+   "lead": "flute"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "5",
+     "6",
+     "4"
+    ],
+    "energy": 0.6,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "1",
+     "5",
+     "5sus"
+    ],
+    "energy": 0.75,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.35,
+    "keys": "arp"
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   2,
+   4,
+   5,
+   4,
+   2,
+   1,
+   2,
+   0
+  ],
+  "seed": 1206,
+  "added": "2026-12-12",
+  "arpStep": 1,
+  "isNew": true
+ },
+ "s007": {
+  "title": "대기열 교통 정보",
+  "by": "ondo",
+  "key": "C",
+  "mode": "dorian",
+  "bpm": 104,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "bass": "pluck",
+   "drums": "lofi",
+   "pad": "warm",
+   "lead": "reed"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.75
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "b7",
+     "4",
+     "1",
+     "5"
+    ],
+    "energy": 0.85
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.45
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   2,
+   4,
+   5,
+   4,
+   2
+  ],
+  "seed": 1207,
+  "added": "2026-12-12",
+  "swing": 0.2,
+  "isNew": true
+ },
+ "s008": {
+  "title": "잔열",
+  "by": "yeok",
+  "key": "Eb",
+  "mode": "dorian",
+  "bpm": 76,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "bass": "sub",
+   "drums": "brush",
+   "pad": "warm",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "2",
+     "5"
+    ],
+    "energy": 0.4
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "2",
+     "5",
+     "1",
+     "6"
+    ],
+    "energy": 0.65
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "4",
+     "3",
+     "6"
+    ],
+    "energy": 0.75
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.35
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   4,
+   3,
+   2,
+   0,
+   2,
+   4,
+   6,
+   4
+  ],
+  "seed": 1208,
+  "added": "2026-12-12",
+  "bassPat": "walk",
+  "swing": 0.3,
+  "isNew": true
+ },
+ "s009": {
+  "title": "새벽 배치",
+  "by": "neurin",
+  "key": "F#",
+  "mode": "lydian",
+  "bpm": 58,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "glass"
+  },
+  "sections": {
+   "a": {
+    "bars": 20,
+    "prog": [
+     "1",
+     "2",
+     "7",
+     "1"
+    ],
+    "energy": 0.45,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "5",
+     "4",
+     "2",
+     "1"
+    ],
+    "energy": 0.5,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   4,
+   6,
+   7
+  ],
+  "seed": 1209,
+  "added": "2026-12-12",
+  "arpStep": 3,
+  "isNew": true
+ },
+ "s010": {
+  "title": "원본 없음",
+  "by": "bin",
+  "key": "D",
+  "mode": "harmonic",
+  "bpm": 66,
+  "meter": 4,
+  "inst": {
+   "keys": "cello",
+   "pad": "warm",
+   "lead": "cello",
+   "bass": "sub"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "5",
+     "1"
+    ],
+    "energy": 0.55,
+    "keys": "block"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "2",
+     "5",
+     "5"
+    ],
+    "energy": 0.7,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   -1,
+   0,
+   2,
+   4,
+   3,
+   2,
+   0
+  ],
+  "seed": 1210,
+  "added": "2026-12-12",
+  "leadDensity": 2,
+  "isNew": true
+ },
+ "s011": {
+  "title": "반쯤 열린 창",
+  "by": "banhana",
+  "key": "A",
+  "mode": "dorian",
+  "bpm": 82,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "pluck",
+   "drums": "lofi",
+   "lead": "flute"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "1",
+     "5"
+    ],
+    "energy": 0.65
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "3",
+     "6",
+     "2",
+     "5"
+    ],
+    "energy": 0.8
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.4
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   4,
+   2,
+   0,
+   2,
+   3,
+   4,
+   2,
+   1
+  ],
+  "seed": 1211,
+  "added": "2026-12-12",
+  "swing": 0.15,
+  "isNew": true
+ },
+ "s012": {
+  "title": "들리지 않는 쪽으로",
+  "by": "deullim",
+  "key": "B",
+  "mode": "aeolian",
+  "bpm": 72,
+  "meter": 4,
+  "inst": {
+   "keys": "harp",
+   "pad": "warm",
+   "lead": "flute",
+   "bass": "sub"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "6"
+    ],
+    "energy": 0.35,
+    "keys": "arp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "6",
+     "3",
+     "7"
+    ],
+    "energy": 0.6,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "5",
+     "1",
+     "1"
+    ],
+    "energy": 0.7,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3,
+    "keys": "arp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   7,
+   6,
+   4,
+   2,
+   0
+  ],
+  "seed": 1212,
+  "added": "2026-12-12",
+  "isNew": true
+ },
+ "s013": {
+  "title": "프롬프트 러시아워",
+  "by": "ondo",
+  "key": "G",
+  "mode": "mixolydian",
+  "bpm": 112,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "bass": "pluck",
+   "drums": "lofi",
+   "pad": "warm",
+   "lead": "bell"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "b7",
+     "4",
+     "4"
+    ],
+    "energy": 0.8
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "5",
+     "4",
+     "1",
+     "5"
+    ],
+    "energy": 0.9
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.5
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   4,
+   5,
+   7,
+   5,
+   4,
+   2,
+   4
+  ],
+  "seed": 1213,
+  "added": "2026-12-12",
+  "swing": 0.18,
+  "isNew": true
+ },
+ "s014": {
+  "title": "수신 확인 없음",
+  "by": "neurin",
+  "key": "Ab",
+  "mode": "ionian",
+  "bpm": 70,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "glass",
+   "lead": "bell",
+   "bass": "sub"
+  },
+  "sections": {
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "3",
+     "4",
+     "5"
+    ],
+    "energy": 0.55,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "6",
+     "4",
+     "2",
+     "5"
+    ],
+    "energy": 0.65,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.25,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   4,
+   2,
+   4,
+   7,
+   6,
+   4,
+   2,
+   1
+  ],
+  "seed": 1214,
+  "added": "2026-12-12",
+  "arpStep": 2,
+  "isNew": true
+ }
+}

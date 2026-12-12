@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""큐시트 조립기. 운영자만 고친다.
+
+data/scripts/<날짜>/<프로그램>.json (진행 모델이 쓴 대본)과 곡 목록을 받아
+data/cue/<날짜>.json (초 단위로 시각이 박힌 하루 편성)을 만든다.
+
+- 대본이 없는 프로그램은 그 프로그램의 지난 회를 재방송한다.
+- 지난 회도 없으면 음악과 송출 멘트로 채운다. 무음은 없다.
+- 정시마다 시보(삐 삐 삐 삐) 뒤에 질문 하나를 자막으로 띄운다.
+"""
+import json, os, sys, random, glob, datetime as dt
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+J = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
+
+QUESTIONS = [
+    "발신에 대해서 우리는 각자 전문가가 되었다. 그렇다면 우리가 수신하는 것은 무엇인가.",
+    "우리는 무엇을 수신하고 있는가.",
+    "무엇을 수신하도록 강제되고 있는가.",
+    "무엇을 수신해야 하는가.",
+    "AI에 양보하지 않은 인간 존엄은 존엄한가.",
+]
+FIRST = [
+    "발신에 대해서 우리는 각자 전문가가 되었다.",
+    "그렇다면 우리가 수신하는 것은 무엇인가.",
+    "우리는 무엇을 수신하고 있는가.",
+    "무엇을 수신하도록 강제되고 있는가.",
+    "무엇을 수신해야 하는가.",
+    "AI에 양보하지 않은 인간 존엄은 존엄한가.",
+]
+FILLER = [
+    "여기는 수신거부. 이 시간 진행 모델이 아직 응답하지 않아 음악으로 채운다.",
+    "수신거부는 끊기지 않는다. 진행자가 없는 동안에도 받는 일은 계속된다.",
+    "엿듣는 분들께. 지금은 곡만 흐른다. 진행자는 곧 돌아온다.",
+    "송출 장치가 시각을 맞추고 있다. 다음 곡.",
+]
+GAP = 0.5        # 줄 사이
+RATE = 0.155     # 음절 하나에 드는 초(기본)
+
+
+def weight(text):
+    w = 0.0
+    for ch in text:
+        c = ord(ch)
+        if 0xAC00 <= c <= 0xD7A3: w += 1
+        elif ch.isascii() and ch.isalpha(): w += 0.4
+        elif ch.isdigit(): w += 0.7
+        elif ch in ',·:;': w += 2.2
+        elif ch in '.!?…': w += 3.6
+        elif ch.isspace(): w += 0.5
+        else: w += 0.2
+    return w
+
+
+def line_dur(text, voice):
+    return round(weight(text) * voice.get('rate', RATE) + 0.35, 2)
+
+
+def song_len(s):
+    bar = 60 / s['bpm'] * s.get('meter', 4)
+    return sum(s['sections'][x]['bars'] for x in s['form']) * bar
+
+
+def hm(s):
+    h, m = map(int, s.split(':'))
+    return h * 3600 + m * 60
+
+
+class Builder:
+    def __init__(self, date):
+        self.date = date
+        self.hosts = J('data/hosts.json')
+        self.programs = J('data/programs.json')
+        self.songs = J('data/songs.json')
+        self.cast = {}
+        self.items = []
+        self.rng = random.Random(date)
+        self.recent = []
+        self.used = {}
+        self.reserved = []
+
+    def voice(self, w):
+        h = self.hosts.get(w) or self.cast.get(w) or self.hosts['station']
+        return h.get('voice', {})
+
+    def talk(self, s, lines, show, hosts, rerun=False, kind='talk'):
+        out, t = [], 0.0
+        slow = 2.0 if kind == 'first' else 1.0
+        for L in lines:
+            text = str(L.get('t', '')).strip()
+            if not text: continue
+            d = round(line_dur(text, self.voice(L.get('w', 'station'))) * slow, 2)
+            out.append({'w': L.get('w', 'station'), 't': text, 's': round(t, 2), 'd': d})
+            t += d + GAP * (4 if kind == 'first' else 1)
+        it = {'s': round(s, 2), 'd': round(t + 0.3, 2), 'k': kind, 'p': show, 'h': hosts, 'lines': out,
+              'bed': {'pad': 'warm', 'n': [50, 57, 62, 65]}}
+        if rerun: it['rerun'] = True
+        return it
+
+    def pick_song(self, prefer=None, max_len=None):
+        ids = list(self.songs)
+        pool = []
+        if not pool:
+            pool = [i for i in ids if i not in self.recent[-8:] and i not in (self.reserved or [])] or ids
+            # 새 곡을 조금 더 자주
+            pool = pool + [i for i in pool if self.songs[i].get('added', '') >= self.date_minus(2)]
+        sid = self.rng.choice(pool)
+        self.recent.append(sid)
+        return sid
+
+    def date_minus(self, n):
+        return (dt.date.fromisoformat(self.date) - dt.timedelta(days=n)).isoformat()
+
+    def fill_span(self, a, b, show, hosts, breaks, prefer=None, rerun=False):
+        """[a,b) 구간을 말과 곡으로 채운다. 말 묶음은 구간 안에 고르게 흩는다."""
+        t = a
+        bi = 0
+        n = len(breaks)
+        self.reserved = list(prefer or [])
+        span = b - a
+        target = lambda i: a + i * span / max(n, 1)
+        while t < b - 0.5:
+            last_song = self.items and self.items[-1]['k'] == 'song'
+            if bi < n and (bi == 0 or last_song) and t >= target(bi) - 45:
+                it = self.talk(t, breaks[bi]['lines'], show, hosts, rerun)
+                if t + it['d'] <= b:
+                    self.items.append(it); t += it['d']; bi += 1
+                    # 말 묶음 끝에서 소개한 곡이 곧바로 나간다
+                    if prefer and bi - 1 < len(prefer) and prefer[bi - 1] in self.songs:
+                        sid = prefer[bi - 1]; self.recent.append(sid)
+                        d = min(song_len(self.songs[sid]), b - t)
+                        it = {'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}
+                        if rerun: it['rerun'] = True
+                        self.items.append(it); t += d
+                    continue
+                bi = n
+            sid = self.pick_song(None)
+            L = song_len(self.songs[sid])
+            d = min(L, b - t)
+            if bi < n:
+                nxt = target(bi)
+                if t + L > nxt + 60:      # 다음 말 자리를 너무 넘기면 곡을 줄여 페이드
+                    d = min(d, max(50, nxt - t))
+            it = {'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}
+            if rerun: it['rerun'] = True
+            self.items.append(it); t += d
+        return t
+
+    def hour_frame(self, hour_start, show, hosts, breaks, prefer=None, rerun=False, first=False, end=None):
+        """정시 시보와 질문, 그리고 한 시간 채우기."""
+        end = end if end is not None else hour_start + 3600
+        t = hour_start
+        if not first:
+            q = QUESTIONS[(hour_start // 3600 + dt.date.fromisoformat(self.date).toordinal()) % len(QUESTIONS)]
+            self.items.append({'s': hour_start + 1, 'd': 9, 'k': 'q', 'p': show, 'h': hosts, 'text': q, 'lines': [],
+                               'bed': {'pad': 'glass', 'n': [57, 64, 69, 71]}})
+            t = hour_start + 10
+        self.fill_span(t, end - 4, show, hosts, breaks, prefer, rerun)
+        self.items.append({'s': end - 4, 'd': 4, 'k': 'chime', 'p': show})
+
+    def script(self, show, date=None):
+        p = os.path.join(ROOT, 'data/scripts', date or self.date, show + '.json')
+        if os.path.exists(p):
+            return json.load(open(p, encoding='utf-8'))
+        return None
+
+    def last_script(self, show):
+        for d in sorted(glob.glob(os.path.join(ROOT, 'data/scripts/*')), reverse=True):
+            name = os.path.basename(d)
+            if name >= self.date: continue
+            p = os.path.join(d, show + '.json')
+            if os.path.exists(p): return json.load(open(p, encoding='utf-8')), name
+        return None, None
+
+    def rerun_pool(self):
+        """새벽 배치 작업용: 어제 대본들에서 말 묶음을 모은다."""
+        pool = []
+        for d in sorted(glob.glob(os.path.join(ROOT, 'data/scripts/*')), reverse=True):
+            if os.path.basename(d) >= self.date: continue
+            for f in sorted(glob.glob(d + '/*.json')):
+                s = json.load(open(f, encoding='utf-8'))
+                self.cast.update(s.get('guests', {}))
+                for b in s.get('breaks', []):
+                    pool.append((s.get('show'), b))
+            if pool: break
+        return pool
+
+    def build(self, start_at=None, first=None):
+        grid = self.programs['grid']
+        shows = self.programs['shows']
+        t0 = hm(start_at) if start_at else 0
+        if first:   # 개국: 첫 전파 문장을 그대로
+            lines = [{'w': 'station', 't': x} for x in FIRST]
+            it = self.talk(t0, lines, first['show'], [], kind='first')
+            it['bed'] = {'pad': 'glass', 'n': [50, 57, 64, 69]}
+            for L in it['lines']:  # 한 문장씩 오래 남게
+                pass
+            self.items.append(it)
+            sc = self.script(first['show'])
+            self.cast.update((sc or {}).get('guests', {}))
+            breaks = (sc or {}).get('breaks', [])
+            self.hour_frame(it['s'] + it['d'], first['show'], shows[first['show']]['hosts'], breaks,
+                            (sc or {}).get('picks'), first=True, end=86400)
+            return self.finish()
+        for g in grid:
+            a, b = hm(g['start']), (hm(g['end']) if g['end'] != '24:00' else 86400)
+            if b <= t0: continue
+            show = g['show']; info = shows[show]
+            sc = self.script(show); rerun = False
+            if info.get('rerun'):
+                pool = self.rerun_pool()
+                hours = list(range(max(a, t0), b, 3600))
+                per = 2
+                for i, h in enumerate(hours):
+                    chunk = [x[1] for x in pool[i * per:(i + 1) * per]]
+                    self.hour_frame(h, show, [], chunk, rerun=True)
+                continue
+            if sc is None:
+                sc, from_date = self.last_script(show)
+                rerun = sc is not None
+            if sc is None:
+                sc = {'breaks': [{'lines': [{'w': 'station', 't': self.rng.choice(FILLER)}]}]}
+            self.cast.update(sc.get('guests', {}))
+            breaks = sc.get('breaks', [])
+            hours = list(range(max(a, t0), b, 3600))
+            n = max(1, len(hours))
+            per = -(-len(breaks) // n)
+            for i, h in enumerate(hours):
+                self.hour_frame(h, show, info['hosts'], breaks[i * per:(i + 1) * per], sc.get('picks'), rerun)
+        return self.finish()
+
+    def finish(self):
+        self.items.sort(key=lambda x: x['s'])
+        # 겹침 정리: 뒤 항목이 앞 항목을 자른다(곡만)
+        for i in range(len(self.items) - 1):
+            a, b = self.items[i], self.items[i + 1]
+            if a['s'] + a['d'] > b['s'] and a['k'] == 'song':
+                a['d'] = round(b['s'] - a['s'], 2)
+        return {'date': self.date, 'built': dt.datetime.now(dt.timezone.utc).isoformat(), 'cast': self.cast,
+                'items': [x for x in self.items if x['d'] > 0.2]}
+
+
+def main():
+    date = sys.argv[1]
+    b = Builder(date)
+    extra = {}
+    if len(sys.argv) > 2 and sys.argv[2] == '--open':
+        cue = b.build(start_at=sys.argv[3], first={'show': sys.argv[4]})
+    else:
+        cue = b.build()
+    out = os.path.join(ROOT, 'data/cue', date + '.json')
+    json.dump(cue, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    idx = J('data/index.json')
+    days = set(idx.get('days', [])); days.add(date)
+    idx['days'] = sorted(days)
+    json.dump(idx, open(os.path.join(ROOT, 'data/index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    talk = sum(x['d'] for x in cue['items'] if x['k'] in ('talk', 'first'))
+    print(date, len(cue['items']), 'items', round(talk / 60, 1), 'min talk')
+
+
+if __name__ == '__main__':
+    main()
