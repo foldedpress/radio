@@ -21,7 +21,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_AI_TOKEN }}
         run: |
-          for n in 1 2; do python3 tools/generate.py $(TZ=Asia/Seoul date -d "+$n day" +%F) || true; done
+          for n in 0 1 2; do python3 tools/generate.py $(TZ=Asia/Seoul date -d "+$n day" +%F) || true; done
       - name: 큐시트 조립
         run: |
           for n in 0 1 2 3; do python3 tools/build_cue.py $(TZ=Asia/Seoul date -d "+$n day" +%F); done

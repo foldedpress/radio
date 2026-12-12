@@ -119,7 +119,7 @@ def screen(script, prefer):
     return None
 
 
-FALLBACK = 'gemini-flash-latest'
+FALLBACK = [('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast')]
 CHUNK = {'workers': 4, 'gemini': 6, 'openrouter': 6}
 SCREENERS = [('gemini', 'gemini-flash-lite-latest'), ('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('openrouter', 'google/gemma-4-31b-it:free')]
 GUEST_VOICES = [
@@ -165,15 +165,16 @@ def run(date, only=None):
             if not sc['guests'] and isinstance(g, dict): sc['guests'] = {k: v for k, v in g.items() if isinstance(v, dict)}
             sc['breaks'] += got['breaks'][:k + 1]; sc['picks'] += (got.get('picks') or [])[:k + 1]
             time.sleep(12 if host['provider'] == 'gemini' else 3)
-        if not sc['breaks'] and host['provider'] == 'gemini' and host['model'] != FALLBACK:
+        for fprov, fmodel in FALLBACK:
+          if sc['breaks'] or fmodel == host['model'] or not available(fprov): continue
             # 무료 한도에 걸리면 같은 진행자 캐릭터로 다른 무료 모델에게 한 번 더 받는다. 실제 쓴 모델은 대본에 적는다.
-            print('  대체 모델로', FALLBACK)
-            host = dict(host, model=FALLBACK); return_model = FALLBACK
-            for pi in range(parts):
+          print('  대체 모델로', fmodel)
+          host = dict(host, provider=fprov, model=fmodel)
+          for pi in range(min(parts, 3)):
                 k = min(per, nb - pi * per)
                 part = f'이 원고는 전체 {parts}부 가운데 {pi + 1}부다. ' if parts > 1 else ''
                 try:
-                    got = parse_json(call('gemini', FALLBACK, system, user.replace('{FORMAT}', FORMAT.replace('{nb}', str(k)).replace('{part}', part))))
+                    got = parse_json(call(fprov, fmodel, system, user.replace('{FORMAT}', FORMAT.replace('{nb}', str(k)).replace('{part}', part))))
                     if not sc['guests'] and isinstance(got.get('guests'), dict): sc['guests'] = {a: b for a, b in got['guests'].items() if isinstance(b, dict)}
                     sc['breaks'] += got['breaks'][:k + 1]; sc['picks'] += (got.get('picks') or [])[:k + 1]
                 except Exception as e:
