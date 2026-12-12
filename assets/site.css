@@ -142,3 +142,6 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
 .invite:hover{background:var(--red);color:var(--on-red)}
 .how .copyline{font:700 15px/1 var(--serif);background:none;color:inherit;border:2px solid currentColor;padding:.55em 1em;margin:.6em .6em 0 0;cursor:pointer;border-radius:0}
 @media (max-width:640px){.invite{display:flex;width:100%;justify-content:center;font-size:24px;margin:.5em 0 0}}
+.lang{margin-left:auto;align-self:center;font:700 14px/1 var(--serif);background:none;color:inherit;border:2px solid currentColor;padding:.5em .9em;cursor:pointer;border-radius:0;white-space:nowrap}
+.lang:hover{background:var(--ink);color:var(--paper)}
+.listen .lat,.invite .lat{font-weight:inherit;position:relative;top:.47em}

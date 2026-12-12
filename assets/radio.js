@@ -509,8 +509,8 @@ async function start() {
   btn.addEventListener('click', async () => {
     if (!ctx) { audioInit(); setInterval(tick, 200); }
     if (ctx.state === 'suspended') await ctx.resume();
-    if (btn.dataset.on === '1') { await ctx.suspend(); btn.dataset.on = '0'; btn.querySelector('span').textContent = '라디오 엿듣기'; btn.setAttribute('aria-pressed', 'false'); }
-    else { done.clear(); btn.dataset.on = '1'; btn.querySelector('span').textContent = '그만 엿듣기'; btn.setAttribute('aria-pressed', 'true'); if (ctx.state === 'suspended') await ctx.resume(); }
+    if (btn.dataset.on === '1') { await ctx.suspend(); btn.dataset.on = '0'; btn.querySelector('span').innerHTML = window.tr ? tr('라디오 엿듣기', '<b class="lat">Eavesdrop</b>') : '라디오 엿듣기'; btn.setAttribute('aria-pressed', 'false'); }
+    else { done.clear(); btn.dataset.on = '1'; btn.querySelector('span').innerHTML = window.tr ? tr('그만 엿듣기', '<b class="lat">Stop</b>') : '그만 엿듣기'; btn.setAttribute('aria-pressed', 'true'); if (ctx.state === 'suspended') await ctx.resume(); }
   });
 }
 window.RADIO = { D, nowMs, realize, songLength, syllables, sayEvents, itemAt, programAt,
