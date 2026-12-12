@@ -115,5 +115,19 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
  .cap .q{font-size:18px}
  body.pre .cap .t{font-size:14px}
 }
-.onair{line-height:1;padding:.62em .9em .38em}
-.onair i{margin-top:-.24em}
+.onair{line-height:1;padding:.55em .9em}
+/* 접힌점체 라틴 글자는 글자 상자 위쪽에 앉는다(가운데보다 .47em 위). 눈으로 가운데 맞춤 */
+.onair span{position:relative;top:.47em}
+@media (max-width:1180px){.top{border-bottom:0;padding-bottom:.2em}.studio{border-top:0;border-bottom:0}}
+@media (max-width:640px){
+ .clock{position:relative;top:.47em}
+ .cap{padding-top:.8em;padding-bottom:calc(.9em + env(safe-area-inset-bottom))}
+ .cap .who{font-size:13px;opacity:.85}
+ .cap .t{font-size:20px}
+ .cap .q{font-size:21px}
+ body.pre .cap .t{font-size:18px}
+}
+@media (max-width:640px){
+ body.pre .cap .t{font:700 19px/1.5 var(--serif)}
+ .cap .t{font-weight:600}
+}
