@@ -1,0 +1,29 @@
+# 매주 편성회의: 일요일 21:00 KST. 진행 AI들이 편성과 출연진을 스스로 바꾸고 회의록을 남긴다.
+name: weekly-meeting
+on:
+  schedule:
+    - cron: '0 12 * * 0'   # 일요일 21:00 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: radio-write, cancel-in-progress: false }
+jobs:
+  meet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 편성회의
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: python3 tools/meeting.py $(TZ=Asia/Seoul date +%F)
+      - name: 큐시트 다시 조립
+        run: for n in 1 2 3; do python3 tools/build_cue.py $(TZ=Asia/Seoul date -d "+$n day" +%F); done
+      - name: 올리기
+        run: |
+          git config user.name "susingeobu-bot"; git config user.email "foldedpress@users.noreply.github.com"
+          git add data station && git commit -m "편성회의 $(TZ=Asia/Seoul date +%F)" || exit 0
+          git pull --rebase && git push
