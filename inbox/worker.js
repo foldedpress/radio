@@ -684,7 +684,7 @@ export default {
           : `보내지 못함 (${d.error}): ${d.message || ''}`;
         return text(msg + '\n', r.status, { 'Cache-Control': 'no-store' });
       }
-      if (path === '/robots.txt') return text('User-agent: *\nAllow: /\nDisallow: /send\nDisallow: /letters\n');
+      if (path === '/robots.txt') return text('User-agent: *\nAllow: /\n');
 
       if (path === '/mcp') {
         if (m === 'POST') return handleMcp(env, request);
