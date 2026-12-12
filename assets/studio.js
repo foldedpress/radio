@@ -237,7 +237,7 @@ function compose(sh, cast, sc, sz, deskY) {
   }
   blit([0, 0, SW, SH], 0, 0, W, H);
 }
-function seatX(i, n) { return n === 1 ? 640 : 470 + i * (340 / Math.max(1, n - 1)); }
+function seatX(i, n) { return n === 1 ? 640 : 520 + i * (240 / Math.max(1, n - 1)); }
 
 /* 모델 집안마다 캐릭터가 온다. 한 글자가 한 점. 색은 집안의 대표 색 인상만 빌린다. */
 const SPR = {
@@ -294,61 +294,68 @@ const gray = (v) => `rgb(${v},${v},${v})`;
 function poly(pts, col) { g.fillStyle = col; g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.fill(); }
 function line(x1, y1, x2, y2, col, w) { g.strokeStyle = col; g.lineWidth = w || 3; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); }
 
-/* 방: 한 점 원근 상자. 천장 조명, 뒷벽 창과 시계, ON AIR, 곡 모니터, 왼벽 책장, 오른벽 콘센트, 망점 바닥 */
-const BX0 = 250, BX1 = 1030, BY0 = 100, BY1 = 430;
+/* 방: 어두운 판벽, 양쪽 창, 나무 바닥과 책상, 큰 스피커, 화분, 책장, 소파. 색 있는 도트로 그린다. */
+const P = { ceil: '#1b1e24', wall: '#2c3139', seam: '#23272e', hi: '#363c45', base: '#1b1e24', floor: '#d6953d', tile: '#b97c2d', wood: '#c9843f', woodD: '#8f5427', spk: '#3a3f48', spkD: '#24272d', cone: '#4d535d', leaf: '#5fa83a', leafD: '#3c7a24', pot: '#b8663a', sofa: '#5f6d76', sofaD: '#46525a', cush: '#e9b13a', glass: '#e6edf0', frame: '#4b515b', paperC: '#eeeeee' };
+function R(x, y, w, h, c) { g.fillStyle = c; g.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); }
+function win(x, y, w, h, night, hf) {
+  R(x - 8, y - 8, w + 16, h + 16, P.frame);
+  R(x, y, w, h, night ? '#1a2440' : hf < 8 || hf >= 17 ? '#e7b07a' : P.glass);
+  if (night) { for (let i = 0; i < 10; i++) R(x + (hsh('st' + x + i) % w), y + (hsh('sy' + x + i) % (h * 0.5)), 3, 3, '#cfd8ff');
+    for (let i = 0; i < 5; i++) { const bh = 50 + (hsh('bb' + x + i) % 70), bw = w / 5; R(x + i * bw, y + h - bh, bw - 4, bh, '#0d1222'); for (let k = 0; k < 6; k++) if (hsh('wl' + x + i + k) % 3 === 0) R(x + i * bw + 6 + (k % 2) * 12, y + h - bh + 10 + (k >> 1) * 16, 6, 7, '#f2c75c'); } }
+  else { R(x + 10, y + 10, 18, h - 20, '#ffffff'); }
+  R(x + w / 2 - 3, y, 6, h, P.frame); R(x, y + h * 0.45, w, 6, P.frame); R(x - 14, y + h + 6, w + 28, 10, P.frame);
+}
+function speaker(x, y, w, h, pump) { R(x, y, w, h, P.spk); R(x + 4, y + 4, w - 8, h - 8, P.spkD);
+  g.fillStyle = P.cone; g.beginPath(); g.arc(x + w / 2, y + h * 0.66, w * 0.3 + pump, 0, 7); g.fill(); g.fillStyle = '#e1b93c'; g.beginPath(); g.arc(x + w / 2, y + h * 0.66, w * 0.08, 0, 7); g.fill();
+  g.fillStyle = P.cone; g.beginPath(); g.arc(x + w / 2, y + h * 0.25, w * 0.15, 0, 7); g.fill(); }
+function plant(x, y, sc, t) { R(x - 20 * sc, y - 34 * sc, 40 * sc, 34 * sc, P.pot); R(x - 24 * sc, y - 38 * sc, 48 * sc, 8 * sc, '#9a522c');
+  for (let k = 0; k < 11; k++) { const a = -Math.PI / 2 + (k - 5) * 0.27 + (reduce ? 0 : Math.sin(t * 0.8 + k) * 0.03), L = (50 + (k % 3) * 14) * sc;
+    for (let j = 1; j <= 6; j++) R(x + Math.cos(a) * L * j / 6 - 4 * sc, y - 38 * sc + Math.sin(a) * L * j / 6 - 4 * sc, 9 * sc, 8 * sc, j > 4 ? P.leaf : (k % 2 ? P.leafD : P.leaf)); } }
 function room(sc, st, t, beat) {
-  const hf = st.sec / 3600, night = hf < 6 || hf >= 19;
-  poly([[0, 0], [SW, 0], [BX1, BY0], [BX0, BY0]], gray(20));                      // 천장
-  poly([[470, 22], [810, 22], [770, 62], [510, 62]], gray(250)); line(470, 22, 810, 22, gray(20), 4);   // 조명
-  poly([[0, 0], [BX0, BY0], [BX0, BY1], [0, SH]], gray(215));                      // 왼벽
-  poly([[SW, 0], [BX1, BY0], [BX1, BY1], [SW, SH]], gray(190));                    // 오른벽
-  g.fillStyle = gray(245); g.fillRect(BX0, BY0, BX1 - BX0, BY1 - BY0);             // 뒷벽
-  for (let x = BX0 + 52; x < BX1; x += 52) { g.fillStyle = gray(200); g.fillRect(x, BY0, 2, BY1 - BY0); }   // 흡음판 줄
-  poly([[BX0, BY1], [BX1, BY1], [SW, SH], [0, SH]], gray(150));                    // 바닥
-  poly([[420, 470], [860, 470], [930, 600], [350, 600]], gray(95));                // 깔개
-  [[0, 0, BX0, BY0], [SW, 0, BX1, BY0], [0, SH, BX0, BY1], [SW, SH, BX1, BY1]].forEach(([a, b, c, d]) => line(a, b, c, d, gray(20), 4));
-  g.strokeStyle = gray(20); g.lineWidth = 4; g.strokeRect(BX0, BY0, BX1 - BX0, BY1 - BY0);
-  // 창(바깥 하늘은 사람들의 시각)
-  const wx = 285, wy = 135, ww = 170, wh = 150;
-  g.fillStyle = night ? gray(30) : hf < 8 || hf >= 17 ? gray(120) : gray(235); g.fillRect(wx, wy, ww, wh);
-  for (let i = 0; i < 7; i++) { const bh = 40 + (hsh('b' + i) % 60); g.fillStyle = night ? gray(5) : gray(70); g.fillRect(wx + i * 25, wy + wh - bh, 22, bh);
-    if (night) for (let k = 0; k < 4; k++) if (hsh('w' + i + k + Math.floor(hf)) % 3 === 0) { g.fillStyle = gray(240); g.fillRect(wx + i * 25 + 5 + (k % 2) * 8, wy + wh - bh + 8 + (k >> 1) * 14, 4, 5); } }
-  g.strokeStyle = gray(20); g.lineWidth = 5; g.strokeRect(wx, wy, ww, wh); line(wx + ww / 2, wy, wx + ww / 2, wy + wh, gray(20), 4);
-  // ON AIR
-  const on = !st.pre; g.fillStyle = on ? C.red : gray(120); g.fillRect(560, 116, 160, 40);
-  if (on) text('ON AIR', 640, 147, '800 30px "Folded Dot", sans-serif', '#ffffff', 'center');
-  // 곡 모니터
-  g.fillStyle = gray(20); g.fillRect(548, 172, 184, 118); g.fillStyle = gray(45); g.fillRect(556, 180, 168, 102);
-  if (sc.songIt) { const S = RADIO.realize(sc.songIt.song); if (S) { const pos = st.sec - sc.songIt.s + (sc.songIt.off || 0); for (const e of S.ev) { if (!e.n || e.t < pos - 1.5 || e.t > pos + 5) continue; for (const m of e.n) { const x = 556 + (e.t - pos + 1.5) / 6.5 * 168, y = 278 - ((m - 30) / 70) * 94; g.fillStyle = e.t <= pos && e.t + e.d > pos ? C.red : gray(235); g.fillRect(x, y, Math.max(4, e.d / 6.5 * 168), 4); } } g.fillStyle = C.red; g.fillRect(556 + 1.5 / 6.5 * 168, 180, 2, 102); } }
-  else { for (let i = 0; i < 168; i += 4) { const a = (sc.act || 0) * Math.sin(i * 0.3 + t * 18) * Math.sin(i / 168 * Math.PI) * 38; g.fillStyle = sc.speaking ? C.red : gray(200); g.fillRect(556 + i, 231 + a, 3, 3); } }
+  const hf = st.sec / 3600, night = hf < 6 || hf >= 19, floorY = 410;
+  R(0, 0, SW, 40, P.ceil); R(0, 40, SW, floorY - 40, P.wall);
+  for (let x = 0; x < SW; x += 44) { R(x, 40, 3, floorY - 40, P.seam); R(x + 3, 40, 2, floorY - 40, P.hi); }
+  R(0, floorY - 8, SW, 10, P.base);
+  // 바닥: 나무 타일, 가운데로 모이는 줄
+  R(0, floorY, SW, SH - floorY, P.floor);
+  for (let k = 0, y = floorY + 14; y < SH; k++, y += 14 + k * 7) R(0, y, SW, 3, P.tile);
+  g.strokeStyle = P.tile; g.lineWidth = 3; for (let i = -8; i <= 8; i++) { g.beginPath(); g.moveTo(640 + i * 70, floorY); g.lineTo(640 + i * 170, SH); g.stroke(); }
+  win(70, 80, 150, 250, night, hf); win(1060, 80, 150, 250, night, hf);
   // 시계
-  const cx = 935, cy = 175, cr = 38; g.fillStyle = gray(250); g.beginPath(); g.arc(cx, cy, cr, 0, 7); g.fill(); g.strokeStyle = gray(20); g.lineWidth = 5; g.stroke();
+  const cx = 640, cy = 78, cr = 26; g.fillStyle = '#f4f4f4'; g.beginPath(); g.arc(cx, cy, cr, 0, 7); g.fill(); g.strokeStyle = P.ceil; g.lineWidth = 5; g.stroke();
   const sec = st.sec, hand = (fr, len, wd, col) => { const a = fr * Math.PI * 2; line(cx, cy, cx + Math.sin(a) * len, cy - Math.cos(a) * len, col, wd); };
-  hand((sec / 3600 % 12) / 12, cr * 0.5, 5, gray(20)); hand((sec / 60 % 60) / 60, cr * 0.78, 4, gray(20)); hand(Math.floor(sec % 60) / 60, cr * 0.8, 2, C.red);
-  // 사연함(뒷벽 오른쪽 선반)
-  g.fillStyle = gray(20); g.fillRect(880, 262, 110, 6); g.fillStyle = gray(240); g.fillRect(900, 230, 70, 32); g.strokeStyle = gray(20); g.lineWidth = 4; g.strokeRect(900, 230, 70, 32); g.fillStyle = gray(20); g.fillRect(915, 228, 40, 6);
-  const la = st.sec - letterAt; if (la >= 0 && la < 6) { const yy = 170 + Math.min(1, la / 1.2) * 50; g.fillStyle = gray(250); g.fillRect(918, yy, 34, 22); g.strokeStyle = C.red; g.lineWidth = 3; g.strokeRect(918, yy, 34, 22); }
-  // 왼벽 책장(판)
-  poly([[40, 250], [190, 220], [190, 470], [40, 560]], gray(60));
-  for (let k = 0; k < 4; k++) { const y0 = 270 + k * 62, y1 = y0 - 30 * (1 - k * 0.0); poly([[50, y0 + 8], [180, y1 - 4 + k * 0], [180, y1 + 40], [50, y0 + 52]], gray(225)); for (let j = 0; j < 9; j++) { const x = 58 + j * 13; g.fillStyle = gray(j % 3 ? 40 : 130); g.fillRect(x, y0 + 10 - j * 3, 8, 40); } }
-  // 오른벽 콘센트와 환풍구
-  g.fillStyle = gray(240); g.fillRect(1180, 420, 30, 46); g.strokeStyle = gray(20); g.lineWidth = 3; g.strokeRect(1180, 420, 30, 46); g.fillStyle = gray(20); g.fillRect(1190, 432, 3, 8); g.fillRect(1197, 432, 3, 8);
-  for (let k = 0; k < 7; k++) line(1100, 260 + k * 9, 1150, 250 + k * 9, gray(40), 3);
-  // 화분
-  g.fillStyle = gray(60); g.fillRect(1062, 400, 40, 40); for (let k = 0; k < 9; k++) { const a = -Math.PI / 2 + (k - 4) * 0.3 + (reduce ? 0 : Math.sin(t + k) * 0.03); line(1082, 400, 1082 + Math.cos(a) * 60, 400 + Math.sin(a) * 60, gray(k % 2 ? 30 : 90), 7); }
+  hand((sec / 3600 % 12) / 12, cr * 0.5, 5, P.ceil); hand((sec / 60 % 60) / 60, cr * 0.8, 4, P.ceil); hand(Math.floor(sec % 60) / 60, cr * 0.8, 2, C.red);
+  // 가운데 화면: 곡이면 음표 흐름, 말이면 막대 미터
+  const mx = 520, my = 122, mw = 240, mh = 120; R(mx - 8, my - 8, mw + 16, mh + 16, '#e9e9e9'); R(mx, my, mw, mh, '#2a2e35');
+  if (sc.songIt) { const S = RADIO.realize(sc.songIt.song); if (S) { const pos = st.sec - sc.songIt.s + (sc.songIt.off || 0); for (const e of S.ev) { if (!e.n || e.t < pos - 1.5 || e.t > pos + 5) continue; for (const m of e.n) { const x = mx + (e.t - pos + 1.5) / 6.5 * mw, y = my + mh - 8 - ((m - 30) / 70) * (mh - 16); R(x, y, Math.max(5, e.d / 6.5 * mw), 5, e.t <= pos && e.t + e.d > pos ? C.red : '#e6e6e6'); } } R(mx + 1.5 / 6.5 * mw, my, 3, mh, C.red); } }
+  else { const lv = sc.act || 0; for (let i = 0; i < 16; i++) { const hgt = 8 + lv * (mh - 24) * (0.4 + 0.6 * Math.abs(Math.sin(t * (3 + i * 0.7) + i))); for (let y = 0; y < hgt; y += 8) R(mx + 10 + i * 14, my + mh - 10 - y, 10, 6, y > mh * 0.6 ? C.red : '#e6e6e6'); } }
+  // ON AIR
+  const on = !st.pre; R(372, 120, 116, 38, on ? C.red : '#555'); if (on) text('ON AIR', 430, 147, '800 24px "Folded Dot", sans-serif', '#ffffff', 'center');
+  // 액자들
+  [[300, 190, 'gemini'], [830, 110, 'claude'], [880, 200, 'llama']].forEach(([x, y, f]) => { R(x, y, 64, 64, '#e9e9e9'); R(x + 6, y + 6, 52, 52, '#40464f'); const S2 = SPR[f]; const p = 4, ox = x + 32 - S2.g[0].length * p / 2, oy = y + 32 - S2.g.length * p / 2; S2.g.forEach((row, r) => [...row].forEach((ch, c) => { if (ch !== '.') R(ox + c * p, oy + r * p, p, p, S2.pal[ch]); })); });
+  // 사연함(오른쪽 선반)
+  R(930, 300, 100, 8, P.woodD); R(950, 268, 60, 32, '#e9e9e9'); R(965, 266, 30, 6, P.ceil);
+  const la = st.sec - letterAt; if (la >= 0 && la < 6) { const yy = 200 + Math.min(1, la / 1.2) * 62; R(962, yy, 36, 24, '#ffffff'); g.strokeStyle = C.red; g.lineWidth = 3; g.strokeRect(962, yy, 36, 24); }
+  // 책장
+  R(0, 300, 150, 190, '#2a2420'); for (let k = 0; k < 3; k++) { R(6, 310 + k * 60, 138, 50, '#3a312b'); for (let j = 0; j < 10; j++) R(10 + j * 13, 318 + k * 60 + (j % 3) * 3, 10, 42 - (j % 3) * 3, ['#c8c8c8', '#7b8794', '#d6953d', '#5f6d76', '#e9e9e9'][(j + k) % 5]); }
+  plant(250, floorY + 30, 1, t);
 }
 function furniture(sc, cast, n, t, beat, deskY) {
-  // 스피커
-  for (const x of [330, 900]) { g.fillStyle = gray(25); g.fillRect(x, deskY - 120, 70, 120); g.fillStyle = gray(80); g.beginPath(); g.arc(x + 35, deskY - 45, 24 + (sc.songIt && beat < 0.2 && !reduce ? 3 : 0), 0, 7); g.fill(); g.fillStyle = gray(150); g.beginPath(); g.arc(x + 35, deskY - 95, 10, 0, 7); g.fill(); }
+  const pump = sc.songIt && beat < 0.2 && !reduce ? 3 : 0;
+  speaker(300, 250, 90, 170, pump); speaker(890, 250, 90, 170, pump);
   // 책상
-  g.fillStyle = gray(170); g.fillRect(300, deskY, 680, 16); g.fillStyle = gray(20); g.fillRect(300, deskY + 16, 680, 6);
-  g.fillStyle = gray(75); g.fillRect(320, deskY + 22, 640, 80); g.fillStyle = gray(20); g.fillRect(316, deskY + 22, 8, 120); g.fillRect(956, deskY + 22, 8, 120);
+  R(390, deskY, 500, 16, P.wood); R(390, deskY + 16, 500, 8, P.woodD); R(400, deskY + 24, 14, 90, P.woodD); R(866, deskY + 24, 14, 90, P.woodD);
+  R(420, deskY + 24, 440, 50, '#3a3f48');
   // 콘솔
-  g.fillStyle = gray(30); g.fillRect(660, deskY - 22, 160, 22);
+  R(400, deskY - 26, 110, 26, '#3a3f48'); R(404, deskY - 22, 102, 18, '#2a2e35');
   const level = sc.songIt ? 0.45 + 0.45 * Math.max(0, Math.sin(beat * Math.PI * 2)) : sc.act || 0;
-  for (let i = 0; i < 10; i++) { const lv = level * (0.55 + 0.45 * Math.abs(Math.sin(t * (2 + i * 0.4) + i))); for (let k = 0; k < 3; k++) { g.fillStyle = k / 3 < lv ? (k === 2 ? C.red : gray(235)) : gray(70); g.fillRect(668 + i * 15, deskY - 8 - k * 5, 9, 3); } }
-  // 마이크(말하는 이는 빨간 불)
-  cast.forEach((id, i) => { const x = seatX(i, n); line(x + 46, deskY, x + 40, deskY - 50, gray(40), 4); line(x + 40, deskY - 50, x + 20, deskY - 62, gray(40), 4); g.fillStyle = sc.speaking === id ? C.red : gray(30); g.fillRect(x + 8, deskY - 74, 18, 26); });
+  for (let i = 0; i < 7; i++) { const lv = level * (0.55 + 0.45 * Math.abs(Math.sin(t * (2 + i * 0.4) + i))); for (let k = 0; k < 3; k++) R(408 + i * 14, deskY - 8 - k * 5, 9, 3, k / 3 < lv ? (k === 2 ? C.red : '#e6e6e6') : '#4d535d'); }
+  // 마이크
+  cast.forEach((id, i) => { const x = seatX(i, n) + 70; line(x, deskY, x - 6, deskY - 46, '#8a8f98', 5); line(x - 6, deskY - 46, x - 26, deskY - 58, '#8a8f98', 5); R(x - 40, deskY - 76, 18, 28, sc.speaking === id ? C.red : '#24272d'); });
+  // 오른쪽 소파와 앞 탁자, 앞줄 소파
+  R(1040, 400, 240, 40, P.sofaD); R(1030, 430, 250, 80, P.sofa); R(1180, 380, 70, 60, P.cush);
+  R(470, 530, 340, 20, P.wood); R(480, 550, 12, 40, P.woodD); R(788, 550, 12, 40, P.woodD); R(520, 516, 60, 14, '#3a3f48'); R(640, 520, 90, 10, '#e9e9e9');
+  for (let i = 0; i < 4; i++) { R(10 + i * 318, 596, 300, 44, P.sofa); R(10 + i * 318, 596, 300, 8, '#8c9aa2'); }
 }
 
 function draw() {
@@ -359,32 +366,18 @@ function draw() {
   const sc = st.cue ? scene(st) : { cast: [], act: 0 };
   const cast = sc.cast, n = Math.max(1, cast.length);
   let beat = 0; if (sc.songIt) { const Sd = RADIO.D.songs[sc.songIt.song]; if (Sd) beat = ((st.sec - sc.songIt.s) * Sd.bpm / 60) % 1; }
-  const deskY = 420;
+  const deskY = 380;
   g = og; g.setTransform(OS, 0, 0, OS, 0, 0); g.clearRect(0, 0, SW, SH);
   room(sc, st, t, beat);
-  // 의자 등받이(캐릭터 뒤)
-  cast.forEach((id, i) => { const x = seatX(i, n); g.fillStyle = gray(55); g.fillRect(x - 50, deskY - 120, 100, 96); });
-  dither();
-  g.setTransform(OS, 0, 0, OS, 0, 0);
-  cast.forEach((id, i) => { const active = sc.speaking === id; character(seatX(i, n), deskY - 24, id, active, active ? sc.act : 0, t, beat); });
-  // 가구는 캐릭터 앞에(망점으로)
-  furnitureLayer(sc, cast, n, t, beat, deskY);
+  cast.forEach((id, i) => { const x = seatX(i, n); R(x - 52, deskY - 120, 104, 120, '#1f2228'); R(x - 46, deskY - 114, 92, 108, '#2b2f36'); });
+  cast.forEach((id, i) => { const active = sc.speaking === id; character(seatX(i, n), deskY - 4, id, active, active ? sc.act : 0, t, beat); });
+  furniture(sc, cast, n, t, beat, deskY);
   compose({ k: 'wide' }, cast, sc, 140, deskY);
   g = vis; const scale = CW / SW * DPR; g.setTransform(scale, 0, 0, scale, 0, 0);
   if (st.pre) {
-    g.fillStyle = C.paper; g.globalAlpha = 0.72; g.fillRect(0, 0, SW, SH); g.globalAlpha = 1;
-    text('스튜디오 불 꺼짐 · 23:01 첫 전파', SW / 2, SH * 0.52, '800 40px "Folded Dot", sans-serif', C.ink, 'center');
+    g.fillStyle = '#000'; g.globalAlpha = 0.55; g.fillRect(0, 0, SW, SH); g.globalAlpha = 1;
+    text('스튜디오 불 꺼짐 · 23:01 첫 전파', SW / 2, SH * 0.52, '800 40px "Folded Dot", sans-serif', '#f8f8f8', 'center');
   }
-}
-/* 가구 층: 따로 그려 망점을 입힌 뒤 투명 부분을 빼고 얹는다 */
-const fl = document.createElement('canvas'); fl.width = off.width; fl.height = off.height; const fg = fl.getContext('2d');
-function furnitureLayer(sc, cast, n, t, beat, deskY) {
-  const keep = g; g = fg; fg.setTransform(1, 0, 0, 1, 0, 0); fg.clearRect(0, 0, fl.width, fl.height); fg.setTransform(OS, 0, 0, OS, 0, 0);
-  furniture(sc, cast, n, t, beat, deskY);
-  const im = fg.getImageData(0, 0, fl.width, fl.height), d = im.data, w = fl.width;
-  for (let i = 0, p = 0; i < d.length; i += 4, p++) { if (d[i + 3] < 128) { d[i + 3] = 0; continue; } const x = p % w, y = (p / w) | 0, r = d[i], gg = d[i + 1], b = d[i + 2];
-    const c = r > 150 && gg < 110 && b < 110 ? RED : (0.3 * r + 0.59 * gg + 0.11 * b) / 255 > BAYER[(y & 3) * 4 + (x & 3)] ? PAPER : INK; d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = 255; }
-  fg.putImageData(im, 0, 0); g = keep; og.setTransform(1, 0, 0, 1, 0, 0); og.drawImage(fl, 0, 0);
 }
 colors(); requestAnimationFrame(draw);
 if (document.fonts) document.fonts.ready.then(colors);
