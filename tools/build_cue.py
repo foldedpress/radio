@@ -8,7 +8,7 @@ data/cue/<날짜>.json (초 단위로 시각이 박힌 하루 편성)을 만든�
 - 지난 회도 없으면 음악과 송출 멘트로 채운다. 무음은 없다.
 - 정시마다 시보(삐 삐 삐 삐) 뒤에 질문 하나를 자막으로 띄운다.
 """
-import json, os, sys, random, glob, datetime as dt
+import re, json, os, sys, random, glob, datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -307,7 +307,10 @@ class Builder:
         self.used = getattr(self, 'used', {})
         pool = self.rerun_pool(before=a)
         shows = self.programs['shows']
-        cand = [(src, br) for src, br in pool if br.get('lines')]
+        # 다른 시각에 다시 나가므로, 지금 몇 시라고 말하는 대화는 재방송하지 않는다
+        clock = re.compile(r'(\d{1,2}\s*시(?!간|작|청|대|도|키|계|켜|선|점|절|키)|(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|열한|열두)\s*시(?:예요|입니다|이에요|네요|다|\b|$|[ ,.!?]))')
+        cand = [(src, br) for src, br in pool if br.get('lines')
+                and not any(clock.search(str(L.get('t', ''))) for L in br['lines'])]
         # 덜 나간 것부터, 같은 프로그램 것은 뒤로, 순서는 섞되 매번 같게
         self.rng.shuffle(cand)
         K = lambda src, br: str(src) + '|' + str((br.get('lines') or [{}])[0].get('t', ''))[:40]
@@ -333,9 +336,12 @@ class Builder:
         est = lambda seg: sum(line_dur(str(L.get('t', '')), self.voice(L.get('w', 'station'))) + GAP for L in seg['lines'])
         total = sum(est(x) for x in q if self.used.get(x.get('key'), 0) < MAXAIR)
         budget = min(3300, total / max(1, (b - start) / 3600) + 60)
+        # 새 대화도 시간마다 고르게: 한 시간 몫을 다 쓰면 재방송을 섞는다
+        fresh = sum(est(x) for x in q if not x.get('rerun'))
+        fbudget = fresh / max(1, (b - start) / 3600) + 90
         for h in range(start - (start % 3600) if start % 3600 else start, b, 3600):
             hs = max(h, start); he = min(h + 3600, b)
-            t = hs; spent = 0.0
+            t = hs; spent = 0.0; fspent = 0.0
             if hs == h:
                 qq = QUESTIONS[(h // 3600 + dt.date.fromisoformat(self.date).toordinal()) % len(QUESTIONS)]
                 qi = self.talk(h + 1, [{'w': 'station', 't': qq}], show, hosts, kind='q'); qi['text'] = qq
@@ -369,7 +375,10 @@ class Builder:
                     sid = self.pick_song(None); d = min(song_len(self.songs[sid]), end - t)
                     self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
                     continue
-                seg = q.pop(0)
+                i = 0
+                if not q[0].get('cont') and fspent >= fbudget * (he - hs) / 3600:
+                    i = next((j for j, x in enumerate(q) if x.get('rerun')), 0)
+                seg = q.pop(i)
                 if seg.get('key') and not seg.get('cont'):
                     if self.used.get(seg['key'], 0) >= MAXAIR: continue
                     self.used[seg['key']] = self.used.get(seg['key'], 0) + 1
@@ -388,6 +397,7 @@ class Builder:
                     rest = dict(seg, lines=seg['lines'][k:], cont=True); q.insert(0, rest)
                     it = self.talk(t, seg['lines'][:k], show, seg['h'] or hosts, seg['rerun'])
                 self.items.append(it); t += it['d'] + 0.6; spent += it['d']
+                if not seg.get('rerun'): fspent += it['d']
 
     def build(self, start_at=None, first=None):
         grid = self.programs['grid']
