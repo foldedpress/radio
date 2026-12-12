@@ -158,11 +158,12 @@ def run(date, only=None):
                     assert isinstance(got.get('breaks'), list) and got['breaks']
                     break
                 except Exception as e:
-                    print('  ', pi + 1, '부 실패', attempt + 1, str(e)[:120]); got = None; time.sleep(8 * (attempt + 1))
+                    print('  ', pi + 1, '부 실패', attempt + 1, str(e)[:120]); got = None; time.sleep(20 * (attempt + 1))
             if not got: continue
-            if not sc['guests']: sc['guests'] = got.get('guests') or {}
+            g = got.get('guests')
+            if not sc['guests'] and isinstance(g, dict): sc['guests'] = {k: v for k, v in g.items() if isinstance(v, dict)}
             sc['breaks'] += got['breaks'][:k + 1]; sc['picks'] += (got.get('picks') or [])[:k + 1]
-            time.sleep(3)
+            time.sleep(12 if host['provider'] == 'gemini' else 3)
         if not sc['breaks']: print('  대본 없음 → 재방송'); continue
         guests = {}
         for gi, (gid, g) in enumerate((sc.get('guests') or {}).items()):
