@@ -11,6 +11,7 @@
 요청 수: 프로그램마다 대본 1회 + 거르기 1회. 하루 열여덟 번 안팎.
 """
 import json, os, re, sys, time, urllib.request, urllib.error
+import datetime as dt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda p: json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -126,6 +127,23 @@ def screen(script, prefer):
     return None
 
 
+# 한국어 자막에 섞이면 안 되는 글자: 한자, 가나, 키릴, 타이. (영어 이름과 주소는 그대로 둔다)
+ALIEN = re.compile(r'[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\u0400-\u04ff\u0e00-\u0e7f]')
+STOCK = re.compile(r'(코너입니다|코너를 시작|들어보겠습니다|마무리하겠습니다|마치겠습니다|다음 곡)')
+
+
+def clean(breaks):
+    """깨진 줄을 빼고, 많이 깨졌거나 짧은 코너식 토막은 통째로 버린다."""
+    out, dropped = [], 0
+    for b in breaks:
+        ls = b.get('lines', [])
+        ok = [l for l in ls if not ALIEN.search(l['t']) and not STOCK.search(l['t'])]
+        dropped += len(ls) - len(ok)
+        if len(ok) >= 12 and len(ok) >= 0.8 * len(ls): out.append(dict(b, lines=ok))
+        else: dropped += len(ok)
+    return out, dropped
+
+
 FALLBACK = [('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast')]
 CHUNK = {'workers': 2, 'gemini': 4, 'openrouter': 4}
 SCREENERS = [('gemini', 'gemini-flash-lite-latest'), ('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('openrouter', 'google/gemma-4-31b-it:free')]
@@ -148,8 +166,21 @@ def run(date, only=None):
         hid = show['hosts'][0]; host = hosts[hid]
         if host['provider'] == 'claude' or not available(host['provider']): continue
         out = os.path.join(ROOT, 'data/scripts', date, sid + '.json')
-        if os.path.exists(out): print('있음', sid); continue
         system, user, nb = build_prompt(date, sid, show, host, hid, extras.get(sid, ''))
+        old = None
+        if os.path.exists(out):
+            # 이어 쓰기: 긴 대화 묶음이 모자라면 모자란 만큼만 더 받아 뒤에 붙인다. 이미 끝난 오늘 프로그램은 건너뛴다
+            old = json.load(open(out, encoding='utf-8'))
+            have = sum(1 for b in old.get('breaks', []) if len(b.get('lines', [])) >= 20)
+            ends = [g['end'] for g in J('data/programs.json')['grid'] if g['show'] == sid]
+            now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
+            over = date == now.strftime('%Y-%m-%d') and ends and max(ends) != '24:00' and max(ends) <= now.strftime('%H:%M')
+            if have >= nb or over: print('있음', sid, have, '/', nb); continue
+            nb = nb - have
+            seen = [str((b.get('lines') or [{}])[0].get('t', ''))[:50] for b in old.get('breaks', [])][-40:]
+            user += ('\n\n이미 써 둔 대화가 있다. 아래는 그 대화들의 첫 줄이다. 같은 주제와 농담을 되풀이하지 말고 새 이야기로 이어 써라. '
+                     '지난 대화를 가볍게 되짚는 건 괜찮다.\n' + '\n'.join('- ' + x for x in seen))
+            if old.get('guests'): user += '\n게스트는 이미 정해진 이들: ' + json.dumps({k: v.get('name') for k, v in old['guests'].items()}, ensure_ascii=False)
         per = CHUNK.get(host['provider'], 6); parts = -(-nb // per)
         print('→', sid, host['provider'], host['model'], nb, '묶음', parts, '번')
         sc = {'breaks': [], 'guests': {}, 'picks': []}
@@ -193,17 +224,28 @@ def run(date, only=None):
             if gid in hosts: continue
             guests[gid] = {'name': str(g.get('name', gid))[:20], 'persona': str(g.get('persona', ''))[:200], 'provider': host['provider'],
                            'model': host['model'], 'modelLabel': host['modelLabel'] + ' (게스트 역)', 'voice': GUEST_VOICES[gi % 2]}
-        valid = set(hosts) | set(guests)
+        valid = set(hosts) | set(guests) | set((old or {}).get('guests') or {})
         for b in sc['breaks']:
             b['lines'] = [{'w': l.get('w') if l.get('w') in valid else hid, 't': str(l.get('t', ''))[:160]} for l in b.get('lines', []) if l.get('t')]
             b['corner'] = b.get('corner') or '대화'
-        sc['breaks'] = [b for b in sc['breaks'] if b['lines']][:nb + parts]
+        sc['breaks'], bad = clean([b for b in sc['breaks'] if b['lines']])
+        sc['breaks'] = sc['breaks'][:nb + parts]
+        if bad: print('  깨진 줄 뺌', bad)
+        if not sc['breaks']: print('  쓸 만한 대본 없음'); continue
         screeners = [s for s in SCREENERS if s[1] != host['model']]
         sc = screen(sc, screeners)
         if not sc: print('  거르기 실패 → 내보내지 않음'); continue
         songs = J('data/songs.json')
         sc.update({'show': sid, 'date': date, 'model': host['model'], 'guests': guests,
                    'picks': [p for p in sc.get('picks', []) if p in songs]})
+        if old:     # 이어 쓴 몫을 기존 대본 뒤에 붙인다. 기존 게스트, 곡, 모델 기록은 지킨다
+            add = sc
+            sc = dict(old)
+            sc['breaks'] = old.get('breaks', []) + add['breaks']
+            sc['guests'] = {**guests, **(old.get('guests') or {})}
+            sc['picks'] = old.get('picks') or add['picks']
+            if host['model'] not in str(old.get('model', '')): sc['model'] = str(old.get('model', '')) + ' + ' + host['model']
+            sc.setdefault('appended', []).append({'by': host['model'], 'breaks': len(add['breaks']), 'screened': add.get('screened')})
         json.dump(sc, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('  저장', sum(len(b['lines']) for b in sc['breaks']), '줄', sc.get('screened'))
         time.sleep(4)

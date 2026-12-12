@@ -365,7 +365,7 @@ class Builder:
             start = stop
             if start >= b: return
         span = b - a
-        slots = [a + 150, a + span / 2, b - 4 - 175]       # 시작(여는 말 뒤), 중간, 끝
+        slots = [a + 150, a + span / 2 + (300 if (a + span / 2) % 3600 == 0 else 0), b - 4 - 175]       # 시작(여는 말 뒤), 중간, 끝
         slots = [x for x in slots if x >= start - 60]
         songs = []
         for i in range(3):
@@ -406,7 +406,7 @@ class Builder:
                     continue
                 if spent >= budget * (he - hs) / 3600 and not (slots and t >= slots[0]):
                     sid = self.pick_song(None); d = min(song_len(self.songs[sid]), end - t)
-                    if slots and t + d > slots[0] - 20 and slots[0] - t > 60: d = slots[0] - t
+                    if slots and t + d > slots[0] - 20 and slots[0] - t > 60: d = min(slots[0] - t, end - t)
                     self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
                     continue
                 if not q:   # 다시 채운다: 오늘 두 번까지만 나간 대화로
@@ -438,6 +438,28 @@ class Builder:
                     it = self.talk(t, seg['lines'][:k], show, seg['h'] or hosts, seg['rerun'])
                 self.items.append(it); t += it['d'] + 0.6; spent += it['d']
                 if not seg.get('rerun'): fspent += it['d']
+            # 정시 앞에 남은 몇 초는 짧은 알림 멘트로 메운다: 빈 송출이 없게
+            info_ = self.programs['shows'].get(show, {}); w = hosts[0] if hosts else 'station'
+            hi = self.hosts.get(w, {})
+            v = {'show': info_.get('name', ''), 'show_en': info_.get('en', ''), 'host': hi.get('name', ''), 'host_en': hi.get('en', '')}
+            for _ in range(4):
+                if end - t <= 3: break
+                pair = self.pick('id' if hosts else 'station_id')
+                try: it = self.talk(t, [{'w': w, 't': pair[0].format(**v), 'en': pair[1].format(**v)}], show, hosts)
+                except (KeyError, IndexError, TypeError): break
+                if t + it['d'] > end: break
+                it['link'] = True; self.items.append(it); t += it['d']
+            if he % 3600 == 0 and he - 4 >= start:          # 정시 시보는 늘 정시 4초 전. 걸친 앞 항목은 그 앞에서 자른다
+                cut = he - 4
+                while self.items and self.items[-1]['s'] + self.items[-1]['d'] > cut + 0.05 and self.items[-1]['s'] >= start:
+                    x = self.items[-1]
+                    if x['k'] == 'song' and cut - x['s'] > 20: x['d'] = round(cut - x['s'], 2); break
+                    if x['k'] in ('talk',) and x.get('lines'):
+                        keep = [L for L in x['lines'] if x['s'] + L['s'] + L['d'] <= cut]
+                        if keep: x['lines'] = keep; x['d'] = round(keep[-1]['s'] + keep[-1]['d'] + 0.3, 2); continue
+                    self.items.pop()
+                if not self.items or self.items[-1]['s'] + self.items[-1]['d'] <= cut + 0.05:
+                    self.items.append({'s': cut, 'd': 4, 'k': 'chime', 'p': show})
 
     def build(self, start_at=None, first=None):
         grid = self.programs['grid']

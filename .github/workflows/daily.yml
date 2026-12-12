@@ -1,9 +1,12 @@
 # 매일 큐시트: 진행 모델들에게 앞으로 이틀 치 대본을 받고, 사흘 치 큐시트를 조립해 올린다.
+# 대본이 이미 있으면 모자란 만큼만 이어 쓴다. 오늘 큐시트는 이미 나간 부분을 그대로 두고 남은 시간만 다시 짠다.
 # 맥이 꺼져 있어도 돈다. 무료 등급 키만 쓴다. Claude 몫(열 시의 잡음, 신곡, 기억 파일)은 Claude 예약 작업이 같은 저장소에 올린다.
 name: daily-cue
 on:
   schedule:
     - cron: '10 18 * * *'   # 03:10 KST
+    - cron: '20 0 * * *'    # 09:20 KST: Workers AI 무료 한도가 풀린 뒤 모자란 대본을 이어 쓴다
+    - cron: '40 8 * * *'    # 17:40 KST: Gemini 무료 한도가 풀린 뒤 한 번 더
   workflow_dispatch:
 permissions:
   contents: write
