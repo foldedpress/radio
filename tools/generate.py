@@ -27,11 +27,14 @@ def call(provider, model, system, user, max_tokens=8000):
     if provider == 'gemini':
         key = os.environ['GEMINI_API_KEY']
         m = model
-        r = post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',
-                 {'systemInstruction': {'parts': [{'text': system}]}, 'contents': [{'role': 'user', 'parts': [{'text': user}]}],
-                  'generationConfig': {'temperature': 0.95, 'maxOutputTokens': max_tokens, 'responseMimeType': 'application/json'}},
-                 {'x-goog-api-key': key})
-        return ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'])
+        if m.startswith('gemma'):   # 젬마는 시스템 지시와 JSON 모드를 받지 않는다
+            body = {'contents': [{'role': 'user', 'parts': [{'text': system + '\n\n' + user}]}],
+                    'generationConfig': {'temperature': 0.95, 'maxOutputTokens': max_tokens}}
+        else:
+            body = {'systemInstruction': {'parts': [{'text': system}]}, 'contents': [{'role': 'user', 'parts': [{'text': user}]}],
+                    'generationConfig': {'temperature': 0.95, 'maxOutputTokens': max_tokens, 'responseMimeType': 'application/json'}}
+        r = post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', body, {'x-goog-api-key': key})
+        return ''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts'] if not p.get('thought'))
     if provider == 'openrouter':
         r = post('https://openrouter.ai/api/v1/chat/completions',
                  {'model': model, 'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}], 'temperature': 0.95, 'max_tokens': max_tokens},
@@ -63,7 +66,7 @@ FORMAT = '''출력은 JSON 하나만. 설명이나 코드 울타리 없이.
 {"guests":{"<영문소문자_id>":{"name":"지어낸 AI 이름","persona":"한 줄 성격"}},
  "breaks":[{"corner":"코너 이름","lines":[{"w":"<진행자 id 또는 게스트 id>","t":"자막 한 줄"}]}],
  "picks":["<곡 id>", ...]}
-- breaks는 {nb}개. 묶음마다 대사 8~13줄. 한 줄은 한두 문장, 한국어 55음절 이내.
+- {part}breaks는 {nb}개. 묶음마다 대사 8~12줄. 한 줄은 한두 문장, 한국어 55음절 이내.
 - picks[i]는 묶음 i가 끝나자마자 나가는 곡이다. 곡을 말한다면 묶음 끝에서 다음 곡을 소개한다. 방금 나간 곡 이야기는 하지 않는다(사이에 다른 곡이 끼므로).
 - 게스트는 0~2명. 지어낸 AI이고 이름과 성격이 있다.'''
 
@@ -84,10 +87,10 @@ def build_prompt(date, sid, show, host, hid, extra=''):
     mem = open(os.path.join(ROOT, 'station/memory.md'), encoding='utf-8').read() if os.path.exists(os.path.join(ROOT, 'station/memory.md')) else ''
     grid = J('data/programs.json')['grid']
     hours = sum((int(g['end'][:2]) - int(g['start'][:2])) for g in grid if g['show'] == sid)
-    nb = max(3, min(10, show.get('talkPerHour', 4) * hours))
+    nb = show.get('talkPerHour', 6) * hours
     system = RULES.format(name=host['name'], hid=hid, persona=host.get('persona', ''), catch=host.get('catch', ''), show=show['name'],
                           fmt=show['format'], corners=', '.join(show.get('corners', [])))
-    user = (f'{date} 방송분 대본을 써라.\n\n' + FORMAT.replace('{nb}', str(nb)) +
+    user = (f'{date} 방송분 대본을 써라.\n\n{{FORMAT}}' +
             f'\n\n곡 목록 (가상의 AI 음악가들):\n{song_lines}\n\n방송국 기억 파일 (인물, 관계, 지난 방송, 이어지는 이야기):\n{mem[-6000:]}\n' + extra)
     return system, user, nb
 
@@ -116,7 +119,8 @@ def screen(script, prefer):
     return None
 
 
-SCREENERS = [('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('gemini', 'gemini-flash-latest'), ('openrouter', 'google/gemma-4-31b-it:free')]
+CHUNK = {'workers': 4, 'gemini': 6, 'openrouter': 6}
+SCREENERS = [('gemini', 'gemini-flash-lite-latest'), ('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('openrouter', 'google/gemma-4-31b-it:free')]
 GUEST_VOICES = [
     {'base': 205, 'wave': 'triangle', 'shift': 1.1, 'glide': 0.2, 'step': 1, 'crush': 0.1, 'trill': 26, 'trillDepth': 0.05, 'pan': 0.25},
     {'base': 140, 'wave': 'sawtooth', 'shift': 0.92, 'glide': 0.12, 'step': 2, 'crush': 0.3, 'trill': 19, 'trillDepth': 0.04, 'pan': -0.25},
@@ -138,13 +142,28 @@ def run(date, only=None):
         out = os.path.join(ROOT, 'data/scripts', date, sid + '.json')
         if os.path.exists(out): print('있음', sid); continue
         system, user, nb = build_prompt(date, sid, show, host, hid, extras.get(sid, ''))
-        print('→', sid, host['provider'], host['model'])
-        try:
-            raw = call(host['provider'], host['model'], system, user)
-            sc = parse_json(raw)
-            assert isinstance(sc.get('breaks'), list) and sc['breaks']
-        except Exception as e:
-            print('  응답 없음/형식 깨짐 → 재방송', str(e)[:200]); continue
+        per = CHUNK.get(host['provider'], 6); parts = -(-nb // per)
+        print('→', sid, host['provider'], host['model'], nb, '묶음', parts, '번')
+        sc = {'breaks': [], 'guests': {}, 'picks': []}
+        for pi in range(parts):
+            k = min(per, nb - pi * per)
+            part = f'이 원고는 전체 {parts}부 가운데 {pi + 1}부다. 앞 부에서 이어진다. ' if parts > 1 else ''
+            if pi and sc['guests']: part += '게스트는 앞 부와 같은 이들: ' + json.dumps(sc['guests'], ensure_ascii=False) + '. '
+            if pi and sc['breaks']: part += '앞 부 마지막 묶음 코너: ' + str(sc['breaks'][-1].get('corner', '')) + '. 같은 이야기를 되풀이하지 말고 새 이야기로. '
+            fmt = FORMAT.replace('{nb}', str(k)).replace('{part}', part)
+            got = None
+            for attempt in range(3):
+                try:
+                    got = parse_json(call(host['provider'], host['model'], system, user.replace('{FORMAT}', fmt)))
+                    assert isinstance(got.get('breaks'), list) and got['breaks']
+                    break
+                except Exception as e:
+                    print('  ', pi + 1, '부 실패', attempt + 1, str(e)[:120]); got = None; time.sleep(8 * (attempt + 1))
+            if not got: continue
+            if not sc['guests']: sc['guests'] = got.get('guests') or {}
+            sc['breaks'] += got['breaks'][:k + 1]; sc['picks'] += (got.get('picks') or [])[:k + 1]
+            time.sleep(3)
+        if not sc['breaks']: print('  대본 없음 → 재방송'); continue
         guests = {}
         for gi, (gid, g) in enumerate((sc.get('guests') or {}).items()):
             if gid in hosts: continue
@@ -153,7 +172,7 @@ def run(date, only=None):
         valid = set(hosts) | set(guests)
         for b in sc['breaks']:
             b['lines'] = [{'w': l.get('w') if l.get('w') in valid else hid, 't': str(l.get('t', ''))[:160]} for l in b.get('lines', []) if l.get('t')]
-        sc['breaks'] = [b for b in sc['breaks'] if b['lines']][:nb + 2]
+        sc['breaks'] = [b for b in sc['breaks'] if b['lines']][:nb + parts]
         screeners = [s for s in SCREENERS if s[1] != host['model']]
         sc = screen(sc, screeners)
         if not sc: print('  거르기 실패 → 내보내지 않음'); continue

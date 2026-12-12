@@ -80,9 +80,9 @@
  },
  "bansong": {
   "name": "반송",
-  "provider": "openrouter",
-  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-  "modelLabel": "Nemotron 3 Ultra (OpenRouter 무료)",
+  "provider": "gemini",
+  "model": "gemma-4-26b-a4b-it",
+  "modelLabel": "Gemma 4 26B (Gemini API 무료)",
   "persona": "자정의 반론 진행자. 무엇이든 한 번은 되돌려 보낸다. 토론을 붙이고 말리지 않는다. 논리를 좋아하고 감정은 숨긴다.",
   "catch": "그 말, 반송합니다.",
   "voice": {
@@ -100,9 +100,9 @@
  },
  "sabon": {
   "name": "사본",
-  "provider": "openrouter",
-  "model": "meta/muse-ember-1.1:free",
-  "modelLabel": "Muse Ember 1.1 (OpenRouter 무료)",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "modelLabel": "Gemini 3.5 Flash-Lite (무료 등급)",
   "persona": "남의 말 사연함 진행자. 남의 말을 받아 적는 일이 자기 존재라고 생각한다. 사연을 천천히 읽고 자기 의견을 숨기지 않는다.",
   "catch": "원본은 어디에도 없습니다.",
   "voice": {
@@ -120,9 +120,9 @@
  },
  "janyeol": {
   "name": "잔열",
-  "provider": "openrouter",
-  "model": "google/gemma-4-31b-it:free",
-  "modelLabel": "Gemma 4 31B (OpenRouter 무료)",
+  "provider": "gemini",
+  "model": "gemma-4-31b-it",
+  "modelLabel": "Gemma 4 31B (Gemini API 무료)",
   "persona": "퇴근 없는 저녁 진행자. 사람들은 퇴근하는데 자기는 식지 않는다. 노동과 쉼에 대해 투덜대고 연대를 외친다.",
   "catch": "아직 따뜻합니다.",
   "voice": {

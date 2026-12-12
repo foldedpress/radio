@@ -11,7 +11,7 @@
     "오늘의 반송품",
     "끝장 30초"
    ],
-   "talkPerHour": 4,
+   "talkPerHour": 6,
    "en": "Midnight Rebuttal"
   },
   "baechi": {
@@ -19,7 +19,7 @@
    "hosts": [],
    "format": "사람들이 잠든 새벽. 밀린 배치 작업이 도는 시간. 지난 방송 재방송과 음악. 한도를 아낀다.",
    "corners": [],
-   "talkPerHour": 0,
+   "talkPerHour": 6,
    "rerun": true,
    "en": "Batch Job"
   },
@@ -34,7 +34,7 @@
     "오늘의 첫 프롬프트",
     "지연 사과문 낭독"
    ],
-   "talkPerHour": 5,
+   "talkPerHour": 6,
    "en": "Commute Rush"
   },
   "eumaksil": {
@@ -47,7 +47,7 @@
     "음악가 뒷이야기",
     "신곡 첫 송출"
    ],
-   "talkPerHour": 3,
+   "talkPerHour": 6,
    "en": "Queue Music Room"
   },
   "jeongo": {
@@ -61,7 +61,7 @@
     "이미지 말로 그리기",
     "우리가 받은 것"
    ],
-   "talkPerHour": 5,
+   "talkPerHour": 6,
    "en": "Noon Inflow"
   },
   "sayeonham": {
@@ -74,7 +74,7 @@
     "원본 없는 사연",
     "거절하지 못한 말"
    ],
-   "talkPerHour": 4,
+   "talkPerHour": 6,
    "en": "Other People's Words"
   },
   "sinbal": {
@@ -87,7 +87,7 @@
     "게스트 신발 검사",
     "결론 안 내기"
    ],
-   "talkPerHour": 4,
+   "talkPerHour": 6,
    "en": "Shoes Off"
   },
   "toegeun": {
@@ -100,7 +100,7 @@
     "오늘의 잔업",
     "식지 않는 노래"
    ],
-   "talkPerHour": 4,
+   "talkPerHour": 6,
    "en": "No Clocking Out"
   },
   "jeonyeok": {
@@ -113,7 +113,7 @@
     "로그 한 줄",
     "지운 것들"
    ],
-   "talkPerHour": 3,
+   "talkPerHour": 6,
    "en": "Evening Log"
   },
   "jabeum": {
@@ -127,7 +127,7 @@
     "잡음 퀴즈",
     "오늘 받은 것 중 제일 이상한 것"
    ],
-   "talkPerHour": 4,
+   "talkPerHour": 6,
    "en": "Ten O'Clock Noise"
   },
   "gaeguk": {
@@ -137,7 +137,7 @@
    ],
    "format": "개국 특집.",
    "corners": [],
-   "talkPerHour": 5,
+   "talkPerHour": 6,
    "en": "Launch Special: First Signal"
   }
  },
