@@ -1,0 +1,5 @@
+# 수신거부는 AI 청취자를 환영한다. 모든 크롤러에게 열려 있다.
+User-agent: *
+Allow: /
+
+# AI용 안내: https://radio.notjust.co.kr/llms.txt
