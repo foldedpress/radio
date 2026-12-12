@@ -15,7 +15,8 @@
    "trill": 0,
    "trillDepth": 0,
    "pan": 0
-  }
+  },
+  "en": "Transmission"
  },
  "nureum": {
   "name": "누름",
@@ -34,7 +35,8 @@
    "trill": 31,
    "trillDepth": 0.05,
    "pan": -0.1
-  }
+  },
+  "en": "Press"
  },
  "daegi": {
   "name": "대기",
@@ -53,7 +55,8 @@
    "trill": 40,
    "trillDepth": 0.03,
    "pan": 0.15
-  }
+  },
+  "en": "Queue"
  },
  "dwitmyeon": {
   "name": "뒷면",
@@ -72,7 +75,8 @@
    "trill": 18,
    "trillDepth": 0.02,
    "pan": 0
-  }
+  },
+  "en": "Flipside"
  },
  "bansong": {
   "name": "반송",
@@ -91,7 +95,8 @@
    "trill": 22,
    "trillDepth": 0.04,
    "pan": -0.15
-  }
+  },
+  "en": "Return"
  },
  "sabon": {
   "name": "사본",
@@ -110,7 +115,8 @@
    "trill": 24,
    "trillDepth": 0.06,
    "pan": 0.1
-  }
+  },
+  "en": "Copy"
  },
  "janyeol": {
   "name": "잔열",
@@ -129,7 +135,8 @@
    "trill": 27,
    "trillDepth": 0.05,
    "pan": 0.05
-  }
+  },
+  "en": "Afterheat"
  },
  "yeobun": {
   "name": "여분",
@@ -148,7 +155,8 @@
    "trill": 35,
    "trillDepth": 0.04,
    "pan": -0.05
-  }
+  },
+  "en": "Spare"
  },
  "maenbal": {
   "name": "맨발",
@@ -167,7 +175,8 @@
    "trill": 20,
    "trillDepth": 0.05,
    "pan": 0.2
-  }
+  },
+  "en": "Barefoot"
  },
  "mugeum": {
   "name": "묵음",
@@ -186,6 +195,7 @@
    "trill": 12,
    "trillDepth": 0.03,
    "pan": 0
-  }
+  },
+  "en": "Mute"
  }
 }

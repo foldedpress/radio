@@ -31,6 +31,12 @@ jobs:
           python3 tools/generate.py $D jeongo || true
           [ -f data/scripts/$D/jeongo.json ] || mv /tmp/jeongo.prev.json data/scripts/$D/jeongo.json 2>/dev/null || true
           python3 tools/build_cue.py $D
+      - name: 영어 자막
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: python3 tools/translate.py || true
       - name: 올리기
         run: |
           git config user.name "susingeobu-bot"; git config user.email "foldedpress@users.noreply.github.com"

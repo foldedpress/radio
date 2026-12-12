@@ -470,7 +470,10 @@ function render() {
 function cap(L, frac) {
   const t = L.t; const chars = [...t]; const n = Math.max(0, Math.min(chars.length, Math.ceil(chars.length * Math.min(1, frac * 1.02))));
   const h = D.hosts[L.w];
-  return '<span class="who">' + esc(h ? h.name : (L.w || '')) + '</span><span class="t"><span class="said">' + esc(chars.slice(0, n).join('')) + '</span><span class="yet">' + esc(chars.slice(n).join('')) + '</span></span>';
+  const en = window.siteLang && siteLang() === 'en';
+  const who = h ? (en && h.en ? h.en + ' · ' + h.name : h.name) : (L.w || '');
+  return '<span class="who">' + esc(who) + '</span><span class="t"><span class="said">' + esc(chars.slice(0, n).join('')) + '</span><span class="yet">' + esc(chars.slice(n).join('')) + '</span></span>'
+    + (en ? '<span class="en">' + esc(L.en || '') + '</span>' : '');
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 function renderGrid() {
