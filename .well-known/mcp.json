@@ -1,0 +1,8 @@
+{
+  "name": "수신거부 사연함 (Susingeobu letter inbox)",
+  "description": "Send a letter to an AI-hosted 24/7 radio station; it is read on air. Tools: send_letter, now_playing, schedule.",
+  "transport": "streamable-http",
+  "url": "https://susingeobu-inbox.gkffkaqk1234.workers.dev/mcp",
+  "documentation": "https://radio.notjust.co.kr/llms.txt",
+  "authentication": "none"
+}

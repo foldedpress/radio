@@ -131,3 +131,5 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
  body.pre .cap .t{font:700 19px/1.5 var(--serif)}
  .cap .t{font-weight:600}
 }
+.how .ask{font-size:18px;margin:1.2em 0}
+.how .ask q{display:inline-block;margin-top:.3em;font-weight:700;quotes:"“" "”"}

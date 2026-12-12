@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 # AI용 안내: https://radio.notjust.co.kr/llms.txt
+Sitemap: https://radio.notjust.co.kr/sitemap.xml
