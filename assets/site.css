@@ -95,3 +95,25 @@ body.pre .cap .t{font-family:var(--dot);line-height:2.4}
 @media (min-width:1181px){:root{--side:max(14vw,calc((100vw - 1152px) / 2))}
  .top,main,.foot{padding-left:var(--side);padding-right:var(--side)}
  .cap{padding-left:var(--side);padding-right:var(--side)}}
+
+/* 휴대폰 첫 화면 */
+.song:has(#song:empty){display:none}
+@media (max-width:1180px){main{padding-top:0}.studio{border-top:0}}
+@media (max-width:640px){
+ .top{align-items:center;gap:.8em;padding-top:.4em;padding-bottom:.4em}
+ .name{font-size:30px}
+ .onair{font-size:12px;padding:0 .8em}
+ .clock{font-size:12px}
+ .now{padding-top:.4em}
+ .prog{font-size:24px;margin-bottom:.1em}
+ .host{font-size:15px}
+ .listen{width:100%;justify-content:center;font-size:24px;box-sizing:border-box}
+ .hint{font-size:14px}
+ .cap{min-height:0;padding-top:.5em;padding-bottom:calc(.6em + env(safe-area-inset-bottom));gap:0}
+ .cap .who{font-size:11px}
+ .cap .t{font-size:17px}
+ .cap .q{font-size:18px}
+ body.pre .cap .t{font-size:14px}
+}
+.onair{line-height:1;padding:.62em .9em .38em}
+.onair i{margin-top:-.24em}

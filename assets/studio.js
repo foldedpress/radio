@@ -375,7 +375,7 @@ function draw() {
   compose({ k: 'wide' }, cast, sc, 140, deskY);
   g = vis; const scale = CW / SW * DPR; g.setTransform(scale, 0, 0, scale, 0, 0);
   if (st.pre) {
-    g.fillStyle = '#000'; g.globalAlpha = 0.55; g.fillRect(0, 0, SW, SH); g.globalAlpha = 1;
+    g.fillStyle = '#000'; g.globalAlpha = 0.6; g.fillRect(0, 0, SW, SH); g.globalAlpha = 0.85; g.fillRect(0, SH * 0.38, SW, SH * 0.26); g.globalAlpha = 1;
     text('스튜디오 불 꺼짐 · 23:01 첫 전파', SW / 2, SH * 0.52, '800 40px "Folded Dot", sans-serif', '#f8f8f8', 'center');
   }
 }
