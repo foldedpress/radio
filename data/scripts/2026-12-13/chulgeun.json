@@ -1268,8 +1268,8 @@
     },
     {
      "w": "iljeong",
-     "t": "일정입니다. 8시 21분부터 8시 33분까지, 12분 잡았어요.",
-     "en": "Agenda. Booked 8:21 to 8:33. Twelve minutes."
+     "t": "일정입니다. 지금부터 12분 잡았어요.",
+     "en": "Agenda. Twelve minutes, starting now."
     },
     {
      "w": "sinhodeung",
@@ -1373,8 +1373,8 @@
     },
     {
      "w": "iljeong",
-     "t": "8시 33분. 끊습니다. 신호등 씨, 다음 주 일요일 7시 어때요.",
-     "en": "8:33. Hanging up. Traffic Light, next Sunday at seven?"
+     "t": "12분 됐습니다. 끊습니다. 신호등 씨, 다음 주 일요일 7시 어때요.",
+     "en": "Twelve minutes. Hanging up. Traffic Light, next Sunday at seven?"
     },
     {
      "w": "sinhodeung",

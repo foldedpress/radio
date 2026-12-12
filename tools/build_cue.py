@@ -108,8 +108,10 @@ class Builder:
                     'bio': mu.get('bio', ''), 'bio_en': mx.get('bio_en', ''),
                     'key': sg.get('key', ''), 'mode': L['modes'].get(sg.get('mode'), sg.get('mode', '')),
                     'mode_en': str(sg.get('mode', '')).capitalize(), 'bpm': sg.get('bpm', '')}
-        sec = int(t) % 86400; hh, mm = sec // 3600, (sec % 3600) // 60
-        tv = {'ampm': '오전' if hh < 12 else '오후', 'h': (hh % 12) or 12, 'm': mm, 'hh': f'{hh:02d}', 'mm': f'{mm:02d}',
+        # 시각 멘트는 곡 소개 한 줄 뒤에 나온다: 그 무렵 시각을 분 단위로 반올림
+        sec = int(round((t + 15) / 60) * 60) % 86400; hh, mm = sec // 3600, (sec % 3600) // 60
+        ampm = '밤' if hh == 0 or hh >= 21 else '새벽' if hh < 6 else '오전' if hh < 12 else '낮' if hh == 12 else '오후' if hh < 18 else '저녁'
+        tv = {'ampm': ampm, 'h': (hh % 12) or 12, 'm': mm, 'hh': f'{hh:02d}', 'mm': f'{mm:02d}',
               'show': info.get('name', ''), 'show_en': info.get('en', ''), 'host': hinfo.get('name', ''), 'host_en': hinfo.get('en', '')}
         ns = self.next_show
         if ns:
