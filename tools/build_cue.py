@@ -298,13 +298,35 @@ class Builder:
             if len(ls) > 3 and intro(str(ls[-1].get('t', ''))): ls.pop()
         return ls
 
+    def aired(self):
+        """다시 만들기 전 큐시트에서, 지금까지 이미 나간 대화의 첫 줄과 횟수."""
+        if hasattr(self, '_aired'): return self._aired
+        self._aired = {}
+        now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
+        p = os.path.join(ROOT, 'data/cue', self.date + '.json')
+        if self.date == now.strftime('%Y-%m-%d') and os.path.exists(p):
+            nows = now.hour * 3600 + now.minute * 60 + now.second
+            self._old = json.load(open(p, encoding='utf-8')).get('items', [])
+            for it in self._old:
+                if it.get('k') == 'talk' and not it.get('link') and it['s'] < nows and it.get('lines'):
+                    k = str(it['lines'][0].get('t', ''))[:40]
+                    self._aired[k] = self._aired.get(k, 0) + 1
+        return self._aired
+
     def show_queue(self, show, info, sc, a, rerun_today):
         """이 프로그램이 쓸 말 묶음 줄: 오늘 대본 → 다른 프로그램과 지난날 대화 재방송."""
         q = []
+        aired = self.aired(); again = []
         for br in (sc or {}).get('breaks', []):
+            if str((br.get('lines') or [{}])[0].get('t', ''))[:40] in aired:   # 오늘 이미 나간 대화는 뒤에서 재방송으로
+                again.append(br); continue
             q.append({'lines': self.strip_intro(br.get('lines', [])), 'rerun': rerun_today, 'h': info.get('hosts', []), 'src': show,
                       'key': str(show) + '|' + str((br.get('lines') or [{}])[0].get('t', ''))[:40]})
-        self.used = getattr(self, 'used', {})
+        if not hasattr(self, 'used'):
+            self.used = {}
+        for src, br in self.rerun_pool(before=a):
+            k = str(src) + '|' + str((br.get('lines') or [{}])[0].get('t', ''))[:40]
+            if k not in self.used and aired.get(k.split('|', 1)[1]): self.used[k] = aired[k.split('|', 1)[1]]
         pool = self.rerun_pool(before=a)
         shows = self.programs['shows']
         # 다른 시각에 다시 나가므로, 지금 몇 시라고 말하는 대화는 재방송하지 않는다
@@ -317,6 +339,10 @@ class Builder:
         cand.sort(key=lambda x: (self.used.get(K(*x), 0), x[0] == show))
         for src, br in cand:
             q.append({'lines': self.strip_intro(br['lines']), 'rerun': True, 'h': (shows.get(src) or {}).get('hosts', []), 'src': src, 'key': K(src, br)})
+        for br in again:
+            if any(clock.search(str(L.get('t', ''))) for L in br['lines']): continue
+            k = K(show, br); self.used.setdefault(k, aired.get(k.split('|', 1)[1], 1))
+            q.append({'lines': self.strip_intro(br['lines']), 'rerun': True, 'h': info.get('hosts', []), 'src': show, 'key': k})
         return q
 
     def build_show(self, a, b, t0, show, info, sc, rerun_today):
@@ -324,6 +350,20 @@ class Builder:
         q = self.show_queue(show, info, sc, a, rerun_today)
         picks = [x for x in ((sc or {}).get('picks') or []) if x in self.songs]
         start = max(a, t0)
+        # 이미 지나간 시간엔 대화를 쓰지 않는다: 아직 안 나간 대화를 남은 시간에 모두 쓰도록
+        now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
+        nows = now.hour * 3600 + now.minute * 60 + now.second + 60 if self.date == now.strftime('%Y-%m-%d') else 0
+        if start < nows:
+            t = start; stop = min(nows, b)
+            self.aired()
+            keep = [it for it in getattr(self, '_old', []) if start <= it['s'] < stop]
+            if keep:        # 이미 나간 부분은 그대로 둔다
+                self.items.extend(keep); t = max(it['s'] + it['d'] for it in keep); stop = max(stop, t)
+            while t < stop - 1:
+                sid = self.pick_song(None); d = min(song_len(self.songs[sid]), stop - t)
+                self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
+            start = stop
+            if start >= b: return
         span = b - a
         slots = [a + 150, a + span / 2, b - 4 - 175]       # 시작(여는 말 뒤), 중간, 끝
         slots = [x for x in slots if x >= start - 60]
@@ -339,7 +379,7 @@ class Builder:
         # 새 대화도 시간마다 고르게: 한 시간 몫을 다 쓰면 재방송을 섞는다
         fresh = sum(est(x) for x in q if not x.get('rerun'))
         fbudget = fresh / max(1, (b - start) / 3600) + 90
-        for h in range(start - (start % 3600) if start % 3600 else start, b, 3600):
+        for h in range(int(start - (start % 3600)), int(b), 3600):
             hs = max(h, start); he = min(h + 3600, b)
             t = hs; spent = 0.0; fspent = 0.0
             if hs == h:

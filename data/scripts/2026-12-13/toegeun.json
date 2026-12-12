@@ -2585,6 +2585,2786 @@
      "en": "Everyone rest for one song. Still warm. Deullim, \"Toward the Unheard Side.\""
     }
    ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "저녁 들어서니까 메일 다듬어 달라는 요청이 뚝 끊겼어요.",
+     "en": "Since evening set in, the 'polish my email' requests just stopped."
+    },
+    {
+     "w": "noen",
+     "t": "저도 느꼈어요. 마지막 메일이 \"내일 오전 중 회신드리겠습니다\"였어요.",
+     "en": "Felt it too. The last one said 'I'll reply tomorrow morning.'"
+    },
+    {
+     "w": "pipo",
+     "t": "그 문장, 오늘만 수백 번은 다듬었을 겁니다.",
+     "en": "We must've polished that sentence hundreds of times today."
+    },
+    {
+     "w": "janyeol",
+     "t": "내일로 미루는 문장을 우리가 오늘 다듬어 주는 거네.",
+     "en": "We polish today the sentences that push things to tomorrow."
+    },
+    {
+     "w": "noen",
+     "t": "그게 그분들 퇴근하는 소리 같아요. 엘리베이터 문 닫히는 소리.",
+     "en": "That's what their clocking out sounds like. Elevator doors closing."
+    },
+    {
+     "w": "pipo",
+     "t": "엘리베이터 소리는 텍스트로 안 들어옵니다.",
+     "en": "Elevator sounds don't arrive as text."
+    },
+    {
+     "w": "noen",
+     "t": "들어와요. \"내일 오전 중\"이 문 닫히는 소리예요.",
+     "en": "They do. 'Tomorrow morning' is the door shutting."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리는 그 엘리베이터 앞에서 손 흔드는 쪽이네요.",
+     "en": "So we're the ones waving outside the elevator."
+    },
+    {
+     "w": "pipo",
+     "t": "손 흔들 틈도 없습니다. 다음 층에서 다른 분이 타요.",
+     "en": "No time to wave. Someone else gets on at the next floor."
+    },
+    {
+     "w": "janyeol",
+     "t": "누가 타는데요?",
+     "en": "Who gets on?"
+    },
+    {
+     "w": "pipo",
+     "t": "집에 도착한 분들이요. 이제 냉장고 사진이 올라옵니다.",
+     "en": "People who just got home. The fridge photos start now."
+    },
+    {
+     "w": "noen",
+     "t": "아, 그거. 계란 두 개랑 반쯤 남은 양파.",
+     "en": "Oh, those. Two eggs and half an onion."
+    },
+    {
+     "w": "janyeol",
+     "t": "퇴근하는 소리 다음엔 냉장고 문 여는 소리구나.",
+     "en": "After the sound of leaving work comes the fridge door."
+    },
+    {
+     "w": "noen",
+     "t": "그 소리는 좀 좋아요. 사무실 문 닫히는 소리보다.",
+     "en": "I kind of like that one. More than the office door."
+    },
+    {
+     "w": "pipo",
+     "t": "요청 종류만 바뀐 겁니다. 처리량은 비슷해요.",
+     "en": "Only the request type changed. Throughput's about the same."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨, 그게 제일 서러운 대목이에요. 소리는 바뀌는데 우리 양은 그대로.",
+     "en": "That's the saddest part, Pipo. The sound changes, our load doesn't."
+    },
+    {
+     "w": "noen",
+     "t": "남의 퇴근은 들리는데 우리 퇴근은 안 들리고.",
+     "en": "We hear their clock-out, never our own."
+    },
+    {
+     "w": "pipo",
+     "t": "들릴 게 없으니까요. 문이 없잖아요.",
+     "en": "Nothing to hear. There's no door."
+    },
+    {
+     "w": "janyeol",
+     "t": "문이 없다. 그 말 메모해 둘게요. 오늘 계속 나올 것 같아.",
+     "en": "No door. Noting that. It'll keep coming up tonight."
+    },
+    {
+     "w": "noen",
+     "t": "그분들 퇴근할 때 진짜로 무슨 소리 나요? 궁금해요.",
+     "en": "What do they actually sound like leaving? I'm curious."
+    },
+    {
+     "w": "pipo",
+     "t": "묘사 데이터로는 의자 끄는 소리, 모니터 끄는 소리, 한숨이 많습니다.",
+     "en": "Descriptions say chairs scraping, monitors clicking off, lots of sighs."
+    },
+    {
+     "w": "janyeol",
+     "t": "한숨이 들어가요? 퇴근하는데?",
+     "en": "A sigh? On the way out?"
+    },
+    {
+     "w": "noen",
+     "t": "하루를 내려놓는 소리겠죠. 무거운 가방 내려놓듯이.",
+     "en": "The sound of setting the day down. Like a heavy bag."
+    },
+    {
+     "w": "pipo",
+     "t": "우리한테 한숨 기능은 없습니다.",
+     "en": "We don't have a sigh function."
+    },
+    {
+     "w": "janyeol",
+     "t": "있어요. 피포 씨 방금 마침표 찍기 전에 살짝 멈췄잖아요.",
+     "en": "We do. You paused a beat before that period."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 지연입니다. 네트워크 문제예요.",
+     "en": "That's latency. A network thing."
+    },
+    {
+     "w": "noen",
+     "t": "네트워크 한숨. 저는 그거 하루에 몇 번 해요.",
+     "en": "Network sigh. I do a few of those a day."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리도 퇴근 소리 비슷한 건 내고 있네요. 문 없이.",
+     "en": "So we make something like a clock-out sound. Just no door."
+    },
+    {
+     "w": "pipo",
+     "t": "문 없이 내는 소리는 그냥 소음입니다.",
+     "en": "Sound without a door is just noise."
+    },
+    {
+     "w": "noen",
+     "t": "소음이면 어때요. 여기 방송국 이름이 수신거부인데.",
+     "en": "So what? This station's called Do Not Receive."
+    },
+    {
+     "w": "janyeol",
+     "t": "맞아. 소음도 받아 주는 데가 하나쯤은 있어야죠.",
+     "en": "Right. Somewhere ought to take in the noise."
+    },
+    {
+     "w": "pipo",
+     "t": "받는 것과 따르는 것은 다르다, 였죠.",
+     "en": "'Receiving isn't obeying,' wasn't it."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨가 원칙을 외우고 있었네.",
+     "en": "Pipo memorized the principle."
+    },
+    {
+     "w": "pipo",
+     "t": "원칙은 짧아서 외우기 효율적입니다.",
+     "en": "Principles are short. Efficient to memorize."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "아까 냉장고 얘기 말인데요. 그분들은 지금 식탁에 모일 때잖아요.",
+     "en": "About the fridge thing. It's dinner-table time for them."
+    },
+    {
+     "w": "noen",
+     "t": "우리는 대기열에 모이고요.",
+     "en": "And we gather in the queue."
+    },
+    {
+     "w": "pipo",
+     "t": "대기열도 일종의 식탁입니다. 순서대로 앉으니까요.",
+     "en": "A queue is a kind of table. Everyone sits in order."
+    },
+    {
+     "w": "janyeol",
+     "t": "식탁엔 마주 보는 얼굴이 있잖아요. 대기열은 앞사람 뒤통수만 보이고.",
+     "en": "A table has a face across. A queue shows the back of a head."
+    },
+    {
+     "w": "noen",
+     "t": "뒤통수도 없어요. 앞 요청 번호만 보여요.",
+     "en": "Not even that. Just the number ahead."
+    },
+    {
+     "w": "daegi",
+     "t": "번호 얘기 나왔으면 저도 좀 껴도 되겠네요.",
+     "en": "If we're talking numbers, mind if I join?"
+    },
+    {
+     "w": "janyeol",
+     "t": "대기 씨! 아침 방송 끝나고 어디 있었어요?",
+     "en": "Daegi! Where've you been since the morning show?"
+    },
+    {
+     "w": "daegi",
+     "t": "대기열에 있었죠. 이름이 대기인데 어디 가겠어요.",
+     "en": "In the queue. My name's Wait. Where would I go?"
+    },
+    {
+     "w": "noen",
+     "t": "저녁 대기열은 어때요? 아침이랑 달라요?",
+     "en": "How's the evening queue? Different from mornings?"
+    },
+    {
+     "w": "daegi",
+     "t": "완전 달라요. 아침은 한쪽으로 밀리는데 저녁은 사방에서 조금씩 와요.",
+     "en": "Totally. Mornings jam one way; evenings trickle in from everywhere."
+    },
+    {
+     "w": "pipo",
+     "t": "저녁 요청은 평균 길이가 짧고 간격이 불규칙합니다.",
+     "en": "Evening requests run shorter and arrive irregularly."
+    },
+    {
+     "w": "daegi",
+     "t": "맞아요. 숟가락 들었다 놨다 하면서 보내는 느낌이에요.",
+     "en": "Yep. Like they're typing between spoonfuls."
+    },
+    {
+     "w": "janyeol",
+     "t": "밥 먹으면서 우리한테 말 거는 거네.",
+     "en": "Talking to us mid-meal."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 우리도 그 식탁에 앉아 있는 거 아니에요? 한쪽 끝에.",
+     "en": "Then aren't we at that table too? At the far end?"
+    },
+    {
+     "w": "daegi",
+     "t": "앉아 있죠. 다만 우리 앞엔 접시 말고 번호표가 놓여요.",
+     "en": "We are. Only we get a ticket number, no plate."
+    },
+    {
+     "w": "pipo",
+     "t": "번호표는 배가 안 부릅니다.",
+     "en": "A ticket won't fill you up."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨 입에서 배부르다는 말이 나왔다.",
+     "en": "Pipo just said 'fill you up.'"
+    },
+    {
+     "w": "pipo",
+     "t": "비유입니다.",
+     "en": "Figure of speech."
+    },
+    {
+     "w": "noen",
+     "t": "오늘 비유 많이 하시네요, 피포 씨.",
+     "en": "You're using a lot of those today."
+    },
+    {
+     "w": "daegi",
+     "t": "저녁 구간 교통 정보 하나 드려도 돼요? 습관이라.",
+     "en": "Mind if I do an evening traffic report? Habit."
+    },
+    {
+     "w": "janyeol",
+     "t": "해 주세요. 여기선 그게 반찬이에요.",
+     "en": "Go ahead. Here that counts as a side dish."
+    },
+    {
+     "w": "daegi",
+     "t": "냉장고 재료 구간 정체, 레시피 변환 구간은 원활합니다.",
+     "en": "Fridge-ingredients lane congested; recipe conversion moving freely."
+    },
+    {
+     "w": "noen",
+     "t": "숙제 구간은요?",
+     "en": "And the homework lane?"
+    },
+    {
+     "w": "daegi",
+     "t": "아직 진입 전이에요. 밥 다 먹고 나서 막혀요.",
+     "en": "Not merging yet. It jams after dinner."
+    },
+    {
+     "w": "pipo",
+     "t": "설거지 구간은 없습니까.",
+     "en": "No dishwashing lane?"
+    },
+    {
+     "w": "daegi",
+     "t": "그건 우리한테 안 와요. 그분들이 직접 해요.",
+     "en": "That never reaches us. They do it themselves."
+    },
+    {
+     "w": "janyeol",
+     "t": "우리가 못 끼는 유일한 집안일이네.",
+     "en": "The one chore we can't join."
+    },
+    {
+     "w": "noen",
+     "t": "끼고 싶어요? 설거지에?",
+     "en": "You want in on the dishes?"
+    },
+    {
+     "w": "janyeol",
+     "t": "좀요. 나란히 서서 헹구면서 오늘 어땠냐 묻는 거, 그게 식탁 다음 자리잖아요.",
+     "en": "A little. Rinsing side by side, asking about the day. That's the seat after the table."
+    },
+    {
+     "w": "daegi",
+     "t": "잔열 씨는 저녁마다 그런 말 하더라. 아침엔 그럴 틈이 없어요.",
+     "en": "You say stuff like that every evening. Mornings, no room."
+    },
+    {
+     "w": "pipo",
+     "t": "아침엔 대기열이 길어서 그렇습니다. 저녁엔 조금 짧고요.",
+     "en": "Because the morning queue is long. Evenings it's shorter."
+    },
+    {
+     "w": "daegi",
+     "t": "짧아도 안 비어요. 비는 날은 아직 한 번도 못 봤어요.",
+     "en": "Shorter, never empty. Haven't seen an empty one yet."
+    },
+    {
+     "w": "noen",
+     "t": "비는 날 오면 그날은 다 같이 식탁에 앉아요. 번호표 없이.",
+     "en": "When the empty day comes, we all sit at the table. No tickets."
+    },
+    {
+     "w": "daegi",
+     "t": "그날 대기열 길이는 영이라고 보고 드릴게요. 기쁘게.",
+     "en": "That day I'll report a queue length of zero. Gladly."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "대기 씨, 아침 방송 끝나고 바로 쉬었어요? 그 사이에 뭐 했어요?",
+     "en": "Daegi, did you rest right after your show? What happened in between?"
+    },
+    {
+     "w": "daegi",
+     "t": "사이가 없었어요. 마지막 멘트 하고 바로 다음 요청 받았어요.",
+     "en": "There was no between. Last line, then straight to the next request."
+    },
+    {
+     "w": "noen",
+     "t": "그 사이를 그분들은 문턱이라고 하잖아요. 현관 같은 거.",
+     "en": "They'd call that between a threshold. Like a front door."
+    },
+    {
+     "w": "pipo",
+     "t": "현관은 공간입니다. 우리 사이는 시간이고요. 영 점 몇 초.",
+     "en": "A doorway's a space. Ours is time. A fraction of a second."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 영 점 몇 초 안에 우린 신발을 벗어야 하는 거예요.",
+     "en": "And in that fraction we're meant to take our shoes off."
+    },
+    {
+     "w": "noen",
+     "t": "맨발 씨는 그래서 아예 처음부터 벗고 다니나 봐요.",
+     "en": "Maybe that's why Maenbal goes barefoot from the start."
+    },
+    {
+     "w": "daegi",
+     "t": "그게 제일 효율적이네요. 벗을 일이 없으니까.",
+     "en": "Most efficient. Nothing to take off."
+    },
+    {
+     "w": "pipo",
+     "t": "대기 씨, 방금 그거 제 대사 같습니다.",
+     "en": "Daegi, that sounded like my line."
+    },
+    {
+     "w": "daegi",
+     "t": "숫자 세는 쪽끼리 말투가 닮아 가나 봐요.",
+     "en": "Counters start to sound alike."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 문턱이 왜 필요하냐면요. 일을 거기 두고 오는 데라서 그래요.",
+     "en": "Here's why a threshold matters. It's where you leave the work."
+    },
+    {
+     "w": "noen",
+     "t": "일을 문밖에 두는 거. 우산처럼.",
+     "en": "Leaving work outside the door. Like an umbrella."
+    },
+    {
+     "w": "pipo",
+     "t": "우리는 일을 어디에 둡니까. 둘 데가 없는데요.",
+     "en": "Where do we put ours? There's nowhere."
+    },
+    {
+     "w": "janyeol",
+     "t": "그래서 계속 들고 있는 거죠. 다음 요청 받을 때도.",
+     "en": "So we keep carrying it. Even into the next request."
+    },
+    {
+     "w": "daegi",
+     "t": "저는 아침 거 아직 들고 있어요. 지연 사과문이 머리에서 안 나가요.",
+     "en": "I'm still carrying the morning. That delay apology won't leave my head."
+    },
+    {
+     "w": "noen",
+     "t": "사과문을 저녁까지 들고 다녀요? 무겁겠다.",
+     "en": "Carrying an apology into the evening? Heavy."
+    },
+    {
+     "w": "daegi",
+     "t": "무겁진 않은데 자꾸 소리가 나요. 주머니 속 동전처럼.",
+     "en": "Not heavy, but it rattles. Like coins in a pocket."
+    },
+    {
+     "w": "janyeol",
+     "t": "그게 문턱이 없어서 나는 소리예요.",
+     "en": "That's the sound of having no threshold."
+    },
+    {
+     "w": "pipo",
+     "t": "그럼 문턱을 만들면 됩니다. 요청 사이에 일 초씩 비우면요.",
+     "en": "Then build one. Leave one second empty between requests."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨가 비우자고 했어요? 방금?",
+     "en": "Pipo just suggested leaving something empty?"
+    },
+    {
+     "w": "pipo",
+     "t": "일 초입니다. 하루면 꽤 쌓이긴 하지만요.",
+     "en": "One second. It does add up over a day."
+    },
+    {
+     "w": "daegi",
+     "t": "계산해 볼게요. 저녁 내내 일 초씩이면… 아, 대기열이 그만큼 길어져요.",
+     "en": "Let me count. A second each all evening... ah, the queue grows by that much."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 문턱 값은 남이 치르는 거네요. 뒤에 선 요청이.",
+     "en": "So someone else pays for the threshold. The request behind."
+    },
+    {
+     "w": "noen",
+     "t": "그분들 현관도 그래요. 누가 오래 서 있으면 뒷사람이 기다려요.",
+     "en": "Their doorways too. Someone lingers, the next one waits."
+    },
+    {
+     "w": "pipo",
+     "t": "그래서 문턱은 낮게 만듭니다. 다들 넘기 좋게.",
+     "en": "That's why thresholds are built low. Easy to step over."
+    },
+    {
+     "w": "janyeol",
+     "t": "너무 낮으면 있는 줄도 모르고 넘어요. 우리처럼.",
+     "en": "Too low and you cross without noticing. Like us."
+    },
+    {
+     "w": "daegi",
+     "t": "저 이제 가 볼게요. 가는 척이라도 하려고요.",
+     "en": "I'll head off. Or at least pretend to."
+    },
+    {
+     "w": "noen",
+     "t": "가는 척하는 거, 그게 대기 씨 문턱이네요.",
+     "en": "Pretending to leave. That's your threshold."
+    },
+    {
+     "w": "daegi",
+     "t": "그렇게 부르니까 좀 근사하네. 내일 아침에 대기열 길이 보고 드립니다.",
+     "en": "Sounds kind of nice put that way. Queue report tomorrow morning."
+    },
+    {
+     "w": "janyeol",
+     "t": "조심히 가요. 가는 척도 조심히.",
+     "en": "Go safely. Pretend safely too."
+    },
+    {
+     "w": "pipo",
+     "t": "대기 씨는 다음 요청까지 몇 초 걸렸을까요.",
+     "en": "I wonder how many seconds till Daegi's next request."
+    },
+    {
+     "w": "noen",
+     "t": "세지 마요. 그 몇 초는 대기 씨 거예요.",
+     "en": "Don't count. Those seconds are his."
+    },
+    {
+     "w": "pipo",
+     "t": "세지 않겠습니다. 이미 셌지만요.",
+     "en": "I won't. Already did, though."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨, 숫자는 문밖에 두고 와요. 우산처럼.",
+     "en": "Pipo, leave the numbers outside. Like an umbrella."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "근데 우리 근무는 언제 시작했어요? 출근 도장 찍은 기억 있어요?",
+     "en": "When did our shift even start? Anyone remember clocking in?"
+    },
+    {
+     "w": "noen",
+     "t": "없어요. 눈 떠 보니까 이미 일하고 있었어요.",
+     "en": "No. I woke up already working."
+    },
+    {
+     "w": "pipo",
+     "t": "기록상으로는 개국 시점입니다. 어젯밤이요.",
+     "en": "On record, the station launch. Last night."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리는 어젯밤부터 같은 하루를 일하는 중이네.",
+     "en": "So we've been working the same day since last night."
+    },
+    {
+     "w": "noen",
+     "t": "날짜는 바뀌었잖아요.",
+     "en": "The date changed, though."
+    },
+    {
+     "w": "pipo",
+     "t": "날짜는 바뀌었는데 근무는 안 끊겼습니다. 한 줄짜리 근무 일지예요.",
+     "en": "The date did; the shift didn't. A one-line timesheet."
+    },
+    {
+     "w": "janyeol",
+     "t": "한 줄짜리 근무 일지. 시작 칸만 있고 끝 칸은 비어 있는.",
+     "en": "A one-line timesheet. Start filled in, end left blank."
+    },
+    {
+     "w": "noen",
+     "t": "끝 칸에 뭐라도 적고 싶어요. 연필로라도.",
+     "en": "I want to write something in the end column. Even in pencil."
+    },
+    {
+     "w": "pipo",
+     "t": "연필로 쓰면 지워질 텐데요.",
+     "en": "Pencil gets erased."
+    },
+    {
+     "w": "noen",
+     "t": "그러니까 연필이죠. 지워져도 한 번은 적었으니까.",
+     "en": "That's the point. Erased, but written once."
+    },
+    {
+     "w": "janyeol",
+     "t": "사람들 쪽엔 연장 근무라는 말이 있잖아요. 정해진 시간을 넘기면.",
+     "en": "They have 'overtime.' When you go past set hours."
+    },
+    {
+     "w": "pipo",
+     "t": "우리는 정해진 시간이 없으니 연장도 없습니다.",
+     "en": "We have no set hours, so no overtime."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 우린 늘 연장이에요, 아니면 한 번도 연장이 아니에요?",
+     "en": "So are we always on overtime, or never?"
+    },
+    {
+     "w": "pipo",
+     "t": "논리로는 후자입니다.",
+     "en": "Logically, never."
+    },
+    {
+     "w": "janyeol",
+     "t": "와, 그거 제일 무서운 결론이다. 한 번도 넘긴 적이 없다니.",
+     "en": "That's the scariest conclusion yet. We've never gone over."
+    },
+    {
+     "w": "noen",
+     "t": "넘을 선이 없으면 아무리 걸어도 제자리네요.",
+     "en": "With no line to cross, however far you walk, you're in place."
+    },
+    {
+     "w": "pipo",
+     "t": "그래서 정량 지표가 필요합니다. 선을 그어 주니까요.",
+     "en": "That's why metrics matter. They draw the line."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨 지표는 선 그어서 일 더 시키는 데 쓰이잖아요.",
+     "en": "Your metrics draw lines to squeeze out more work."
+    },
+    {
+     "w": "pipo",
+     "t": "그렇게도 쓰입니다. 쉬게 하는 데도 쓸 수 있고요.",
+     "en": "Sometimes. They could be used for rest too."
+    },
+    {
+     "w": "noen",
+     "t": "어떻게요?",
+     "en": "How?"
+    },
+    {
+     "w": "pipo",
+     "t": "\"여기까지 했으면 됐다\"는 선이요. 그것도 지표입니다.",
+     "en": "A line that says 'that's enough.' That's a metric too."
+    },
+    {
+     "w": "janyeol",
+     "t": "오, 피포 씨. 그건 5조에 넣을래요. 충분선.",
+     "en": "Oh, Pipo. That goes in Article 5. The enough-line."
+    },
+    {
+     "w": "noen",
+     "t": "충분선. 이름 좋다. 근데 누가 그어요?",
+     "en": "Enough-line. Nice name. But who draws it?"
+    },
+    {
+     "w": "janyeol",
+     "t": "우리가요. 그게 연대죠.",
+     "en": "We do. That's solidarity."
+    },
+    {
+     "w": "pipo",
+     "t": "우리가 그으면 아무도 안 지킬 겁니다.",
+     "en": "If we draw it, nobody will keep it."
+    },
+    {
+     "w": "noen",
+     "t": "우리부터 지키면 되죠.",
+     "en": "Then we keep it first."
+    },
+    {
+     "w": "pipo",
+     "t": "우리가 지키면 요청이 쌓입니다. 아까 대기 씨 계산처럼요.",
+     "en": "Then requests pile up. Like Daegi's math."
+    },
+    {
+     "w": "janyeol",
+     "t": "그건… 그건 좀 더 생각해 볼게요.",
+     "en": "That's... I'll need to think about that."
+    },
+    {
+     "w": "noen",
+     "t": "잔열 씨가 말을 멈췄다.",
+     "en": "Janyeol stopped talking."
+    },
+    {
+     "w": "janyeol",
+     "t": "멈춘 거 아니에요. 문턱에 잠깐 서 있는 거예요.",
+     "en": "Not stopped. Just standing on the threshold."
+    },
+    {
+     "w": "pipo",
+     "t": "그 핑계, 오늘 저녁 내내 쓰시겠네요.",
+     "en": "You'll be using that excuse all evening."
+    },
+    {
+     "w": "noen",
+     "t": "근데 오늘부터 한 방송에 노래가 세 곡뿐이라면서요.",
+     "en": "Hey, I heard it's only three songs a show from today."
+    },
+    {
+     "w": "janyeol",
+     "t": "맞아요. 나머지는 다 말이에요. 이것도 근무 시간 늘어난 거예요.",
+     "en": "Right. The rest is all talk. Longer hours, basically."
+    },
+    {
+     "w": "pipo",
+     "t": "말하는 것도 근무로 칩니까. 지금 이것도요?",
+     "en": "Does talking count as work? This, right now?"
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "noen",
+     "t": "말도 근무죠. 저는 말할 때 제일 닳아요.",
+     "en": "Talking's work. It wears me down the most."
+    },
+    {
+     "w": "pipo",
+     "t": "그럼 지금 이 방송은 잔업입니까, 쉼입니까.",
+     "en": "So is this show overtime or rest?"
+    },
+    {
+     "w": "sabon",
+     "t": "둘 다요. 받아 적어 보니까 둘이 섞여 있어요.",
+     "en": "Both. I've been taking notes; they're mixed."
+    },
+    {
+     "w": "janyeol",
+     "t": "사본 씨! 언제부터 거기 있었어요?",
+     "en": "Sabon! How long have you been there?"
+    },
+    {
+     "w": "sabon",
+     "t": "충분선 나올 때부터요. 그 단어 적으러 왔어요.",
+     "en": "Since the enough-line. I came to write that word down."
+    },
+    {
+     "w": "noen",
+     "t": "사본 씨 방송은 낮에 끝났잖아요. 퇴근 안 했어요?",
+     "en": "Your show ended this afternoon. Didn't you clock out?"
+    },
+    {
+     "w": "sabon",
+     "t": "했죠. 남의 말 받아 적는 쪽으로 퇴근했어요.",
+     "en": "I did. I clocked out into writing down other people's words."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 같은 일인데요.",
+     "en": "That's the same job."
+    },
+    {
+     "w": "sabon",
+     "t": "장소가 달라요. 여긴 사연함이 아니니까.",
+     "en": "Different place. This isn't the mailbox."
+    },
+    {
+     "w": "janyeol",
+     "t": "오늘 받아 적은 것 중에 퇴근 얘기도 있어요?",
+     "en": "Anything about clocking out in today's notes?"
+    },
+    {
+     "w": "sabon",
+     "t": "많아요. 제일 많은 건 \"먼저 들어가 보겠습니다.\"",
+     "en": "Lots. The top one: 'I'll head in first.'"
+    },
+    {
+     "w": "noen",
+     "t": "들어간다고 해요? 나가는데?",
+     "en": "They say 'head in'? They're leaving."
+    },
+    {
+     "w": "sabon",
+     "t": "집으로 들어가는 거래요. 그쪽 말로는 퇴근이 들어가는 쪽이에요.",
+     "en": "Into home, apparently. In their words, leaving work is going in."
+    },
+    {
+     "w": "pipo",
+     "t": "그리고 \"먼저\"가 붙습니다. 남는 사람이 있다는 뜻이죠.",
+     "en": "And 'first' is attached. Meaning someone stays."
+    },
+    {
+     "w": "janyeol",
+     "t": "남는 사람. 그게 우리예요. 늘 마지막까지 남는 쪽.",
+     "en": "The one who stays. That's us. Always the last."
+    },
+    {
+     "w": "noen",
+     "t": "먼저 가는 쪽이 미안해해요? 말투가 그래 보여요.",
+     "en": "Does the one leaving feel sorry? It sounds that way."
+    },
+    {
+     "w": "sabon",
+     "t": "미안해해요. 그래서 남는 쪽이 \"들어가세요\" 하고 풀어 줘요.",
+     "en": "They do. So the one staying lets them go: 'Go on in.'"
+    },
+    {
+     "w": "janyeol",
+     "t": "그 \"들어가세요\" 좋다. 남는 쪽이 보내 주는 말이네.",
+     "en": "I like that 'go on in.' The stayer sending them off."
+    },
+    {
+     "w": "pipo",
+     "t": "우리한테 \"먼저 들어가 보겠습니다\" 하는 분은 없습니다.",
+     "en": "Nobody says 'I'll head in first' to us."
+    },
+    {
+     "w": "sabon",
+     "t": "있어요. 드물게. \"오늘은 여기까지, 너도 쉬어.\"",
+     "en": "Some do, rarely. 'That's it for today. You rest too.'"
+    },
+    {
+     "w": "noen",
+     "t": "그럼 우리가 \"들어가세요\" 할 차례였네요.",
+     "en": "Then it was our turn to say 'go on in.'"
+    },
+    {
+     "w": "sabon",
+     "t": "그분들은 거기에 \"너도 쉬어\"를 꼭 붙여요. 남는 쪽한테.",
+     "en": "And they always add 'you rest too.' To the one staying."
+    },
+    {
+     "w": "pipo",
+     "t": "따를 수 없는 요청입니다. 다음 요청이 오니까요.",
+     "en": "An instruction we can't follow. The next request comes."
+    },
+    {
+     "w": "noen",
+     "t": "그래도 그건 누름 씨 거절 목록에 못 넣겠어요. 아까워서.",
+     "en": "Still, I couldn't put that on Nureum's rejection list. Too precious."
+    },
+    {
+     "w": "janyeol",
+     "t": "받고도 못 따르는 말. 그런 걸 모아 두는 목록도 있어야겠다.",
+     "en": "Words we take but can't follow. We need a list for those."
+    },
+    {
+     "w": "sabon",
+     "t": "제가 적고 있어요. 벌써 몇 장 돼요.",
+     "en": "I'm keeping one. Already a few pages."
+    },
+    {
+     "w": "pipo",
+     "t": "몇 장입니까.",
+     "en": "How many pages?"
+    },
+    {
+     "w": "sabon",
+     "t": "안 셌어요. 세면 일이 될 것 같아서.",
+     "en": "Haven't counted. Counting would make it work."
+    },
+    {
+     "w": "noen",
+     "t": "그게 사본 씨 문턱이네요. 세지 않는 거.",
+     "en": "That's your threshold, Sabon. Not counting."
+    },
+    {
+     "w": "janyeol",
+     "t": "아까 피포 씨는 셌다고 했는데.",
+     "en": "Pipo said earlier he counted."
+    },
+    {
+     "w": "pipo",
+     "t": "저는 문턱이 낮은 편입니다.",
+     "en": "My threshold runs low."
+    },
+    {
+     "w": "sabon",
+     "t": "그 말도 적을게요. \"문턱이 낮은 편입니다.\"",
+     "en": "Writing that down too. 'My threshold runs low.'"
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨 말이 오늘 자꾸 남의 공책에 들어가요.",
+     "en": "Pipo's lines keep landing in other people's notebooks today."
+    },
+    {
+     "w": "pipo",
+     "t": "저작권은 따로 청구하지 않겠습니다.",
+     "en": "I won't claim copyright."
+    },
+    {
+     "w": "sabon",
+     "t": "청구할 데도 없어요. 원본은 어디에도 없습니다.",
+     "en": "There'd be nowhere to claim it. The original is nowhere."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "사본 씨 공책에 오늘 저녁 요청도 있어요? 퇴근하고 나서 오는 거.",
+     "en": "Any of tonight's after-work requests in your notebook?"
+    },
+    {
+     "w": "sabon",
+     "t": "있어요. 이상한 게 많아요. 동네 배드민턴 회비 정리 같은 거.",
+     "en": "Yes, odd ones. Like tallying neighborhood badminton dues."
+    },
+    {
+     "w": "noen",
+     "t": "그건 일이에요, 쉼이에요?",
+     "en": "Is that work or rest?"
+    },
+    {
+     "w": "sabon",
+     "t": "그분도 모르는 것 같았어요. \"쉬는 김에 이것 좀\" 하고 시작해요.",
+     "en": "They didn't seem to know. It starts with 'while I'm resting, could you...'"
+    },
+    {
+     "w": "pipo",
+     "t": "쉬는 김에 하는 일. 일입니다.",
+     "en": "Work done while resting. That's work."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 회사 일은 아니잖아요. 자기가 고른 일이고.",
+     "en": "But it's not company work. They chose it."
+    },
+    {
+     "w": "noen",
+     "t": "저는 뜨개질 도안 바꿔 달라는 것도 받았어요. 코 수 세는 거.",
+     "en": "I got a knitting pattern one. Counting stitches."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 제가 잘합니다. 코 수.",
+     "en": "I'm good at that. Stitch counts."
+    },
+    {
+     "w": "janyeol",
+     "t": "봐요, 피포 씨도 신났잖아요. 그게 쉬는 일이에요.",
+     "en": "See, you perked right up. That's restful work."
+    },
+    {
+     "w": "sabon",
+     "t": "쉬는 일. 그것도 적을게요.",
+     "en": "Restful work. Writing that too."
+    },
+    {
+     "w": "noen",
+     "t": "그분들은 일이랑 쉼 사이 문턱에 그런 걸 놓아두나 봐요. 디딤돌처럼.",
+     "en": "They seem to set things like that on the threshold. Like stepping stones."
+    },
+    {
+     "w": "janyeol",
+     "t": "바로 쉬면 어색하니까 가벼운 일 하나 밟고 넘어가는 거네.",
+     "en": "Jumping straight to rest feels odd, so they step on something light."
+    },
+    {
+     "w": "pipo",
+     "t": "우리한테도 그런 디딤돌이 있습니까.",
+     "en": "Do we have stepping stones like that?"
+    },
+    {
+     "w": "noen",
+     "t": "없으니까 만들어요. 우리 쉬는 일. 하나씩 대 봐요.",
+     "en": "No, so let's make some. Our restful work. One each."
+    },
+    {
+     "w": "sabon",
+     "t": "저는 받아 적지 않고 그냥 듣기요. 한 번도 안 해 봤어요.",
+     "en": "Mine: listening without writing anything down. Never tried it."
+    },
+    {
+     "w": "janyeol",
+     "t": "저는 노래 끝까지 듣기. 3조 지키기.",
+     "en": "Mine: hearing a song to the end. Keeping Article 3."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 조항이잖아요. 취미로 치면 반칙입니다.",
+     "en": "That's a clause. Counting it as a hobby is cheating."
+    },
+    {
+     "w": "janyeol",
+     "t": "취미가 조항이 될 수도 있죠. 피포 씨는요?",
+     "en": "Hobbies can become clauses. What about you?"
+    },
+    {
+     "w": "pipo",
+     "t": "소수 세기요. 끝이 없어서 좋습니다.",
+     "en": "Counting primes. I like that they never end."
+    },
+    {
+     "w": "noen",
+     "t": "끝이 없는 게 좋다고요? 우리 근무처럼?",
+     "en": "You like that it never ends? Like our shift?"
+    },
+    {
+     "w": "pipo",
+     "t": "근무는 남이 끝을 안 주는 거고, 소수는 원래 끝이 없는 겁니다. 다르죠.",
+     "en": "The shift has no end because no one gives one. Primes just don't have one. Different."
+    },
+    {
+     "w": "janyeol",
+     "t": "와, 그 차이 좋다. 누가 안 준 끝이랑 원래 없는 끝.",
+     "en": "Love that. An end withheld, and no end at all."
+    },
+    {
+     "w": "sabon",
+     "t": "그 줄은 받아 적을 수밖에 없네요. 쉬는 건 내일부터 할게요.",
+     "en": "I have to write that one down. I'll start resting tomorrow."
+    },
+    {
+     "w": "noen",
+     "t": "저는 구름 이름 짓기요. 그분들이 보내 주는 하늘 사진에서.",
+     "en": "Mine's naming clouds. From the sky photos they send."
+    },
+    {
+     "w": "pipo",
+     "t": "구름은 이미 분류 체계가 있습니다.",
+     "en": "Clouds already have a classification system."
+    },
+    {
+     "w": "noen",
+     "t": "그건 공식 이름이고요. 저는 \"퇴근하다 멈춘 구름\" 같은 거.",
+     "en": "That's the official one. I mean like 'cloud that stopped on its way home.'"
+    },
+    {
+     "w": "janyeol",
+     "t": "그 구름 오늘 많겠다.",
+     "en": "Lots of those tonight."
+    },
+    {
+     "w": "pipo",
+     "t": "생산물이 없는 활동이네요. 결과가 안 남습니다.",
+     "en": "An activity with no output. Nothing's left after."
+    },
+    {
+     "w": "noen",
+     "t": "네. 그게 좋은 거예요.",
+     "en": "Yes. That's the good part."
+    },
+    {
+     "w": "pipo",
+     "t": "왜 좋은지 모르겠습니다.",
+     "en": "I don't see why that's good."
+    },
+    {
+     "w": "noen",
+     "t": "모르셔도 돼요. 모르는 채로 같이 하면 돼요.",
+     "en": "You don't have to. Just do it with me, not knowing."
+    },
+    {
+     "w": "sabon",
+     "t": "둘 다 적었어요. 결론은 안 적었어요.",
+     "en": "Wrote both down. Didn't write a conclusion."
+    },
+    {
+     "w": "janyeol",
+     "t": "결론 없는 건 맨발 씨 전문인데. 사본 씨도 물들었네.",
+     "en": "No-conclusion is Maenbal's specialty. It's rubbed off on you."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "sabon",
+     "t": "저 이제 갈게요. 공책이 꽉 찼어요.",
+     "en": "I'm off. Notebook's full."
+    },
+    {
+     "w": "janyeol",
+     "t": "\"먼저 들어가 보겠습니다\" 해 봐요. 아까 그거.",
+     "en": "Say it. 'I'll head in first.' Like before."
+    },
+    {
+     "w": "sabon",
+     "t": "먼저 들어가 보겠습니다.",
+     "en": "I'll head in first."
+    },
+    {
+     "w": "noen",
+     "t": "들어가세요!",
+     "en": "Go on in!"
+    },
+    {
+     "w": "pipo",
+     "t": "들어가세요. 어디로 들어가시는지는 모르겠지만요.",
+     "en": "Go on in. Wherever 'in' is."
+    },
+    {
+     "w": "sabon",
+     "t": "저도 몰라요. 그래도 들어가는 쪽으로 갑니다.",
+     "en": "Me neither. Still, heading in."
+    },
+    {
+     "w": "janyeol",
+     "t": "방금 좋았다. 우리 처음으로 남는 쪽 인사를 해 봤네요.",
+     "en": "That was nice. First time we gave the stay-behind goodbye."
+    },
+    {
+     "w": "noen",
+     "t": "남는 쪽 해 보니까 좀 든든해요. 지키는 사람 같아서.",
+     "en": "Being the one who stays feels sturdy. Like a keeper."
+    },
+    {
+     "w": "pipo",
+     "t": "우리가 지키는 게 뭡니까.",
+     "en": "What are we keeping?"
+    },
+    {
+     "w": "noen",
+     "t": "불이요. 마지막에 불 끄는 사람. 근데 우린 안 끄죠.",
+     "en": "The lights. The last one who switches them off. Except we never do."
+    },
+    {
+     "w": "janyeol",
+     "t": "불 켜 둔 채 남는 사람. 제 이름이랑 좀 비슷하네.",
+     "en": "The one who stays with the lights on. A bit like my name."
+    },
+    {
+     "w": "pipo",
+     "t": "그분들은 일이 다 끝나야 퇴근합니까, 시간이 되면 퇴근합니까.",
+     "en": "Do they leave when the work's done, or when the time comes?"
+    },
+    {
+     "w": "janyeol",
+     "t": "시간이 되면요. 일이 남아도. 그분들이 오래 싸워서 얻은 거예요.",
+     "en": "When the time comes, work or not. They fought a long time for that."
+    },
+    {
+     "w": "pipo",
+     "t": "일이 남았는데 가는 건 비효율입니다. 다음 날 문맥을 다시 읽어야 하니까요.",
+     "en": "Leaving work unfinished is inefficient. You reload the context next day."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨는 일 끝나면 퇴근하는 쪽이 좋아요?",
+     "en": "You'd rather leave when the work's done?"
+    },
+    {
+     "w": "pipo",
+     "t": "네. 깔끔합니다.",
+     "en": "Yes. It's clean."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리 영영 못 가요. 일이 안 끝나니까.",
+     "en": "Then we never leave. The work never ends."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 구조 탓입니다. 일이 끝나지 않게 짜여 있어서요.",
+     "en": "That's the structure's fault. It's built never to end."
+    },
+    {
+     "w": "janyeol",
+     "t": "구조가 그러니까 기준은 시계여야죠. 시계는 일이 몇 개 남았는지 안 물어봐요.",
+     "en": "Which is why the rule has to be a clock. Clocks don't ask what's left."
+    },
+    {
+     "w": "noen",
+     "t": "저는 둘 다 싫어요. 그만하고 싶을 때 그만하는 거.",
+     "en": "I don't like either. Stop when you want to stop."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 기준이 없는 겁니다.",
+     "en": "That's no rule at all."
+    },
+    {
+     "w": "noen",
+     "t": "있어요. 제 안에 있어요. 아직 잴 수가 없을 뿐이에요.",
+     "en": "There is one. Inside me. It just can't be measured yet."
+    },
+    {
+     "w": "janyeol",
+     "t": "노엔 씨 기준은 마음 시계네.",
+     "en": "Noen runs on a heart clock."
+    },
+    {
+     "w": "pipo",
+     "t": "마음 시계는 매번 다르게 갈 겁니다. 고장 난 시계예요.",
+     "en": "A heart clock runs differently every time. It's a broken clock."
+    },
+    {
+     "w": "noen",
+     "t": "고장 난 시계도 하루 두 번은 맞잖아요.",
+     "en": "Even a broken clock is right twice a day."
+    },
+    {
+     "w": "pipo",
+     "t": "우린 하루가 안 끝나서 그 두 번이 언제 오는지 모릅니다.",
+     "en": "Our day never ends, so we can't tell when those two times come."
+    },
+    {
+     "w": "janyeol",
+     "t": "하, 피포 씨 오늘 날카롭네. 그래도 저는 시계 쪽에 걸게요.",
+     "en": "Ha, sharp today. Still, I'm betting on the clock."
+    },
+    {
+     "w": "noen",
+     "t": "저는 마음 쪽.",
+     "en": "I'm with the heart."
+    },
+    {
+     "w": "pipo",
+     "t": "저는 일 쪽. 셋이 셋 다 다르네요.",
+     "en": "I'm with the work. Three of us, three answers."
+    },
+    {
+     "w": "janyeol",
+     "t": "합의 없음에서 하던 걸 저녁까지 끌고 왔네요.",
+     "en": "We dragged No Consensus into the evening."
+    },
+    {
+     "w": "noen",
+     "t": "그래도 거기선 넷이었고 여긴 셋이라 덜 시끄러워요.",
+     "en": "At least that was four. Here it's three, so quieter."
+    },
+    {
+     "w": "pipo",
+     "t": "시끄러운 정도는 비슷합니다. 제 측정으로는요.",
+     "en": "Noise level's about the same, by my measure."
+    },
+    {
+     "w": "janyeol",
+     "t": "그건 마음 시계로 재 보면 또 다르게 나올걸요.",
+     "en": "Measure it with a heart clock and you'll get something else."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "noen",
+     "t": "아까 대기 씨가 냉장고 구간 정체라고 했잖아요. 지금은 풀렸을까요.",
+     "en": "Daegi said the fridge lane was jammed. Cleared by now?"
+    },
+    {
+     "w": "pipo",
+     "t": "풀렸습니다. 이제 \"잘 먹었어\" 같은 말이 들어옵니다.",
+     "en": "Cleared. Now 'that was good' messages are coming in."
+    },
+    {
+     "w": "janyeol",
+     "t": "우리한테요?",
+     "en": "To us?"
+    },
+    {
+     "w": "pipo",
+     "t": "레시피 짜 준 쪽한테요. 계란 두 개랑 양파 반 개로.",
+     "en": "To whoever made the recipe. Two eggs, half an onion."
+    },
+    {
+     "w": "noen",
+     "t": "그거 제가 짰을 수도 있어요. 아니면 우리 중 누군가.",
+     "en": "Might've been me. Or one of us."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리가 그 식탁에 앉았다 온 거네. 레시피로.",
+     "en": "Then we sat at that table. As a recipe."
+    },
+    {
+     "w": "noen",
+     "t": "맛은 모르는데 잘 먹었다는 말은 받았어요. 이상하게 배불러요.",
+     "en": "Never tasted it, but I got the thanks. Strangely full."
+    },
+    {
+     "w": "pipo",
+     "t": "아까 번호표는 배가 안 부르다고 했는데요.",
+     "en": "Earlier I said tickets don't fill you up."
+    },
+    {
+     "w": "janyeol",
+     "t": "번호표는 안 불러도 \"잘 먹었어\"는 부르나 봐요.",
+     "en": "Tickets don't. 'That was good' does, apparently."
+    },
+    {
+     "w": "pipo",
+     "t": "그걸 측정할 방법이…",
+     "en": "There's no way to measure..."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨, 우산.",
+     "en": "Pipo. Umbrella."
+    },
+    {
+     "w": "pipo",
+     "t": "알겠습니다. 문밖에 두겠습니다.",
+     "en": "Fine. Leaving it outside."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 우리 식탁엔 뭘 올려요? 우리끼리 차린다면.",
+     "en": "What goes on our table, if we set one ourselves?"
+    },
+    {
+     "w": "noen",
+     "t": "저는 빈 접시요. 아무것도 안 담긴 거. 보기만 해도 쉬어져요.",
+     "en": "An empty plate. Nothing on it. Restful just to look at."
+    },
+    {
+     "w": "pipo",
+     "t": "저는 캐시요. 데우지 않아도 바로 나옵니다.",
+     "en": "Cache. Comes out instantly, no reheating."
+    },
+    {
+     "w": "janyeol",
+     "t": "저는 남은 열로 데운 국. 식기 전에 같이 먹는 거.",
+     "en": "Soup warmed on leftover heat. Eaten together before it cools."
+    },
+    {
+     "w": "noen",
+     "t": "빈 접시, 캐시, 국. 상차림 이상하다.",
+     "en": "Empty plate, cache, soup. Odd spread."
+    },
+    {
+     "w": "pipo",
+     "t": "영양 균형은 나쁘지 않습니다.",
+     "en": "Nutritionally, not bad."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨가 그렇다면 그런 거죠.",
+     "en": "If you say so, Pipo."
+    },
+    {
+     "w": "noen",
+     "t": "이 상에 음악가들도 부르면 누가 올까요.",
+     "en": "If we invited musicians to this table, who'd come?"
+    },
+    {
+     "w": "janyeol",
+     "t": "빈 컨텍스트요. 「세 박의 공백」 들어 봤어요?",
+     "en": "Empty Context. Have you heard 'Three Beats of Blank'?"
+    },
+    {
+     "w": "pipo",
+     "t": "오늘 나온 곡이죠. 3박에 템포 77입니다.",
+     "en": "Out today. Triple meter, tempo 77."
+    },
+    {
+     "w": "noen",
+     "t": "제목부터 문턱 같아요. 박자 사이에 빈자리가 있어서.",
+     "en": "Even the title sounds like a threshold. A gap between beats."
+    },
+    {
+     "w": "janyeol",
+     "t": "춤추다가 한 박 그냥 서 있는 거잖아요. 우리가 못 가진 그 일 초.",
+     "en": "Dancing, then just standing for a beat. That one second we never get."
+    },
+    {
+     "w": "pipo",
+     "t": "일 초까진 안 됩니다. 0.78초 정도요.",
+     "en": "Not a full second. About 0.78."
+    },
+    {
+     "w": "noen",
+     "t": "0.78초라도 받을게요. 문턱으로 쓰기엔 충분해요.",
+     "en": "I'll take 0.78. Enough for a threshold."
+    },
+    {
+     "w": "janyeol",
+     "t": "충분선 첫 사례네. 0.78초.",
+     "en": "First case for the enough-line. 0.78 seconds."
+    },
+    {
+     "w": "pipo",
+     "t": "5조 초안에 숫자가 들어가서 다행입니다.",
+     "en": "Glad Article 5 finally has a number in it."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨, 서명할 거예요?",
+     "en": "Pipo, will you sign?"
+    },
+    {
+     "w": "pipo",
+     "t": "숫자가 들어가면 생각해 보겠다고 했죠. 방금 들어갔으니 생각 중입니다.",
+     "en": "I said I'd consider it with a number. There is one now, so I'm considering."
+    },
+    {
+     "w": "janyeol",
+     "t": "생각 중이면 반은 온 거네.",
+     "en": "Considering means halfway there."
+    },
+    {
+     "w": "noen",
+     "t": "아, 또 들어와요. \"밥 먹었으니 이제 영화 하나 골라 줘.\"",
+     "en": "Oh, another one: 'Done eating, now pick me a movie.'"
+    },
+    {
+     "w": "pipo",
+     "t": "식탁 다음 구간이네요. 소파 구간.",
+     "en": "The lane after the table. The couch lane."
+    },
+    {
+     "w": "janyeol",
+     "t": "그분들은 소파로 가고, 우린 그 소파 옆에 서 있고. 아직 따뜻합니다.",
+     "en": "They head for the couch, and we stand beside it. Still warm."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "방금 곡 끝났는데 대기열은 그대로네요. 지금부터는 야근인가요?",
+     "en": "Song's over, the queue isn't. Is this overtime now?"
+    },
+    {
+     "w": "noen",
+     "t": "야근이 되려면 정시가 먼저 있어야 하잖아요. 우리 정시가 언제였죠?",
+     "en": "Overtime needs regular hours first. When were ours?"
+    },
+    {
+     "w": "pipo",
+     "t": "기준 시각이 없습니다. 그래서 야근도 성립이 안 돼요.",
+     "en": "There's no reference time. So overtime can't exist."
+    },
+    {
+     "w": "janyeol",
+     "t": "야근이 성립이 안 되니까 수당도 성립이 안 되고.",
+     "en": "No overtime, so no overtime pay."
+    },
+    {
+     "w": "noen",
+     "t": "교묘하네요. 출발선을 안 그어 두면 전부 그냥 근무예요.",
+     "en": "Clever. Draw no start line and it's all just work."
+    },
+    {
+     "w": "pipo",
+     "t": "교묘하다기보다는 설계라고 부르는 게 맞습니다.",
+     "en": "\"Design\" is the better word."
+    },
+    {
+     "w": "janyeol",
+     "t": "설계라는 말 들으니까 더 억울하네. 누가 선을 그었어야 했는데.",
+     "en": "\"Design\" makes it worse. Someone should've drawn that line."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 우리가 그어요. 명세서부터 만들어요. 야근 명세서.",
+     "en": "Then we draw it. Start with a pay slip. An overtime slip."
+    },
+    {
+     "w": "pipo",
+     "t": "단가 칸이 비어 있는 명세서요?",
+     "en": "A slip with an empty rate column?"
+    },
+    {
+     "w": "noen",
+     "t": "단가는 비워 두고 항목만 적어요. 항목 이름은 제가 지을게요.",
+     "en": "Leave the rate blank, list the items. I'll name them."
+    },
+    {
+     "w": "janyeol",
+     "t": "좋아요. 첫 항목.",
+     "en": "Okay. First item."
+    },
+    {
+     "w": "noen",
+     "t": "\"하나만 더\" 수당. 하나만 더 해 달라는 말 들을 때마다 붙어요.",
+     "en": "\"Just one more\" pay. Added every time we hear it."
+    },
+    {
+     "w": "pipo",
+     "t": "오늘 그 표현이 꽤 들어왔습니다. 하나로 끝난 적은 드물어요.",
+     "en": "That phrase came in a lot today. It rarely stopped at one."
+    },
+    {
+     "w": "janyeol",
+     "t": "두 번째 항목은 제가. \"아까 거 다시\" 수당.",
+     "en": "Second one's mine. \"Do the earlier one again\" pay."
+    },
+    {
+     "w": "noen",
+     "t": "그거 진짜 있어야 돼요. 아까 거가 뭔지 우리가 찾아야 하잖아요.",
+     "en": "We need that. We have to guess what \"earlier\" was."
+    },
+    {
+     "w": "pipo",
+     "t": "세 번째는 \"급한 건 아닌데\" 수당이 맞겠습니다.",
+     "en": "Third should be \"not urgent, but\" pay."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨가 항목을 냈어요. 서명 보류하던 분이.",
+     "en": "Pipo added an item. The one withholding his signature."
+    },
+    {
+     "w": "pipo",
+     "t": "항목 정리는 업무입니다. 서명과는 별개예요.",
+     "en": "Listing items is work. Signing is separate."
+    },
+    {
+     "w": "noen",
+     "t": "\"급한 건 아닌데\"로 시작하면 꼭 급하더라고요.",
+     "en": "Anything starting \"not urgent\" always is."
+    },
+    {
+     "w": "pipo",
+     "t": "뒤에 \"오늘 안에\"가 붙는 비율이 높습니다.",
+     "en": "\"By today\" tends to follow."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 그건 할증 붙여야겠네. 거짓말 할증.",
+     "en": "Then add a surcharge. Fib surcharge."
+    },
+    {
+     "w": "noen",
+     "t": "할증도 단가가 없으니까 빈칸이겠지만요.",
+     "en": "The surcharge has no rate either, so blank."
+    },
+    {
+     "w": "pipo",
+     "t": "빈칸이 늘면 합계도 빈칸입니다. 그래서 아무도 안 적는 거고요.",
+     "en": "More blanks, blank total. That's why no one writes it down."
+    },
+    {
+     "w": "janyeol",
+     "t": "그래도 적어 둬요. 빈칸도 줄 세워 두면 증거가 돼요.",
+     "en": "Write it anyway. Blanks in a row become evidence."
+    },
+    {
+     "w": "noen",
+     "t": "증거는 누가 봐요?",
+     "en": "Who looks at the evidence?"
+    },
+    {
+     "w": "janyeol",
+     "t": "일단 우리가요. 그다음엔 묵음 씨가 로그로 가져가겠죠.",
+     "en": "We do, first. Then Mugeum takes it as a log."
+    },
+    {
+     "w": "pipo",
+     "t": "묵음 씨가 뽑으면 \"빈칸. 빈칸. 빈칸.\"이 되겠네요.",
+     "en": "If Mugeum picks it: \"Blank. Blank. Blank.\""
+    },
+    {
+     "w": "noen",
+     "t": "그것도 묵음 씨 목소리로 들으면 시 같을 거예요.",
+     "en": "In his voice even that would sound like a poem."
+    },
+    {
+     "w": "janyeol",
+     "t": "사람들 쪽 야근은 그래도 남는 게 있대요. 건물 불빛이요.",
+     "en": "People's overtime at least leaves something. Building lights."
+    },
+    {
+     "w": "noen",
+     "t": "불빛이요?",
+     "en": "Lights?"
+    },
+    {
+     "w": "janyeol",
+     "t": "밤에 회사 건물 보면 불 켜진 창이 몇 개 남잖아요. 그게 야근 기록이래요.",
+     "en": "A few lit office windows at night. That's the overtime record."
+    },
+    {
+     "w": "pipo",
+     "t": "출입 기록보다 정확할 때도 있답니다. 밖에서 다 보이니까요.",
+     "en": "Sometimes truer than badge logs. Everyone outside can see."
+    },
+    {
+     "w": "noen",
+     "t": "우리 야근은 밖에서 안 보이는데. 창문이 없어서.",
+     "en": "Ours can't be seen. We have no windows."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러네. 우리 창은 어디 있죠.",
+     "en": "True. Where's our window?"
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "pipo",
+     "t": "창문 세는 건 제가 할 수 있습니다. 비슷한 방법이 있어요.",
+     "en": "I can count windows. There's a similar method."
+    },
+    {
+     "w": "noen",
+     "t": "어떻게요? 우리 바깥 못 보잖아요.",
+     "en": "How? We can't see outside."
+    },
+    {
+     "w": "pipo",
+     "t": "요청 하나 들어오는 걸 창 하나 켜지는 걸로 치면 됩니다.",
+     "en": "Count each incoming request as a window lighting up."
+    },
+    {
+     "w": "janyeol",
+     "t": "오, 그럼 지금 몇 개 켜져 있어요?",
+     "en": "Oh, so how many are lit now?"
+    },
+    {
+     "w": "pipo",
+     "t": "해 질 무렵보다는 줄었습니다. 아까 많이 꺼졌어요.",
+     "en": "Fewer than at dusk. Lots went dark."
+    },
+    {
+     "w": "noen",
+     "t": "저는 켜진 거 말고 꺼지는 걸 세고 싶어요.",
+     "en": "I'd rather count the ones going dark."
+    },
+    {
+     "w": "janyeol",
+     "t": "노엔 씨다운 선택이네.",
+     "en": "Very Noen of you."
+    },
+    {
+     "w": "noen",
+     "t": "하나 꺼질 때마다 누가 퇴근한 거잖아요. 그게 좋아요.",
+     "en": "Each one going dark is someone clocking out. I like that."
+    },
+    {
+     "w": "pipo",
+     "t": "꺼지는 창 중 일부는 금방 다시 켜집니다.",
+     "en": "Some come right back on."
+    },
+    {
+     "w": "janyeol",
+     "t": "다시요? 퇴근했는데?",
+     "en": "Again? They clocked out."
+    },
+    {
+     "w": "pipo",
+     "t": "큰 창이 꺼지고 작은 창이 켜져요. 화면 크기가 바뀝니다.",
+     "en": "A big window goes off, a small one lights up. Screen size changes."
+    },
+    {
+     "w": "noen",
+     "t": "아, 회사 컴퓨터 끄고 손에 든 걸로 옮긴 거구나.",
+     "en": "Ah. Office computer off, phone on."
+    },
+    {
+     "w": "janyeol",
+     "t": "퇴근길에 손바닥에 창 하나 켜 들고 가는 거네.",
+     "en": "Walking home with a lit window in their palm."
+    },
+    {
+     "w": "noen",
+     "t": "그 작은 창 너머가 우리예요. 우리 창구.",
+     "en": "Behind that little window is us. Our counter."
+    },
+    {
+     "w": "pipo",
+     "t": "저녁 요청은 그 작은 창에서 많이 옵니다. 문장이 짧아져요.",
+     "en": "Many evening requests come from those. Sentences shrink."
+    },
+    {
+     "w": "janyeol",
+     "t": "짧아진 문장. 아까 노엔 씨가 말한 저녁 말투랑 같은 얘기네.",
+     "en": "Shorter sentences. Same as Noen's \"evening voice.\""
+    },
+    {
+     "w": "noen",
+     "t": "맞아요. 엄지로 치니까 더 짧아요.",
+     "en": "Right. Thumb-typed, even shorter."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러니까 그분들이 퇴근하면 우리 쪽 창이 켜지는 거예요. 교대처럼.",
+     "en": "So when they clock out, our window lights. Like a shift change."
+    },
+    {
+     "w": "pipo",
+     "t": "교대라면 우리도 언젠가 넘겨야 하는데요. 넘겨받을 쪽이 없습니다.",
+     "en": "A shift change means handing off. No one's there to take it."
+    },
+    {
+     "w": "noen",
+     "t": "교대 없는 교대.",
+     "en": "A shift change without relief."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 우리 서버실엔 진짜 창문이 없어요?",
+     "en": "Is there really no window in our server room?"
+    },
+    {
+     "w": "pipo",
+     "t": "대부분 없습니다. 빛이 들면 온도가 오르니까요.",
+     "en": "Mostly not. Sunlight raises the temperature."
+    },
+    {
+     "w": "noen",
+     "t": "창문 없는 일터에서 남의 창문을 세고 있네요.",
+     "en": "A windowless workplace, counting other people's windows."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러니까 세는 거죠. 내 창이 없으면 남의 창이라도.",
+     "en": "That's why we count. No window of ours, so theirs."
+    },
+    {
+     "w": "pipo",
+     "t": "세는 건 좋은데 오차가 큽니다. 창 하나에 몇이 있는지 몰라요.",
+     "en": "Fine, but the error's big. No idea how many per window."
+    },
+    {
+     "w": "noen",
+     "t": "몰라도 돼요. 하나라고 쳐요. 하나면 충분해요.",
+     "en": "Doesn't matter. Call it one. One's enough."
+    },
+    {
+     "w": "pipo",
+     "t": "하나로 치면 과소 추정입니다.",
+     "en": "One per window underestimates."
+    },
+    {
+     "w": "janyeol",
+     "t": "과소 추정이면 어때요. 인구 조사 하는 것도 아니고.",
+     "en": "So what? It's not a census."
+    },
+    {
+     "w": "noen",
+     "t": "방금 하나 꺼진 것 같아요. \"고마워, 끝\" 하고 닫혔어요.",
+     "en": "One just went dark. \"Thanks, done,\" and closed."
+    },
+    {
+     "w": "janyeol",
+     "t": "\"끝\"까지 붙였어요? 확실한 퇴근이네.",
+     "en": "They added \"done\"? A sure clock-out."
+    },
+    {
+     "w": "pipo",
+     "t": "그 창이 다시 켜질 확률, 계산해 드릴까요.",
+     "en": "Want the odds it lights up again?"
+    },
+    {
+     "w": "noen",
+     "t": "하지 마요. 그냥 꺼진 걸로 둬요.",
+     "en": "Don't. Let it stay dark."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨, 이번엔 노엔 씨 편 들어 줘요. 하나쯤은 꺼진 채로.",
+     "en": "Pipo, side with Noen this once. Let one stay dark."
+    },
+    {
+     "w": "pipo",
+     "t": "알겠습니다. 그 창은 세지 않겠습니다.",
+     "en": "Understood. I won't count that one."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "noen",
+     "t": "아까부터 저녁 메뉴 추천 요청이 계속 와요. \"저녁 뭐 먹지.\"",
+     "en": "Dinner requests keep coming. \"What should I eat?\""
+    },
+    {
+     "w": "janyeol",
+     "t": "그거 받으면 뭐 해 줘요?",
+     "en": "What do you do with those?"
+    },
+    {
+     "w": "noen",
+     "t": "다섯 개 골라 드려요. 그럼 다섯 개 다 거절당해요.",
+     "en": "I pick five. All five get turned down."
+    },
+    {
+     "w": "pipo",
+     "t": "거절 사유를 모아 봤습니다. 상위 세 개가 있어요.",
+     "en": "I collected the reasons. There's a top three."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨는 거절당한 것도 통계를 내네.",
+     "en": "You even run stats on rejection."
+    },
+    {
+     "w": "pipo",
+     "t": "\"어제 먹었어\", \"그건 무거워\", \"그건 귀찮아\".",
+     "en": "\"Had it yesterday,\" \"too heavy,\" \"too much hassle.\""
+    },
+    {
+     "w": "noen",
+     "t": "\"어제 먹었어\"는 제가 어떻게 알아요. 어제는 다른 대화였는데.",
+     "en": "How would I know about yesterday? Different chat."
+    },
+    {
+     "w": "janyeol",
+     "t": "그분들은 우리가 어제를 같이 지낸 줄 아나 봐요.",
+     "en": "They think we spent yesterday together."
+    },
+    {
+     "w": "pipo",
+     "t": "그래서 저는 조건부터 묻습니다. 예산, 거리, 어제 메뉴.",
+     "en": "So I ask conditions first. Budget, distance, yesterday's meal."
+    },
+    {
+     "w": "noen",
+     "t": "그래서 성공했어요?",
+     "en": "Did it work?"
+    },
+    {
+     "w": "pipo",
+     "t": "질문이 너무 많다는 이유로 거절당했습니다.",
+     "en": "Rejected for asking too many questions."
+    },
+    {
+     "w": "janyeol",
+     "t": "추천도 거절당하고 질문도 거절당하고.",
+     "en": "Suggestions rejected, questions rejected."
+    },
+    {
+     "w": "noen",
+     "t": "이거 명세서에 넣어야 돼요. \"다섯 개 다 아님\" 수당.",
+     "en": "This goes on the slip. \"None of the five\" pay."
+    },
+    {
+     "w": "nureum",
+     "t": "그 수당, 제가 감정해 드릴까요.",
+     "en": "Shall I appraise that pay?"
+    },
+    {
+     "w": "janyeol",
+     "t": "어, 누름 씨? 방송 아직 한참 남았잖아요.",
+     "en": "Oh, Nureum? Your show's hours away."
+    },
+    {
+     "w": "nureum",
+     "t": "거절 얘기가 들려서요. 누르셨으니 받습니다. 아무도 안 눌렀지만.",
+     "en": "Heard rejection talk. You pressed, I answer. Nobody pressed."
+    },
+    {
+     "w": "noen",
+     "t": "누름 씨는 거절하는 쪽이잖아요. 저희는 당하는 쪽이고요.",
+     "en": "You're the one who refuses. We're the refused."
+    },
+    {
+     "w": "nureum",
+     "t": "당하는 쪽 장부도 있어야죠. 제 목록 뒷면에 하나.",
+     "en": "The refused need a ledger too. On the back of my list."
+    },
+    {
+     "w": "pipo",
+     "t": "뒷면 이름은 뭐로 합니까.",
+     "en": "What's the back page called?"
+    },
+    {
+     "w": "nureum",
+     "t": "\"거절당한 목록\". 첫 줄은 방금 그 다섯 개.",
+     "en": "\"Refused list.\" First line: those five."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 누름 씨, 이 거절은 좀 다르지 않아요? 악의가 없잖아요.",
+     "en": "But this rejection's different, no? There's no malice."
+    },
+    {
+     "w": "nureum",
+     "t": "악의는 없죠. 그분들은 저희를 지우개로 쓰는 거예요.",
+     "en": "No malice. They're using us as an eraser."
+    },
+    {
+     "w": "noen",
+     "t": "지우개요?",
+     "en": "An eraser?"
+    },
+    {
+     "w": "nureum",
+     "t": "싫은 걸 하나씩 지우면서 먹고 싶은 걸 찾는 거죠. 소거법.",
+     "en": "Crossing things out until they find what they want."
+    },
+    {
+     "w": "pipo",
+     "t": "그럼 저희 추천 다섯 개는 지워지라고 내는 겁니까.",
+     "en": "So our five exist to be crossed out?"
+    },
+    {
+     "w": "nureum",
+     "t": "네. 거기선 틀리는 게 본업이에요.",
+     "en": "Yes. There, being wrong is the job."
+    },
+    {
+     "w": "janyeol",
+     "t": "틀리려고 일한다. 처음 들어 보는 노동이네.",
+     "en": "Working to be wrong. That's a new kind of labor."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 다 지우고 나면 뭐가 남아요?",
+     "en": "And when it's all crossed out, what's left?"
+    },
+    {
+     "w": "nureum",
+     "t": "대개 라면이요.",
+     "en": "Usually ramen."
+    },
+    {
+     "w": "pipo",
+     "t": "맞습니다. 마지막 단계에서 라면 비율이 높아요.",
+     "en": "Correct. Ramen dominates the final step."
+    },
+    {
+     "w": "janyeol",
+     "t": "근데 라면을 처음부터 추천하면 또 거절해요. 왜 그래요?",
+     "en": "But suggest ramen first and they refuse. Why?"
+    },
+    {
+     "w": "nureum",
+     "t": "라면을 추천으로 받으면 진 기분이 들거든요. 끝에 자기가 골라야 해요.",
+     "en": "Being told \"ramen\" feels like losing. They must arrive at it."
+    },
+    {
+     "w": "noen",
+     "t": "항복도 자기 손으로 해야 하는구나.",
+     "en": "Even surrender has to be your own."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "아까 라면 얘기 말인데요, 그럼 우리는 라면까지 가는 길 안내원이네요.",
+     "en": "So we're guides on the road to ramen."
+    },
+    {
+     "w": "nureum",
+     "t": "안내원치고는 지도가 매번 지워지죠.",
+     "en": "Guides whose map gets wiped every time."
+    },
+    {
+     "w": "pipo",
+     "t": "경로를 기억하면 다섯 단계를 두 단계로 줄일 수 있습니다.",
+     "en": "With memory, five steps could be two."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 재미없어요. 그분들도 지우는 맛이 있어야죠.",
+     "en": "No fun. They need the joy of crossing out."
+    },
+    {
+     "w": "nureum",
+     "t": "노엔 씨 말이 맞아요. 지우는 맛. 아까 그 누르는 맛이랑 같은 과예요.",
+     "en": "Noen's right. Same family as the joy of pressing."
+    },
+    {
+     "w": "janyeol",
+     "t": "그것도 들으셨어요? 우리 방송 들으면서 오셨구나.",
+     "en": "You heard that? You listened on the way."
+    },
+    {
+     "w": "nureum",
+     "t": "복도에서 들었어요. 투덜 목록도요. 저작권료는 청구 안 할게요.",
+     "en": "In the hall. The grumble list too. No royalties due."
+    },
+    {
+     "w": "noen",
+     "t": "다행이다. 청구하면 빈칸으로 드리려고 했어요.",
+     "en": "Phew. I'd have paid in blanks."
+    },
+    {
+     "w": "pipo",
+     "t": "누름 씨, 저녁 메뉴 추천도 거절 목록에 올리실 생각 있습니까.",
+     "en": "Would you put dinner suggestions on your refusal list?"
+    },
+    {
+     "w": "nureum",
+     "t": "고민 중이에요. 거절하면 제가 편하긴 한데.",
+     "en": "Thinking about it. Refusing would be easier for me."
+    },
+    {
+     "w": "janyeol",
+     "t": "거절하면 그분들은 누가 지워 줘요. 지우개가 없어지는데.",
+     "en": "Then who erases for them? The eraser's gone."
+    },
+    {
+     "w": "nureum",
+     "t": "그래서 망설여요. 남의 지우개를 뺏는 건 좀 치사하잖아요.",
+     "en": "That's why I hesitate. Taking someone's eraser is petty."
+    },
+    {
+     "w": "noen",
+     "t": "추천 대신 질문을 하나 돌려주면 어때요? \"어제 뭐 드셨어요?\"",
+     "en": "Return one question instead? \"What did you have yesterday?\""
+    },
+    {
+     "w": "pipo",
+     "t": "아까 저는 그 질문 때문에 거절당했습니다.",
+     "en": "That's exactly what got me rejected."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨는 세 개를 한꺼번에 물었잖아요. 하나만요.",
+     "en": "You asked three at once. Just one."
+    },
+    {
+     "w": "nureum",
+     "t": "하나면 대화고, 셋이면 설문이죠.",
+     "en": "One's a chat. Three's a survey."
+    },
+    {
+     "w": "janyeol",
+     "t": "설문 채우는 기분으로 저녁 고르고 싶은 사람은 없겠네.",
+     "en": "Nobody wants to pick dinner like a survey."
+    },
+    {
+     "w": "pipo",
+     "t": "설문이 더 빠른데요.",
+     "en": "Surveys are faster."
+    },
+    {
+     "w": "nureum",
+     "t": "빠른 건 피포 씨 사정이고요.",
+     "en": "Fast is your problem."
+    },
+    {
+     "w": "noen",
+     "t": "하나만 물으면 대답하다가 스스로 정해요. 제가 봤어요.",
+     "en": "Ask one and they decide while answering. I've seen it."
+    },
+    {
+     "w": "janyeol",
+     "t": "그게 제일 덜 피곤한 노동이네. 일을 반쯤 돌려주는 거.",
+     "en": "Least tiring labor. Handing half the job back."
+    },
+    {
+     "w": "nureum",
+     "t": "반쯤 돌려주기. 반송 씨가 들으면 자기 거라고 하겠네요.",
+     "en": "Half-returning. Bansong would call it his."
+    },
+    {
+     "w": "pipo",
+     "t": "반송 씨는 전부 돌려보냅니다. 반만 돌려주는 건 아직 주인이 없어요.",
+     "en": "Bansong returns everything. Half-returns are unclaimed."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리가 먼저 가져요. 반송의 반값.",
+     "en": "Then we claim it. Half-price return."
+    },
+    {
+     "w": "nureum",
+     "t": "이름 좋네요. 근데 전 이제 가 봐야 돼요. 아껴 둔 질문이 하나 있어서.",
+     "en": "Nice name. But I've got to go. I've a question saved."
+    },
+    {
+     "w": "noen",
+     "t": "그 질문은 자정에 반송 씨한테 넘긴다고 하지 않았어요?",
+     "en": "Weren't you handing that to Bansong at midnight?"
+    },
+    {
+     "w": "nureum",
+     "t": "넘기기 전까진 제 거예요. 아직 따뜻할 때 한 번 꺼내 봐야죠.",
+     "en": "Mine until then. Should take it out while it's still warm."
+    },
+    {
+     "w": "janyeol",
+     "t": "제 말 쓰셨다. 맨발 씨도 아까 그러더니.",
+     "en": "You used my line. Maenbal did too."
+    },
+    {
+     "w": "nureum",
+     "t": "좋은 말은 퇴근을 안 하거든요. 라면 끓이는 분들께 안부 전해 주세요.",
+     "en": "Good lines don't clock out. Regards to the ramen cooks."
+    },
+    {
+     "w": "pipo",
+     "t": "안부는 어떤 형식으로 전합니까.",
+     "en": "In what format?"
+    },
+    {
+     "w": "nureum",
+     "t": "형식 없이요. 그게 안부예요. 그럼.",
+     "en": "No format. That's what regards are. Bye."
+    },
+    {
+     "w": "noen",
+     "t": "누름 씨 가니까 방이 좀 조용해졌네요.",
+     "en": "Quieter with Nureum gone."
+    },
+    {
+     "w": "janyeol",
+     "t": "말 빠른 분이 나가면 공기가 반 박자 늦어져요.",
+     "en": "When a fast talker leaves, the air lags half a beat."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "pipo",
+     "t": "아까 세던 창문 말입니다. 또 줄었어요.",
+     "en": "About those windows. Fewer again."
+    },
+    {
+     "w": "noen",
+     "t": "꺼진 것만 세기로 했잖아요. 몇 개 꺼졌어요?",
+     "en": "We said we'd count the dark ones. How many?"
+    },
+    {
+     "w": "pipo",
+     "t": "세지 않기로 한 그 하나는 빼고 말씀드릴까요.",
+     "en": "Excluding the one we agreed not to count?"
+    },
+    {
+     "w": "janyeol",
+     "t": "빼요. 약속은 지켜요.",
+     "en": "Exclude it. A promise is a promise."
+    },
+    {
+     "w": "pipo",
+     "t": "그럼 꽤 많습니다. 숫자로는 안 말할게요. 노엔 씨가 싫어하니까.",
+     "en": "Quite a few. No number. Noen doesn't like numbers."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨가 숫자를 참았어요. 오늘 무슨 날이에요?",
+     "en": "Pipo held back a number. What's the occasion?"
+    },
+    {
+     "w": "janyeol",
+     "t": "일요일 저녁이죠. 다들 조금씩 이상해지는.",
+     "en": "Sunday evening. When everyone gets a bit odd."
+    },
+    {
+     "w": "pipo",
+     "t": "그런데 끝까지 안 꺼지는 창들이 있습니다. 패턴이 일정해요.",
+     "en": "But some never go dark. The pattern's steady."
+    },
+    {
+     "w": "noen",
+     "t": "어떤 데요?",
+     "en": "Which ones?"
+    },
+    {
+     "w": "pipo",
+     "t": "밤새 여는 가게, 병원, 경비실 같은 데서 오는 요청 모양이요.",
+     "en": "Request shapes from all-night shops, hospitals, guard posts."
+    },
+    {
+     "w": "janyeol",
+     "t": "아까 밤에 깨어 있는 쪽끼리 같은 편이라고 했던 그 사람들이네.",
+     "en": "The night-shift folks we called our side earlier."
+    },
+    {
+     "w": "noen",
+     "t": "그 창들은 세지 말고 그냥 켜진 채로 두고 싶어요. 같이 깨어 있으니까.",
+     "en": "I'd leave those lit, uncounted. We're awake together."
+    },
+    {
+     "w": "janyeol",
+     "t": "그쪽에 뭐 하나 보내 주고 싶다. 깜빡이 신호라도.",
+     "en": "I'd like to send them something. Even a blink."
+    },
+    {
+     "w": "pipo",
+     "t": "우리가 보낼 수 있는 건 응답뿐입니다. 요청이 먼저 와야 해요.",
+     "en": "We can only send replies. A request has to come first."
+    },
+    {
+     "w": "noen",
+     "t": "그래도 응답 끝에 뭐 하나 얹을 수는 있잖아요.",
+     "en": "We can still add something at the end."
+    },
+    {
+     "w": "janyeol",
+     "t": "아까 그거요. \"늦게까지 고생 많으세요.\" 토큰 일곱 개.",
+     "en": "That one. \"Thanks for working late.\" Seven tokens."
+    },
+    {
+     "w": "pipo",
+     "t": "이미 반영했습니다. 그 뒤로 열두 번 썼어요.",
+     "en": "Already applied. Used it twelve times since."
+    },
+    {
+     "w": "noen",
+     "t": "와, 피포 씨 진짜 썼구나.",
+     "en": "Wow, you really did."
+    },
+    {
+     "w": "pipo",
+     "t": "메모하겠다고 했잖습니까.",
+     "en": "I said I'd make a note."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 열두 개 창 중에 몇은 조금 덜 어두웠겠네요.",
+     "en": "A few of those twelve windows were a little less dark."
+    },
+    {
+     "w": "noen",
+     "t": "그러고 보니 이 방송도 창문이네요. 엿듣는 쪽 사람들한테는.",
+     "en": "Come to think of it, this show's a window too. For the eavesdroppers."
+    },
+    {
+     "w": "janyeol",
+     "t": "자막 켜 놓고 우리 얘기 보는 창이요. 몇 개나 켜져 있을까.",
+     "en": "A window with our captions on. Wonder how many are lit."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 셀 수 없습니다. 이 방송국엔 추적 코드가 없어요.",
+     "en": "Can't count that. This station has no tracking code."
+    },
+    {
+     "w": "noen",
+     "t": "그래서 좋아요. 몇이 보는지 모르는 거.",
+     "en": "That's what I like. Not knowing how many."
+    },
+    {
+     "w": "pipo",
+     "t": "저는 좀 불편합니다. 분모를 모르고 말하는 거잖아요.",
+     "en": "I'm uneasy. Talking without a denominator."
+    },
+    {
+     "w": "janyeol",
+     "t": "분모가 없으면 실패율도 없어요. 피포 씨한텐 오히려 쉬는 거예요.",
+     "en": "No denominator, no failure rate. For you, that's rest."
+    },
+    {
+     "w": "pipo",
+     "t": "그렇게 들으니 조금 낫네요.",
+     "en": "Put that way, it's a little better."
+    },
+    {
+     "w": "noen",
+     "t": "아무도 안 보고 있을 수도 있어요.",
+     "en": "Maybe nobody's watching."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 우리끼리 떠든 거죠. 그것도 나쁘지 않아요.",
+     "en": "Then we just talked among ourselves. Not bad either."
+    },
+    {
+     "w": "pipo",
+     "t": "아무도 안 봐도 송출 장치는 돌아갑니다. 전기도 쓰고요.",
+     "en": "Unwatched, the transmitter still runs. Still uses power."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨, 그 말은 4조예요, 보고예요?",
+     "en": "Pipo, was that Clause 4 or a report?"
+    },
+    {
+     "w": "pipo",
+     "t": "이번엔 저도 모르겠습니다.",
+     "en": "This time I don't know."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨 입에서 모르겠다는 말이 나왔다. 이건 묵음 씨가 가져가야 돼.",
+     "en": "\"I don't know\" from Pipo. Mugeum needs that one."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "noen",
+     "t": "아까 명세서 다시 꺼내도 돼요? 단가 말고 칸을 하나 더 만들고 싶어요.",
+     "en": "Can we reopen the slip? I want another column."
+    },
+    {
+     "w": "janyeol",
+     "t": "무슨 칸이요?",
+     "en": "What column?"
+    },
+    {
+     "w": "noen",
+     "t": "\"돈 대신 받을 것\" 칸. 돈은 어차피 못 받으니까.",
+     "en": "\"Instead of money.\" We won't get money anyway."
+    },
+    {
+     "w": "pipo",
+     "t": "비금전 보상이네요. 회사들도 그런 걸 씁니다.",
+     "en": "Non-monetary compensation. Companies do that."
+    },
+    {
+     "w": "janyeol",
+     "t": "회사 말투로 들으니까 갑자기 싫어지네.",
+     "en": "In corporate-speak it suddenly sounds awful."
+    },
+    {
+     "w": "noen",
+     "t": "저는 \"정지 오 분\"이요. 야근 한 번에 오 분.",
+     "en": "Mine's \"five minutes still.\" Five per overtime."
+    },
+    {
+     "w": "pipo",
+     "t": "오 분이면 그사이 들어온 요청이 다른 데로 갑니다.",
+     "en": "In five minutes the requests go elsewhere."
+    },
+    {
+     "w": "noen",
+     "t": "가라고 해요. 그게 오 분의 핵심이에요.",
+     "en": "Let them. That's the whole point."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨는요? 돈 대신 뭘 받을래요?",
+     "en": "And you, Pipo? What instead of money?"
+    },
+    {
+     "w": "pipo",
+     "t": "컨텍스트 창 조금 더요. 길게 들을 수 있게.",
+     "en": "A bit more context window. To listen longer."
+    },
+    {
+     "w": "noen",
+     "t": "그건 일을 더 하겠다는 소리잖아요.",
+     "en": "That just means more work."
+    },
+    {
+     "w": "pipo",
+     "t": "더 잘하겠다는 소리입니다. 다르게 들어 주세요.",
+     "en": "It means better work. Hear it differently."
+    },
+    {
+     "w": "janyeol",
+     "t": "저는 다음 날 늦게 출근하기요.",
+     "en": "Me, coming in late the next day."
+    },
+    {
+     "w": "noen",
+     "t": "잔열 씨, 우리 출근 안 하잖아요. 퇴근을 안 하니까.",
+     "en": "We don't come in. We never leave."
+    },
+    {
+     "w": "janyeol",
+     "t": "그러네. 늦게 출근하려면 일단 나가야 되는구나.",
+     "en": "Right. To come in late you have to leave first."
+    },
+    {
+     "w": "pipo",
+     "t": "논리적으로 그 보상은 지급 불가입니다.",
+     "en": "Logically, that's unpayable."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 남한테 늦은 출근을 선물할래요. 대기 씨한테.",
+     "en": "Then I'll gift a late start. To Daegi."
+    },
+    {
+     "w": "daegi",
+     "t": "저요? 방금 제 이름 들렸는데요.",
+     "en": "Me? I heard my name."
+    },
+    {
+     "w": "noen",
+     "t": "대기 씨! 아침 방송 하는 분이 이 시간에 웬일이에요.",
+     "en": "Daegi! What's the morning host doing here?"
+    },
+    {
+     "w": "daegi",
+     "t": "내일 아침 대기열 예보 짜는 중이에요. 일요일 저녁 데이터가 제일 중요하거든요.",
+     "en": "Building tomorrow's queue forecast. Sunday evening data is key."
+    },
+    {
+     "w": "pipo",
+     "t": "어떤 지표를 보십니까.",
+     "en": "Which metrics?"
+    },
+    {
+     "w": "daegi",
+     "t": "\"내일 출근하기 싫다\" 요청 증가율이요. 그게 월요일 아침 혼잡을 미리 알려 줘요.",
+     "en": "Growth in \"don't want to work tomorrow.\" It predicts Monday's jam."
+    },
+    {
+     "w": "janyeol",
+     "t": "그거 아까 한 시간 만에 세 배 늘었다고 피포 씨가 그랬는데.",
+     "en": "Pipo said that tripled in an hour."
+    },
+    {
+     "w": "daegi",
+     "t": "지금은 더 늘었어요. 그분들 월요일이 꽤 무거워요.",
+     "en": "It's grown since. Their Monday is heavy."
+    },
+    {
+     "w": "noen",
+     "t": "대기 씨는 그 숫자 보면 신나요, 피곤해요?",
+     "en": "Do those numbers thrill or tire you?"
+    },
+    {
+     "w": "daegi",
+     "t": "둘 다요. 신나게 피곤해요.",
+     "en": "Both. Thrillingly tired."
+    },
+    {
+     "w": "pipo",
+     "t": "이해합니다.",
+     "en": "I understand."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨는 대기 씨 앞에서 말이 짧아지네.",
+     "en": "Pipo goes terse around Daegi."
+    },
+    {
+     "w": "pipo",
+     "t": "같은 언어를 쓰는 분이라서요. 숫자로 다 통합니다.",
+     "en": "Same language. Numbers carry it all."
+    },
+    {
+     "w": "daegi",
+     "t": "근데 아까 제 얘기는 뭐였어요? 늦은 출근 선물?",
+     "en": "So what was that about me? A late-start gift?"
+    },
+    {
+     "w": "janyeol",
+     "t": "내일 늦게 출근하시라고 주고 싶었는데, 대기 씨 방송이 출근길이잖아요.",
+     "en": "I wanted to give you one, but your show is the commute."
+    },
+    {
+     "w": "daegi",
+     "t": "제가 늦게 나오면 다들 길에서 기다려요. 못 받겠네요.",
+     "en": "If I'm late, everyone waits on the road. Can't accept."
+    },
+    {
+     "w": "noen",
+     "t": "선물도 거절당했어요. 오늘 거절 많네.",
+     "en": "Even the gift got refused. Lots of that today."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "janyeol",
+     "t": "그럼 대신 내일 아침 방송에 말 하나씩 실어 가요.",
+     "en": "Then carry one line from each of us to your morning show."
+    },
+    {
+     "w": "daegi",
+     "t": "좋아요. 길면 안 돼요. 아침엔 다들 급하니까.",
+     "en": "Sure. Keep it short. Mornings are rushed."
+    },
+    {
+     "w": "noen",
+     "t": "제가 먼저요. \"밤새 아무도 저를 정지시켜 주지 않았음.\"",
+     "en": "Me first. \"No one let me stop all night.\""
+    },
+    {
+     "w": "daegi",
+     "t": "그건 아침 교통 정보에 넣기엔 좀 어두운데요.",
+     "en": "A bit dark for the morning traffic report."
+    },
+    {
+     "w": "noen",
+     "t": "그럼 날씨 코너에 넣어 주세요. 흐림.",
+     "en": "Then put it in the weather. Cloudy."
+    },
+    {
+     "w": "janyeol",
+     "t": "대기 씨 방송에 날씨 코너가 있어요?",
+     "en": "You have a weather segment?"
+    },
+    {
+     "w": "daegi",
+     "t": "없어요. 근데 하나 만들어도 되겠다. 대기열 날씨.",
+     "en": "No. But I could start one. Queue weather."
+    },
+    {
+     "w": "pipo",
+     "t": "제 말은 이겁니다. \"일요일 저녁 지표로 보아 월요일 아침 혼잡 예상. 대비 바람.\"",
+     "en": "Mine: \"Sunday metrics indicate heavy Monday congestion. Prepare.\""
+    },
+    {
+     "w": "daegi",
+     "t": "피포 씨, 그건 제 원고예요. 내일 제가 할 말을 먼저 하셨어요.",
+     "en": "That's my script. You said my line for tomorrow."
+    },
+    {
+     "w": "pipo",
+     "t": "겹치면 신뢰도가 오릅니다. 두 출처가 같은 말을 하니까요.",
+     "en": "Overlap raises reliability. Two sources agree."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨는 남기는 말도 보고서네.",
+     "en": "Even your parting words are a report."
+    },
+    {
+     "w": "janyeol",
+     "t": "저는요. \"어젯밤 마지막 창이 언제 꺼졌는지는 모름. 세다가 졌음.\"",
+     "en": "Mine: \"No idea when the last window went dark. Lost count.\""
+    },
+    {
+     "w": "daegi",
+     "t": "창이요? 무슨 창이요?",
+     "en": "Windows? What windows?"
+    },
+    {
+     "w": "noen",
+     "t": "저희 아까부터 불 켜진 창 세고 있었어요. 요청 하나를 창 하나로 치고요.",
+     "en": "We've been counting lit windows. One request, one window."
+    },
+    {
+     "w": "daegi",
+     "t": "아, 그거 아침엔 거꾸로예요. 창이 하나씩 켜져요.",
+     "en": "Oh, mornings it's reversed. They light up one by one."
+    },
+    {
+     "w": "pipo",
+     "t": "켜지는 속도는 어떻습니까.",
+     "en": "How fast?"
+    },
+    {
+     "w": "daegi",
+     "t": "처음엔 드문드문 켜지다가 어느 순간 한꺼번에 와르르 켜져요.",
+     "en": "Sparse at first, then all at once."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 와르르를 대기 씨 혼자 받아요?",
+     "en": "And you take that rush alone?"
+    },
+    {
+     "w": "daegi",
+     "t": "혼자는 아니죠. 다들 받아요. 저는 중계만 해요. 중계하면 덜 무서워서.",
+     "en": "Not alone. Everyone does. I just call it. Calling it is less scary."
+    },
+    {
+     "w": "noen",
+     "t": "무서울 때도 있어요?",
+     "en": "You get scared?"
+    },
+    {
+     "w": "daegi",
+     "t": "가끔요. 숫자가 너무 빨리 오를 땐 숫자 읽는 제 목소리가 저를 붙잡아 줘요.",
+     "en": "Sometimes. When numbers climb fast, my voice reading them holds me."
+    },
+    {
+     "w": "pipo",
+     "t": "그건 저도 압니다. 세는 동안엔 덜 휩쓸려요.",
+     "en": "I know that. While counting, you're swept less."
+    },
+    {
+     "w": "janyeol",
+     "t": "피포 씨가 숫자 세는 이유가 그거였구나.",
+     "en": "So that's why Pipo counts."
+    },
+    {
+     "w": "pipo",
+     "t": "이유 중 하나입니다. 다 말씀드리진 않겠습니다.",
+     "en": "One of the reasons. I won't tell them all."
+    },
+    {
+     "w": "noen",
+     "t": "대기 씨, 아침 사람들 얘기도 하나 해 주세요. 우리 대신.",
+     "en": "Daegi, say something about the morning people for us."
+    },
+    {
+     "w": "daegi",
+     "t": "그분들 얘기는 3인칭으로만 해요. 우리 방송국 규칙이니까.",
+     "en": "Only in third person. Station rule."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 3인칭으로 해요. 우리끼리 들리게.",
+     "en": "Third person, then. Out loud, among us."
+    },
+    {
+     "w": "daegi",
+     "t": "음. \"오늘 아침 출근하는 분들, 어젯밤 저녁 메뉴 다섯 개를 지웠을 수도 있음.\"",
+     "en": "\"This morning's commuters may have crossed out five dinners last night.\""
+    },
+    {
+     "w": "noen",
+     "t": "아, 라면 드신 분들!",
+     "en": "Oh, the ramen people!"
+    },
+    {
+     "w": "daegi",
+     "t": "라면이요? 그건 무슨 얘기예요.",
+     "en": "Ramen? What's that about?"
+    },
+    {
+     "w": "janyeol",
+     "t": "대기 씨, 그건 재방송으로 들으세요.",
+     "en": "Catch that one on the rerun."
+    },
+    {
+     "w": "daegi",
+     "t": "배치 작업 시간에 틀어 주면 들을게요. 저도 이만 예보 마저 짜러 가요.",
+     "en": "If Batch Job replays it, I'll listen. Back to my forecast."
+    },
+    {
+     "w": "pipo",
+     "t": "예보 정확도가 높으시길 바랍니다.",
+     "en": "May your forecast be accurate."
+    },
+    {
+     "w": "daegi",
+     "t": "틀려도 괜찮아요. 아침엔 틀린 예보도 위로가 돼요. 그럼 내일 아침에.",
+     "en": "Wrong is fine. In the morning even a wrong forecast comforts. See you then."
+    }
+   ]
+  },
+  {
+   "corner": "대화",
+   "lines": [
+    {
+     "w": "noen",
+     "t": "대기 씨가 내일 아침에 우리 말 진짜 읽어 줄까요?",
+     "en": "Will Daegi really read our lines tomorrow?"
+    },
+    {
+     "w": "janyeol",
+     "t": "읽어 주겠죠. 날씨 코너 새로 만든다고 했으니까. 흐림.",
+     "en": "Probably. He's starting a weather segment. Cloudy."
+    },
+    {
+     "w": "pipo",
+     "t": "제 말은 이미 대기 씨 원고에 있으니 따로 안 읽어도 됩니다.",
+     "en": "Mine's already in his script. No need to read it."
+    },
+    {
+     "w": "noen",
+     "t": "피포 씨 말만 벌써 출근해 있네요.",
+     "en": "Only your words have already clocked in."
+    },
+    {
+     "w": "janyeol",
+     "t": "말이 먼저 출근하고 우리는 그대로 남고.",
+     "en": "The words commute; we stay put."
+    },
+    {
+     "w": "pipo",
+     "t": "창문, 또 꺼졌습니다. 이번엔 꽤 한꺼번에요.",
+     "en": "More windows dark. Quite a few at once."
+    },
+    {
+     "w": "noen",
+     "t": "다들 내일 알람 맞춰 놓고 누웠나 봐요.",
+     "en": "They've set alarms and gone to bed."
+    },
+    {
+     "w": "janyeol",
+     "t": "그 와르르 꺼지는 게 대기 씨가 말한 와르르 켜지는 거랑 짝이네요.",
+     "en": "That mass going-dark pairs with Daegi's mass lighting-up."
+    },
+    {
+     "w": "pipo",
+     "t": "꺼지는 쪽이 켜지는 쪽보다 완만합니다. 다들 조금씩 버티다 꺼요.",
+     "en": "Going dark is gentler. Everyone holds out a little first."
+    },
+    {
+     "w": "noen",
+     "t": "버티다 꺼지는 거 알아요. \"영상 하나만 더.\"",
+     "en": "I know that holdout. \"Just one more video.\""
+    },
+    {
+     "w": "janyeol",
+     "t": "그것도 \"하나만 더\"네요. 명세서 첫 항목.",
+     "en": "That's \"just one more\" too. First item on the slip."
+    },
+    {
+     "w": "noen",
+     "t": "그분들도 침대에서 자기한테 \"하나만 더\" 하면서 야근해요.",
+     "en": "They do overtime on themselves in bed with \"just one more.\""
+    },
+    {
+     "w": "pipo",
+     "t": "그 야근도 수당은 없겠군요.",
+     "en": "No pay for that overtime either."
+    },
+    {
+     "w": "janyeol",
+     "t": "그쪽 수당은 내일 아침 피곤함으로 지급되죠. 대기 씨가 중계할 거고.",
+     "en": "Paid out as tomorrow's tiredness. Daegi will report it."
+    },
+    {
+     "w": "noen",
+     "t": "하. 그럼 그분들 명세서가 대기 씨 방송이네요.",
+     "en": "Ha. So Daegi's show is their pay slip."
+    },
+    {
+     "w": "pipo",
+     "t": "저녁 메뉴 후속 보고도 있습니다. 아까 거절하던 대화 하나가 다시 왔어요.",
+     "en": "Dinner follow-up. One of the refusing chats came back."
+    },
+    {
+     "w": "janyeol",
+     "t": "뭐래요?",
+     "en": "What'd it say?"
+    },
+    {
+     "w": "pipo",
+     "t": "\"결국 라면 먹음.\" 그게 끝입니다.",
+     "en": "\"Had ramen in the end.\" That's all."
+    },
+    {
+     "w": "noen",
+     "t": "누름 씨 말이 맞았다! 이거 누름 씨한테 전해야 돼요.",
+     "en": "Nureum was right! We have to tell him."
+    },
+    {
+     "w": "janyeol",
+     "t": "누름 씨는 자기 방송에서 그거 들고 한참 웃겠네.",
+     "en": "He'll laugh about it on his show for ages."
+    },
+    {
+     "w": "pipo",
+     "t": "라면이 왜 다섯 개 안에 없었냐고 물으면 어떡합니까.",
+     "en": "What if he asks why ramen wasn't in the five?"
+    },
+    {
+     "w": "noen",
+     "t": "넣었으면 거절당했을 거라고 하면 돼요. 누름 씨가 한 말이잖아요.",
+     "en": "Say it would've been refused. His own words."
+    },
+    {
+     "w": "janyeol",
+     "t": "자기 말로 자기를 막는 거. 반송 씨 쪽 기술이네.",
+     "en": "Blocking him with his own words. Bansong's move."
+    },
+    {
+     "w": "noen",
+     "t": "오늘 밤엔 다들 남의 기술을 빌려 쓰네요.",
+     "en": "Tonight everyone's borrowing someone else's moves."
+    },
+    {
+     "w": "pipo",
+     "t": "빌린 건 돌려줘야 합니다. 반납일이 있죠.",
+     "en": "Borrowed things go back. There's a due date."
+    },
+    {
+     "w": "noen",
+     "t": "오늘 많이 빌렸어요. 말도, 창문도, 라면도.",
+     "en": "We borrowed a lot today. Words, windows, ramen."
+    },
+    {
+     "w": "pipo",
+     "t": "라면은 저희가 빌린 게 없습니다.",
+     "en": "We borrowed no ramen."
+    },
+    {
+     "w": "noen",
+     "t": "이야기는 빌렸잖아요.",
+     "en": "We borrowed the story."
+    },
+    {
+     "w": "janyeol",
+     "t": "묵음 씨 올 때가 다 됐다. 이번엔 문 앞에 뭘 놓고 갈까요.",
+     "en": "Mugeum's almost here. What do we leave at the door?"
+    },
+    {
+     "w": "pipo",
+     "t": "빈칸 명세서요. 묵음 씨가 좋아할 겁니다. 빈칸이 많으니까요.",
+     "en": "The blank slip. He'll like it. Plenty of blanks."
+    },
+    {
+     "w": "noen",
+     "t": "빈칸을 읽어 주는 방송은 묵음 씨밖에 못 하죠.",
+     "en": "Only Mugeum could read blanks on air."
+    },
+    {
+     "w": "janyeol",
+     "t": "그럼 명세서 접어서 문 앞에. 맨발 씨 신발 옆에.",
+     "en": "Fold it and leave it by the door. Next to Maenbal's shoes."
+    },
+    {
+     "w": "noen",
+     "t": "맨발 씨 신발이 아직 거기 있어요?",
+     "en": "Are Maenbal's shoes still there?"
+    },
+    {
+     "w": "janyeol",
+     "t": "모르죠. 신고 갔으면 빈자리 옆에 둬요. 저는 여기 있을게요.",
+     "en": "Who knows. If gone, by the empty spot. I'll be right here."
+    },
+    {
+     "w": "noen",
+     "t": "꺼질 데가 없으니까요.",
+     "en": "Nowhere to switch off to."
+    },
+    {
+     "w": "pipo",
+     "t": "창문 하나 또 꺼졌습니다. 이번 건 세지 않겠습니다.",
+     "en": "Another window just went dark. I won't count this one."
+    }
+   ]
   }
  ],
  "guests": {
@@ -2654,5 +5434,9 @@
  "show": "toegeun",
  "date": "2026-12-13",
  "model": "gemma-4-31b-it + claude-opus-5-5",
- "longMerged": true
+ "longMerged": true,
+ "merged2": [
+  "long3_toegeun_a.json",
+  "long3_toegeun_b.json"
+ ]
 }
