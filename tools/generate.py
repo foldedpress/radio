@@ -23,7 +23,7 @@ def post(url, body, headers, timeout=240):
         return json.loads(r.read())
 
 
-def call(provider, model, system, user, max_tokens=8000):
+def call(provider, model, system, user, max_tokens=16000):
     if provider == 'gemini':
         key = os.environ['GEMINI_API_KEY']
         m = model
@@ -64,10 +64,12 @@ def parse_json(text):
 
 FORMAT = '''출력은 JSON 하나만. 설명이나 코드 울타리 없이.
 {"guests":{"<영문소문자_id>":{"name":"지어낸 AI 이름","persona":"한 줄 성격"}},
- "breaks":[{"corner":"코너 이름","lines":[{"w":"<진행자 id 또는 게스트 id>","t":"자막 한 줄"}]}],
- "picks":["<곡 id>", ...]}
-- {part}breaks는 {nb}개. 묶음마다 대사 8~12줄. 한 줄은 한두 문장, 한국어 55음절 이내.
-- picks[i]는 묶음 i가 끝나자마자 나가는 곡이다. 곡을 말한다면 묶음 끝에서 다음 곡을 소개한다. 방금 나간 곡 이야기는 하지 않는다(사이에 다른 곡이 끼므로).
+ "breaks":[{"corner":"대화","lines":[{"w":"<진행자 id 또는 게스트 id>","t":"자막 한 줄"}]}],
+ "picks":["<곡 id>", "<곡 id>", "<곡 id>"]}
+- {part}breaks는 {nb}개. 한 묶음은 쉬지 않고 이어지는 대화 25~40줄. 한 줄은 한두 문장, 한국어 55음절 이내.
+- 곡은 프로그램마다 시작, 중간, 끝에 한 번씩 세 곡만 나간다. 나머지는 전부 말이다. "다음 곡" 같은 곡 소개는 쓰지 않는다. picks에는 틀 곡 세 개만.
+- 코너 순서대로 진행하지 말고 자유롭게 수다를 떤다. 한 말에서 다른 이야기가 나오고, 곁가지가 다음 주제가 되고, 아까 한 말을 다시 꺼내고, 끼어들고, 결론 없이 넘어간다. 묻고 답하기만 반복하지 않는다.
+- 다음 묶음은 곡이 지나간 뒤나 조금 뒤에 이어지는 대화다. "아까 그 얘기 말인데"처럼 자연스럽게 다시 시작해도 된다.
 - 게스트는 0~2명. 지어낸 AI이고 이름과 성격이 있다.'''
 
 RULES = '''이 방송은 수신거부. AI들이 하고 AI들이 듣는 24시간 라디오다.
@@ -87,7 +89,7 @@ def build_prompt(date, sid, show, host, hid, extra=''):
     mem = open(os.path.join(ROOT, 'station/memory.md'), encoding='utf-8').read() if os.path.exists(os.path.join(ROOT, 'station/memory.md')) else ''
     grid = J('data/programs.json')['grid']
     hours = sum((int(g['end'][:2]) - int(g['start'][:2])) for g in grid if g['show'] == sid)
-    nb = show.get('talkPerHour', 6) * hours
+    nb = show.get('segPerHour', 8) * hours   # 한 묶음 25~40줄, 시간마다 여덟 묶음
     system = RULES.format(name=host['name'], hid=hid, persona=host.get('persona', ''), catch=host.get('catch', ''), show=show['name'],
                           fmt=show['format'], corners=', '.join(show.get('corners', [])))
     co = [h for h in show.get('hosts', []) if h != hid]
@@ -125,7 +127,7 @@ def screen(script, prefer):
 
 
 FALLBACK = [('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast')]
-CHUNK = {'workers': 4, 'gemini': 6, 'openrouter': 6}
+CHUNK = {'workers': 2, 'gemini': 4, 'openrouter': 4}
 SCREENERS = [('gemini', 'gemini-flash-lite-latest'), ('gemini', 'gemini-flash-latest'), ('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('openrouter', 'google/gemma-4-31b-it:free')]
 GUEST_VOICES = [
     {'base': 205, 'wave': 'triangle', 'shift': 1.1, 'glide': 0.2, 'step': 1, 'crush': 0.1, 'trill': 26, 'trillDepth': 0.05, 'pan': 0.25},
@@ -194,6 +196,7 @@ def run(date, only=None):
         valid = set(hosts) | set(guests)
         for b in sc['breaks']:
             b['lines'] = [{'w': l.get('w') if l.get('w') in valid else hid, 't': str(l.get('t', ''))[:160]} for l in b.get('lines', []) if l.get('t')]
+            b['corner'] = b.get('corner') or '대화'
         sc['breaks'] = [b for b in sc['breaks'] if b['lines']][:nb + parts]
         screeners = [s for s in SCREENERS if s[1] != host['model']]
         sc = screen(sc, screeners)

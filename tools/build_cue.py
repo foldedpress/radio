@@ -35,6 +35,7 @@ FILLER = [
     "송출 장치가 시각을 맞추고 있다. 다음 곡.",
 ]
 GAP = 0.5        # 줄 사이
+MAXAIR = 2       # 같은 대화는 하루 두 번까지(첫 방송 포함)
 RATE = 0.155     # 음절 하나에 드는 초(기본)
 
 
@@ -178,8 +179,30 @@ class Builder:
     def date_minus(self, n):
         return (dt.date.fromisoformat(self.date) - dt.timedelta(days=n)).isoformat()
 
+    def merge_breaks(self, breaks, prefer, min_sec=150, max_n=4):
+        """1분짜리 말 묶음을 2~4개씩 이어 붙여 대화를 길게 한다.
+        가운데 묶음 끝의 곡 소개 줄은 빼고, 마지막 묶음의 곡 소개와 곡만 남긴다."""
+        if not breaks: return breaks, prefer
+        names = [v['title'] for v in self.songs.values()] + [m.get('name', '') for m in self.musicians.values()]
+        intro = lambda t: any(x and x in t for x in names) or '곡' in t or '음악' in t
+        est = lambda br: sum(line_dur(str(L.get('t', '')), self.voice(L.get('w', 'station'))) + GAP for L in br['lines'])
+        out, pk, cur, dur, last = [], [], [], 0.0, None
+        for i, br in enumerate(breaks):
+            cur.append(br); dur += est(br); last = (prefer or [None] * (i + 1))[i] if prefer and i < len(prefer) else None
+            if dur >= min_sec or len(cur) >= max_n or i == len(breaks) - 1:
+                lines = []
+                for j, x in enumerate(cur):
+                    ls = list(x['lines'])
+                    if j < len(cur) - 1:
+                        while ls and len(ls) > 3 and intro(str(ls[-1].get('t', ''))): ls.pop()
+                    lines += ls
+                out.append({'corner': cur[0].get('corner', ''), 'lines': lines}); pk.append(last)
+                cur, dur = [], 0.0
+        return out, (pk if prefer else prefer)
+
     def fill_span(self, a, b, show, hosts, breaks, prefer=None, rerun=False):
         """[a,b) 구간을 말과 곡으로 채운다. 말 묶음은 구간 안에 고르게 흩는다."""
+        breaks, prefer = self.merge_breaks(breaks, prefer)
         t = a
         bi = 0
         n = len(breaks)
@@ -263,8 +286,108 @@ class Builder:
                 self.cast.update(s.get('guests', {}))
                 for b in s.get('breaks', []):
                     pool.append((s.get('show'), b))
-            if pool: break
+            if len(pool) > 400: break
         return pool
+
+    def strip_intro(self, lines):
+        """묶음 끝의 곡 소개 줄을 뗀다. 곡은 이제 따로 정해진 자리에만 나간다."""
+        names = [v['title'] for v in self.songs.values()] + [m.get('name', '') for m in self.musicians.values()]
+        intro = lambda t: any(x and x in t for x in names) or '곡' in t
+        ls = list(lines)
+        for _ in range(2):
+            if len(ls) > 3 and intro(str(ls[-1].get('t', ''))): ls.pop()
+        return ls
+
+    def show_queue(self, show, info, sc, a, rerun_today):
+        """이 프로그램이 쓸 말 묶음 줄: 오늘 대본 → 다른 프로그램과 지난날 대화 재방송."""
+        q = []
+        for br in (sc or {}).get('breaks', []):
+            q.append({'lines': self.strip_intro(br.get('lines', [])), 'rerun': rerun_today, 'h': info.get('hosts', []), 'src': show,
+                      'key': str(show) + '|' + str((br.get('lines') or [{}])[0].get('t', ''))[:40]})
+        self.used = getattr(self, 'used', {})
+        pool = self.rerun_pool(before=a)
+        shows = self.programs['shows']
+        cand = [(src, br) for src, br in pool if br.get('lines')]
+        # 덜 나간 것부터, 같은 프로그램 것은 뒤로, 순서는 섞되 매번 같게
+        self.rng.shuffle(cand)
+        K = lambda src, br: str(src) + '|' + str((br.get('lines') or [{}])[0].get('t', ''))[:40]
+        cand.sort(key=lambda x: (self.used.get(K(*x), 0), x[0] == show))
+        for src, br in cand:
+            q.append({'lines': self.strip_intro(br['lines']), 'rerun': True, 'h': (shows.get(src) or {}).get('hosts', []), 'src': src, 'key': K(src, br)})
+        return q
+
+    def build_show(self, a, b, t0, show, info, sc, rerun_today):
+        hosts = info.get('hosts', [])
+        q = self.show_queue(show, info, sc, a, rerun_today)
+        picks = [x for x in ((sc or {}).get('picks') or []) if x in self.songs]
+        start = max(a, t0)
+        span = b - a
+        slots = [a + 150, a + span / 2, b - 4 - 175]       # 시작(여는 말 뒤), 중간, 끝
+        slots = [x for x in slots if x >= start - 60]
+        songs = []
+        for i in range(3):
+            sid = picks[i] if i < len(picks) else self.pick_song(None)
+            self.recent.append(sid); songs.append(sid)
+        songs = songs[3 - len(slots):] if len(slots) < 3 else songs
+        # 말이 모자라면 한 시간에 몰지 않고 프로그램 시간 전체에 고르게 나눈다
+        est = lambda seg: sum(line_dur(str(L.get('t', '')), self.voice(L.get('w', 'station'))) + GAP for L in seg['lines'])
+        total = sum(est(x) for x in q if self.used.get(x.get('key'), 0) < MAXAIR)
+        budget = min(3300, total / max(1, (b - start) / 3600) + 60)
+        for h in range(start - (start % 3600) if start % 3600 else start, b, 3600):
+            hs = max(h, start); he = min(h + 3600, b)
+            t = hs; spent = 0.0
+            if hs == h:
+                qq = QUESTIONS[(h // 3600 + dt.date.fromisoformat(self.date).toordinal()) % len(QUESTIONS)]
+                qi = self.talk(h + 1, [{'w': 'station', 't': qq}], show, hosts, kind='q'); qi['text'] = qq
+                self.items.append(qi); t = qi['s'] + qi['d'] + 1
+            end = he - 4 if he % 3600 == 0 else he
+            while t < end - 2:
+                if slots and t >= slots[0] and songs:
+                    slots.pop(0); sid = songs.pop(0)
+                    L = song_len(self.songs[sid])
+                    if t + L + 20 > end:            # 정시를 넘기면 남은 시간만큼 틀고 줄인다
+                        L = end - t - 20
+                    if L > 60:
+                        lk = self.link(t, show, hosts, None, sid)
+                        if lk:
+                            it = self.talk(t, lk, show, hosts); it['link'] = True; self.items.append(it); t += it['d']
+                        d = min(L, end - t)
+                        self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
+                        if end - t > 40:
+                            lk = self.link(t, show, hosts, sid, None)
+                            if lk:
+                                it = self.talk(t, lk[:1], show, hosts); it['link'] = True; self.items.append(it); t += it['d']
+                    continue
+                if spent >= budget * (he - hs) / 3600 and not (slots and t >= slots[0]):
+                    sid = self.pick_song(None); d = min(song_len(self.songs[sid]), end - t)
+                    if slots and t + d > slots[0] - 20 and slots[0] - t > 60: d = slots[0] - t
+                    self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
+                    continue
+                if not q:   # 다시 채운다: 오늘 두 번까지만 나간 대화로
+                    q = [x for x in self.show_queue(show, info, None, a, True) if self.used.get(x.get('key'), 0) < MAXAIR]
+                if not q:
+                    sid = self.pick_song(None); d = min(song_len(self.songs[sid]), end - t)
+                    self.items.append({'s': round(t, 2), 'd': round(d, 2), 'k': 'song', 'p': show, 'h': hosts, 'song': sid, 'off': 0}); t += d
+                    continue
+                seg = q.pop(0)
+                if seg.get('key') and not seg.get('cont'):
+                    if self.used.get(seg['key'], 0) >= MAXAIR: continue
+                    self.used[seg['key']] = self.used.get(seg['key'], 0) + 1
+                lim = min(end, slots[0] + 30) if slots else end
+                it = self.talk(t, seg['lines'], show, seg['h'] or hosts, seg['rerun'])
+                if t + it['d'] > lim and len(seg['lines']) > 1:
+                    # 자리에 맞게 자르고 나머지는 다음 자리로
+                    room = lim - t; k = 0
+                    for k, L in enumerate(it['lines']):
+                        if L['s'] + L['d'] > room: break
+                    else: k = len(it['lines'])
+                    if k == 0:                       # 한 줄도 안 들어가면: 곡 자리면 곡을 당기고, 정시면 다음 시간으로
+                        q.insert(0, seg)
+                        if slots and lim < end: slots[0] = t; continue
+                        break
+                    rest = dict(seg, lines=seg['lines'][k:], cont=True); q.insert(0, rest)
+                    it = self.talk(t, seg['lines'][:k], show, seg['h'] or hosts, seg['rerun'])
+                self.items.append(it); t += it['d'] + 0.6; spent += it['d']
 
     def build(self, start_at=None, first=None):
         grid = self.programs['grid']
@@ -287,36 +410,10 @@ class Builder:
             self.next_show = (hm(nxt['start']), nxt['show'])
             show = g['show']; info = shows[show]
             sc = self.script(show); rerun = False
-            if info.get('rerun'):
-                pool = self.rerun_pool(before=a)
-                own = sc or {}
-                self.cast.update(own.get('guests', {}))
-                fr = hm(own['from']) if own.get('from') else a
-                hours = list(range(max(a, t0), b, 3600))
-                pool_h = [h for h in hours if not own.get('breaks') or h < fr]
-                own_h = [h for h in hours if h not in pool_h]
-                per = max(2, min(6, len(pool) // max(1, len(pool_h))))
-                for i, h in enumerate(pool_h):
-                    chunk = [x[1] for x in pool[i * per:(i + 1) * per]]
-                    self.hour_frame(h, show, [], chunk, rerun=True)
-                ob = own.get('breaks', [])
-                op = -(-len(ob) // max(1, len(own_h)))
-                for i, h in enumerate(own_h):
-                    self.hour_frame(h, show, [], ob[i * op:(i + 1) * op], own.get('picks', [])[i * op:(i + 1) * op] or None)
-                continue
-            if sc is None:
-                sc, from_date = self.last_script(show)
-                rerun = sc is not None
-            if sc is None:
-                sc = {'breaks': [{'lines': [{'w': 'station', 't': self.rng.choice(FILLER)}]}]}
-            self.cast.update(sc.get('guests', {}))
-            breaks = sc.get('breaks', [])
-            hours = list(range(max(a, t0), b, 3600))
-            n = max(1, len(hours))
-            per = -(-len(breaks) // n)
-            for i, h in enumerate(hours):
-                pk = sc.get('picks') or []
-                self.hour_frame(h, show, info['hosts'], breaks[i * per:(i + 1) * per], pk[i * per:(i + 1) * per] or None, rerun)
+            if sc is None and not info.get('rerun'):
+                sc, _ = self.last_script(show); rerun = sc is not None
+            self.cast.update((sc or {}).get('guests', {}))
+            self.build_show(a, b, t0, show, info, sc, rerun)
         return self.finish()
 
     def finish(self):
