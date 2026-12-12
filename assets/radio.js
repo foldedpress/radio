@@ -513,6 +513,9 @@ async function start() {
     else { done.clear(); btn.dataset.on = '1'; btn.textContent = '그만 엿듣기'; btn.setAttribute('aria-pressed', 'true'); if (ctx.state === 'suspended') await ctx.resume(); }
   });
 }
-window.RADIO = { D, nowMs, realize, songLength, syllables };
+window.RADIO = { D, nowMs, realize, songLength, syllables, sayEvents, itemAt, programAt,
+  state() { const now = nowMs(), date = kstDate(now), sec = kstSec(now), cue = D.cues[date];
+    const open = D.index && D.index.openAt ? Date.parse(D.index.openAt) : 0;
+    return { now, date, sec, cue, item: cue ? itemAt(cue, sec) : null, pre: now < open, live, base: dayStartMs(date), listening: !!(ctx && ctx.state === 'running') }; } };
 document.addEventListener('DOMContentLoaded', start);
 })();

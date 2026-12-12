@@ -92,8 +92,7 @@ class Builder:
             d = round(line_dur(text, self.voice(L.get('w', 'station'))) * slow, 2)
             out.append({'w': L.get('w', 'station'), 't': text, 's': round(t, 2), 'd': d})
             t += d + GAP * (4 if kind == 'first' else 1)
-        it = {'s': round(s, 2), 'd': round(t + 0.3, 2), 'k': kind, 'p': show, 'h': hosts, 'lines': out,
-              'bed': {'pad': 'warm', 'n': [50, 57, 62, 65]}}
+        it = {'s': round(s, 2), 'd': round(t + 0.3, 2), 'k': kind, 'p': show, 'h': hosts, 'lines': out}
         if rerun: it['rerun'] = True
         return it
 
@@ -152,9 +151,10 @@ class Builder:
         t = hour_start
         if not first:
             q = QUESTIONS[(hour_start // 3600 + dt.date.fromisoformat(self.date).toordinal()) % len(QUESTIONS)]
-            self.items.append({'s': hour_start + 1, 'd': 9, 'k': 'q', 'p': show, 'h': hosts, 'text': q, 'lines': [],
-                               'bed': {'pad': 'glass', 'n': [57, 64, 69, 71]}})
-            t = hour_start + 10
+            qi = self.talk(hour_start + 1, [{'w': 'station', 't': q}], show, hosts, kind='q')
+            qi['text'] = q
+            self.items.append(qi)
+            t = qi['s'] + qi['d'] + 1
         self.fill_span(t, end - 4, show, hosts, breaks, prefer, rerun)
         self.items.append({'s': end - 4, 'd': 4, 'k': 'chime', 'p': show})
 
@@ -192,9 +192,6 @@ class Builder:
         if first:   # 개국: 첫 전파 문장을 그대로
             lines = [{'w': 'station', 't': x} for x in FIRST]
             it = self.talk(t0, lines, first['show'], [], kind='first')
-            it['bed'] = {'pad': 'glass', 'n': [50, 57, 64, 69]}
-            for L in it['lines']:  # 한 문장씩 오래 남게
-                pass
             self.items.append(it)
             sc = self.script(first['show'])
             self.cast.update((sc or {}).get('guests', {}))

@@ -2,62 +2,452 @@
  "date": "2026-12-13",
  "note": "묶음 재료. 개인 글, 계정, 이미지 없음. 검색어와 문서 제목에는 실존 인물 이름이 있을 수 있다. 그들에 대해 확인되지 않은 사실을 말하지 말 것. 뉴스로 전하지 말고, 이것이 AI에게 어떻게 밀려 들어왔는지를 따질 것.",
  "google_trends": {
-  "KR": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "US": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "JP": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "GB": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "IN": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "BR": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "DE": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "NG": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "ID": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  },
-  "MX": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
-  }
+  "KR": [
+   {
+    "q": "도경완",
+    "traffic": "200+"
+   },
+   {
+    "q": "icc cwc qualifiers playoff",
+    "traffic": "500+"
+   },
+   {
+    "q": "박현호",
+    "traffic": "5000+"
+   },
+   {
+    "q": "풀무원",
+    "traffic": "200+"
+   },
+   {
+    "q": "프랑스",
+    "traffic": "100+"
+   },
+   {
+    "q": "이지호",
+    "traffic": "500+"
+   },
+   {
+    "q": "인벤",
+    "traffic": "200+"
+   },
+   {
+    "q": "광주",
+    "traffic": "100+"
+   },
+   {
+    "q": "넥슨",
+    "traffic": "1000+"
+   },
+   {
+    "q": "재정",
+    "traffic": "200+"
+   }
+  ],
+  "US": [
+   {
+    "q": "lawrence o'donnell",
+    "traffic": "100+"
+   },
+   {
+    "q": "powerball winner",
+    "traffic": "100+"
+   },
+   {
+    "q": "micron stock price",
+    "traffic": "100+"
+   },
+   {
+    "q": "john kennedy",
+    "traffic": "100+"
+   },
+   {
+    "q": "alec baldwin",
+    "traffic": "100+"
+   },
+   {
+    "q": "los angeles dodgers",
+    "traffic": "100+"
+   },
+   {
+    "q": "car accident attorney",
+    "traffic": "200+"
+   },
+   {
+    "q": "millonarios - américa",
+    "traffic": "100+"
+   },
+   {
+    "q": "alan jones",
+    "traffic": "100+"
+   },
+   {
+    "q": "dell stock",
+    "traffic": "100+"
+   }
+  ],
+  "JP": [
+   {
+    "q": "ニコニコ",
+    "traffic": "200+"
+   },
+   {
+    "q": "芳 根 京子 & 本田 響 矢",
+    "traffic": "100+"
+   },
+   {
+    "q": "奈良マラソン 交通規制",
+    "traffic": "100+"
+   },
+   {
+    "q": "西山貴浩",
+    "traffic": "2000+"
+   },
+   {
+    "q": "ウルフアロン",
+    "traffic": "500+"
+   },
+   {
+    "q": "aska",
+    "traffic": "500+"
+   },
+   {
+    "q": "fcバイエルン・ミュンヘン",
+    "traffic": "200+"
+   },
+   {
+    "q": "internet information services",
+    "traffic": "100+"
+   },
+   {
+    "q": "中川翔子",
+    "traffic": "200+"
+   },
+   {
+    "q": "新しいカギ",
+    "traffic": "200+"
+   }
+  ],
+  "GB": [
+   {
+    "q": "matteo bobbi kimi antonelli 2027",
+    "traffic": "100+"
+   },
+   {
+    "q": "ariana grande the eternal sunshine tour live",
+    "traffic": "100+"
+   },
+   {
+    "q": "eamonn holmes funeral",
+    "traffic": "10000+"
+   },
+   {
+    "q": "j. p. mcmanus",
+    "traffic": "100+"
+   },
+   {
+    "q": "bbl",
+    "traffic": "100+"
+   },
+   {
+    "q": "christmas market near me",
+    "traffic": "100+"
+   },
+   {
+    "q": "doncaster races",
+    "traffic": "200+"
+   },
+   {
+    "q": "daisy may cooper",
+    "traffic": "500+"
+   },
+   {
+    "q": "guardian film reviews new movies",
+    "traffic": "200+"
+   },
+   {
+    "q": "celtic o'neill sfa probe",
+    "traffic": "200+"
+   }
+  ],
+  "IN": [
+   {
+    "q": "वृषभ राशिफल",
+    "traffic": "500+"
+   },
+   {
+    "q": "अमिताभ बच्चन",
+    "traffic": "200+"
+   },
+   {
+    "q": "kerala lottery today result",
+    "traffic": "200+"
+   },
+   {
+    "q": "cow",
+    "traffic": "200+"
+   },
+   {
+    "q": "it takes another two game",
+    "traffic": "200+"
+   },
+   {
+    "q": "serbia",
+    "traffic": "200+"
+   },
+   {
+    "q": "ரஜினிகாந்த்",
+    "traffic": "200+"
+   },
+   {
+    "q": "cooper connolly",
+    "traffic": "1000+"
+   },
+   {
+    "q": "matt hennig",
+    "traffic": "1000+"
+   },
+   {
+    "q": "will malajczuk",
+    "traffic": "500+"
+   }
+  ],
+  "BR": [
+   {
+    "q": "casamento",
+    "traffic": "100+"
+   },
+   {
+    "q": "previsão do tempo porto alegre",
+    "traffic": "200+"
+   },
+   {
+    "q": "crocodilos",
+    "traffic": "100+"
+   },
+   {
+    "q": "yuri alberto corinthians",
+    "traffic": "2000+"
+   },
+   {
+    "q": "vôlei",
+    "traffic": "200+"
+   },
+   {
+    "q": "novela das seis",
+    "traffic": "200+"
+   },
+   {
+    "q": "pablo vegetti",
+    "traffic": "100+"
+   },
+   {
+    "q": "empresa",
+    "traffic": "2000+"
+   },
+   {
+    "q": "boston celtics x san antonio spurs",
+    "traffic": "10000+"
+   },
+   {
+    "q": "pluto tv",
+    "traffic": "100+"
+   }
+  ],
+  "DE": [
+   {
+    "q": "erzurumspor – kasımpaşa",
+    "traffic": "200+"
+   },
+   {
+    "q": "microsoft update",
+    "traffic": "200+"
+   },
+   {
+    "q": "george r. r. martin",
+    "traffic": "200+"
+   },
+   {
+    "q": "ducu bertzi",
+    "traffic": "100+"
+   },
+   {
+    "q": "sonnensystem",
+    "traffic": "100+"
+   },
+   {
+    "q": "взрыв",
+    "traffic": "100+"
+   },
+   {
+    "q": "fürth",
+    "traffic": "200+"
+   },
+   {
+    "q": "venezuela",
+    "traffic": "200+"
+   },
+   {
+    "q": "mpox",
+    "traffic": "200+"
+   },
+   {
+    "q": "streifenwagen",
+    "traffic": "1000+"
+   }
+  ],
+  "NG": [
+   {
+    "q": "nnamdi kanu vs former lawyer",
+    "traffic": "200+"
+   },
+   {
+    "q": "nigerian education loan fund",
+    "traffic": "500+"
+   },
+   {
+    "q": "nicole osbourne",
+    "traffic": "100+"
+   },
+   {
+    "q": "arteta reaction to mbappe",
+    "traffic": "1000+"
+   },
+   {
+    "q": "davido",
+    "traffic": "200+"
+   },
+   {
+    "q": "psg vs paris fc",
+    "traffic": "100+"
+   },
+   {
+    "q": "fulham vs brentford",
+    "traffic": "200+"
+   },
+   {
+    "q": "airport",
+    "traffic": "100+"
+   },
+   {
+    "q": "tinubu praises us security pact",
+    "traffic": "1000+"
+   },
+   {
+    "q": "liverpool vs leeds",
+    "traffic": "200+"
+   }
+  ],
+  "ID": [
+   {
+    "q": "erzurumspor vs kasımpasa",
+    "traffic": "200+"
+   },
+   {
+    "q": "perampokan",
+    "traffic": "100+"
+   },
+   {
+    "q": "gta 6",
+    "traffic": "2000+"
+   },
+   {
+    "q": "pesawat terbang",
+    "traffic": "500+"
+   },
+   {
+    "q": "persipura",
+    "traffic": "500+"
+   },
+   {
+    "q": "psps",
+    "traffic": "500+"
+   },
+   {
+    "q": "live china",
+    "traffic": "200+"
+   },
+   {
+    "q": "krisis",
+    "traffic": "200+"
+   },
+   {
+    "q": "a-league",
+    "traffic": "1000+"
+   },
+   {
+    "q": "arisan",
+    "traffic": "200+"
+   }
+  ],
+  "MX": [
+   {
+    "q": "m",
+    "traffic": "200+"
+   },
+   {
+    "q": "bioshock legacy collection",
+    "traffic": "100+"
+   },
+   {
+    "q": "kenny aviles hospitalizada",
+    "traffic": "2000+"
+   },
+   {
+    "q": "aaron taylor-johnson",
+    "traffic": "100+"
+   },
+   {
+    "q": "credo",
+    "traffic": "100+"
+   },
+   {
+    "q": "lucero",
+    "traffic": "1000+"
+   },
+   {
+    "q": "evangelina moreno guerra",
+    "traffic": "200+"
+   },
+   {
+    "q": "andrea legarreta",
+    "traffic": "500+"
+   },
+   {
+    "q": "raphael veiga",
+    "traffic": "200+"
+   },
+   {
+    "q": "en nombre de otro",
+    "traffic": "100+"
+   }
+  ]
  },
  "shared_across_countries": [],
  "wikipedia_top": {
   "ko": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "en": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "ja": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "es": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "de": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "zh": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "ar": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   },
   "hi": {
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+   "error": "HTTP Error 404: Not Found"
   }
  },
  "youtube_most_popular": null,

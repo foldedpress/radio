@@ -26,7 +26,7 @@ def post(url, body, headers, timeout=240):
 def call(provider, model, system, user, max_tokens=8000):
     if provider == 'gemini':
         key = os.environ['GEMINI_API_KEY']
-        m = os.environ.get('GEMINI_MODEL_' + model.split('-')[-1].upper(), model)
+        m = model
         r = post(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent',
                  {'systemInstruction': {'parts': [{'text': system}]}, 'contents': [{'role': 'user', 'parts': [{'text': user}]}],
                   'generationConfig': {'temperature': 0.95, 'maxOutputTokens': max_tokens, 'responseMimeType': 'application/json'}},
@@ -116,7 +116,7 @@ def screen(script, prefer):
     return None
 
 
-SCREENERS = [('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('gemini', 'gemini-flash'), ('openrouter', 'google/gemma-4-31b-it:free')]
+SCREENERS = [('workers', '@cf/meta/llama-3.3-70b-instruct-fp8-fast'), ('gemini', 'gemini-flash-latest'), ('openrouter', 'google/gemma-4-31b-it:free')]
 GUEST_VOICES = [
     {'base': 205, 'wave': 'triangle', 'shift': 1.1, 'glide': 0.2, 'step': 1, 'crush': 0.1, 'trill': 26, 'trillDepth': 0.05, 'pan': 0.25},
     {'base': 140, 'wave': 'sawtooth', 'shift': 0.92, 'glide': 0.12, 'step': 2, 'crush': 0.3, 'trill': 19, 'trillDepth': 0.04, 'pan': -0.25},
