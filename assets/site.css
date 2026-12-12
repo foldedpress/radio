@@ -51,8 +51,11 @@ h2 small{font-weight:400;color:var(--mute);margin-left:.6em}
 .song{margin:0 0 1.4em;color:var(--mute)}
 .song b{color:var(--ink);font-weight:600}
 .song em{font-style:normal;color:var(--red);font-weight:700}
-.listen{font:800 20px/2.4 var(--dot);padding:.2em 1.4em;border:2px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:0;cursor:pointer;letter-spacing:-.01em}
-.listen[aria-pressed=true]{background:transparent;color:var(--ink)}
+.listen{display:inline-flex;align-items:center;gap:.7em;font:800 clamp(24px,2.6vw,34px)/2.4 var(--dot);padding:.15em 1.1em .15em .9em;min-height:2.6em;border:3px solid var(--red);background:var(--red);color:var(--on-red);border-radius:0;cursor:pointer;letter-spacing:-.01em}
+.listen i{width:0;height:0;border-style:solid;border-width:.5em 0 .5em .85em;border-color:transparent transparent transparent currentColor}
+.listen[aria-pressed=true] i{width:.75em;height:.75em;border:0;background:currentColor}
+.listen:hover{filter:brightness(1.08)}
+.listen[aria-pressed=true]{background:transparent;color:var(--red)}
 .listen:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .hint{color:var(--mute);font-size:15px;line-height:1.8;max-width:34em;margin:1.2em 0 0}
 
