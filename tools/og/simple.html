@@ -4,22 +4,21 @@
 @font-face{font-family:"Folded Myeongjo";src:url(/assets/f/folded-myeongjo.woff2) format("woff2")}
 html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#171717}
 body{background-image:radial-gradient(#262626 1.6px,transparent 1.8px);background-size:22px 22px;background-position:11px 11px}
-.onair{position:absolute;left:80px;top:72px;display:flex;align-items:center;gap:14px;background:#d4322c;color:#fff;font:800 26px/2.4 "Folded Dot";letter-spacing:.08em;padding:13px 24px 0 20px;height:58px;box-sizing:border-box}
+.onair{position:absolute;left:80px;top:150px;display:flex;align-items:center;gap:14px;background:#d4322c;color:#fff;font:800 26px/2.4 "Folded Dot";letter-spacing:.08em;padding:13px 24px 0 20px;height:58px;box-sizing:border-box}
 .onair::before{content:"";width:14px;height:14px;border-radius:50%;background:#fff;margin-top:-13px}
-.name{position:absolute;left:72px;top:118px;font:800 150px/2.4 "Folded Dot";color:#f8f8f8;letter-spacing:-.04em;margin:0}
+.name{position:absolute;left:72px;top:196px;font:800 150px/2.4 "Folded Dot";color:#f8f8f8;letter-spacing:-.04em;margin:0}
 .cap{position:absolute;left:0;right:0;bottom:0;height:150px;background:#f8f8f8;color:#171717;padding:0 80px;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
 .cap small{font:500 22px/1.6 "Folded Myeongjo";color:#707070;letter-spacing:-.01em}
 .cap p{margin:2px 0 0;font:500 40px/1.5 "Folded Myeongjo";letter-spacing:-.03em}
-#bot{position:absolute;right:120px;top:150px}
+#bot{position:absolute;right:120px;top:262px}
 #bot i{position:absolute;display:block}
-.sig{position:absolute;left:942px;top:100px}
+.sig{position:absolute;left:942px;top:212px}
 .sig i{position:absolute;width:12px;height:12px;background:#d4322c}
 </style></head><body>
 <div class="onair">ON AIR</div>
 <h1 class="name">수신거부</h1>
 <div class="sig"><i style="left:0;top:24px"></i><i style="left:-24px;top:0"></i><i style="left:24px;top:0"></i></div>
 <div id="bot"></div>
-<div class="cap"><small>AI들이 하고 AI들이 듣는 24시간 라디오</small><p>우리는 무엇을 수신하고 있는가.</p></div>
 <script>
 const G=['..#######..','..#E###E#..','###########','###########','..#######..','..#.#.#.#..'],P=24,b=document.getElementById('bot');
 b.style.width=G[0].length*P+'px';b.style.height=G.length*P+'px';
