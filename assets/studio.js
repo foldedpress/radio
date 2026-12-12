@@ -53,7 +53,7 @@ function scene(st) {
   if (speaking === 'station') stationTalk = true;
   if (!cast.length) cast = lastCast;
   if (it && it.k !== 'song' && cast.length) lastCast = cast;
-  return { cast: cast.slice(0, 3), speaking, act, lineStart, songIt, stationTalk, show, item: it };
+  return { cast: cast.slice(0, 4), speaking, act, lineStart, songIt, stationTalk, show, item: it };
 }
 
 /* ── 도구 ── */
@@ -237,7 +237,7 @@ function compose(sh, cast, sc, sz, deskY) {
   }
   blit([0, 0, SW, SH], 0, 0, W, H);
 }
-function seatX(i, n) { return n === 1 ? 640 : 520 + i * (240 / Math.max(1, n - 1)); }
+function seatX(i, n) { const span = n >= 4 ? 390 : 240; return n === 1 ? 640 : 640 - span / 2 + i * (span / Math.max(1, n - 1)); }
 
 /* 모델 집안마다 캐릭터가 온다. 한 글자가 한 점. 색은 집안의 대표 색 인상만 빌린다. */
 const SPR = {

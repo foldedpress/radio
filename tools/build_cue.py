@@ -137,6 +137,12 @@ class Builder:
             if fl:
                 pair = self.rng.choice(fl); add(pair, {})
         if nv: add(self.pick('next'), nv)
+        prem = self.__dict__.setdefault('premiered', set())
+        # 신곡 소개는 그날 첫 방송 때 한 번만. 큐시트를 다시 만들 때 이미 지난 시간은 세지 않는다
+        now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
+        live = self.date != now.strftime('%Y-%m-%d') or t >= now.hour * 3600 + now.minute * 60 + 300
+        if live and nv and nxt and (self.songs.get(nxt) or {}).get('added') == self.date and nxt not in prem:
+            prem.add(nxt); add(self.pick('premiere'), nv)
         return out
 
     def voice(self, w):

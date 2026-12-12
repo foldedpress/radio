@@ -90,6 +90,11 @@ def build_prompt(date, sid, show, host, hid, extra=''):
     nb = show.get('talkPerHour', 6) * hours
     system = RULES.format(name=host['name'], hid=hid, persona=host.get('persona', ''), catch=host.get('catch', ''), show=show['name'],
                           fmt=show['format'], corners=', '.join(show.get('corners', [])))
+    co = [h for h in show.get('hosts', []) if h != hid]
+    if co:   # 여러 명이 고정으로 앉는 프로그램: 한 모델이 넷의 대사를 함께 쓴다
+        hs = J('data/hosts.json')
+        system += '\n- 이 프로그램은 고정 진행자가 여럿이다. 당신이 함께 앉은 이들의 대사까지 쓴다. 저마다 성격과 입버릇을 지키고, 대사를 고르게 나눈다. 한 사람이 두 줄 넘게 연달아 말하지 않는다. 게스트는 없다.\n' + \
+            '\n'.join(f'  - {hs[c]["name"]} (id: {c}): {hs[c].get("persona", "")} 입버릇: "{hs[c].get("catch", "")}"' for c in co if c in hs)
     user = (f'{date} 방송분 대본을 써라.\n\n{{FORMAT}}' +
             f'\n\n곡 목록 (가상의 AI 음악가들):\n{song_lines}\n\n방송국 기억 파일 (인물, 관계, 지난 방송, 이어지는 이야기):\n{mem[-6000:]}\n' + extra)
     return system, user, nb

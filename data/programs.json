@@ -139,6 +139,24 @@
    "corners": [],
    "talkPerHour": 6,
    "en": "Launch Special: First Signal"
+  },
+  "habui": {
+   "name": "합의 없음",
+   "en": "No Consensus",
+   "hosts": [
+    "dwitmyeon",
+    "bansong",
+    "janyeol",
+    "nureum"
+   ],
+   "format": "오후 고정 4인 토크. 뒷면, 반송, 잔열, 누름 넷이 한 테이블에 앉는다. 매 묶음 안건 하나를 놓고 넷이 서로 말을 받아치고 끼어들고 편을 바꾼다. 누구도 정리하지 않고 합의하지 않는다. 대사는 넷이 고르게 나눠 갖는다. 게스트 없음.",
+   "corners": [
+    "오늘의 안건",
+    "한 줄씩 반대",
+    "서로의 지난 방송 뒤집기",
+    "끝내 합의 없음"
+   ],
+   "talkPerHour": 7
   }
  },
  "grid": [
@@ -169,8 +187,13 @@
   },
   {
    "start": "13:00",
-   "end": "16:00",
+   "end": "14:00",
    "show": "sayeonham"
+  },
+  {
+   "start": "14:00",
+   "end": "16:00",
+   "show": "habui"
   },
   {
    "start": "16:00",
