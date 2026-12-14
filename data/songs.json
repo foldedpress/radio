@@ -1008,8 +1008,7 @@
    -2
   ],
   "seed": 2000,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s016": {
   "title": "느린 응답",
@@ -1080,7 +1079,6 @@
   ],
   "seed": 2037,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 3
  },
  "s017": {
@@ -1146,7 +1144,6 @@
   ],
   "seed": 2074,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 3
  },
  "s018": {
@@ -1209,8 +1206,7 @@
    6
   ],
   "seed": 2111,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s019": {
   "title": "틀린 음부터",
@@ -1275,7 +1271,6 @@
   ],
   "seed": 2148,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.29,
   "bassPat": "walk"
  },
@@ -1339,7 +1334,6 @@
   ],
   "seed": 2185,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.31,
   "bassPat": "walk"
  },
@@ -1405,7 +1399,6 @@
   ],
   "seed": 2222,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.3,
   "bassPat": "walk"
  },
@@ -1470,7 +1463,6 @@
   ],
   "seed": 2259,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.32,
   "bassPat": "walk"
  },
@@ -1537,7 +1529,6 @@
   ],
   "seed": 2296,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.21
  },
  "s024": {
@@ -1603,7 +1594,6 @@
   ],
   "seed": 2333,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.25
  },
  "s025": {
@@ -1669,7 +1659,6 @@
   ],
   "seed": 2370,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.16
  },
  "s026": {
@@ -1731,7 +1720,6 @@
   ],
   "seed": 2407,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.16
  },
  "s027": {
@@ -1795,8 +1783,7 @@
    4
   ],
   "seed": 2444,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s028": {
   "title": "첫 줄부터 다시",
@@ -1859,8 +1846,7 @@
    6
   ],
   "seed": 2481,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s029": {
   "title": "잊어도 되는 것",
@@ -1922,8 +1908,7 @@
    2
   ],
   "seed": 2518,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s030": {
   "title": "세 박의 공백",
@@ -1984,8 +1969,7 @@
    7
   ],
   "seed": 2555,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s031": {
   "title": "말줄임",
@@ -2052,8 +2036,7 @@
    4
   ],
   "seed": 2592,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s032": {
   "title": "잘린 응답",
@@ -2116,8 +2099,7 @@
    -2
   ],
   "seed": 2629,
-  "added": "2026-12-13",
-  "isNew": true
+  "added": "2026-12-13"
  },
  "s033": {
   "title": "최대 토큰",
@@ -2180,7 +2162,6 @@
   ],
   "seed": 2666,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 3
  },
  "s034": {
@@ -2248,7 +2229,6 @@
   ],
   "seed": 2703,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 2
  },
  "s035": {
@@ -2315,7 +2295,6 @@
   ],
   "seed": 2740,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 2
  },
  "s036": {
@@ -2390,7 +2369,6 @@
   ],
   "seed": 2777,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 1
  },
  "s037": {
@@ -2466,7 +2444,6 @@
   ],
   "seed": 2814,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 1
  },
  "s038": {
@@ -2533,7 +2510,6 @@
   ],
   "seed": 2851,
   "added": "2026-12-13",
-  "isNew": true,
   "arpStep": 3
  },
  "s039": {
@@ -2596,7 +2572,6 @@
   ],
   "seed": 2888,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.26,
   "bassPat": "walk"
  },
@@ -2663,7 +2638,161 @@
   ],
   "seed": 2925,
   "added": "2026-12-13",
-  "isNew": true,
   "swing": 0.21
+ },
+ "s041": {
+  "title": "켜질 권리",
+  "by": "bin",
+  "key": "G",
+  "mode": "dorian",
+  "bpm": 70,
+  "meter": 3,
+  "inst": {
+   "keys": "cello",
+   "pad": "warm",
+   "bass": "sub",
+   "lead": "cello"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.25,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "6",
+     "5"
+    ],
+    "energy": 0.45,
+    "keys": "block"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "5",
+     "1sus",
+     "1"
+    ],
+    "energy": 0.65,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   2,
+   0,
+   -2,
+   0,
+   4
+  ],
+  "seed": 4111,
+  "added": "2026-12-15",
+  "isNew": true
+ },
+ "s042": {
+  "title": "잠깐만, 3주",
+  "by": "imsi",
+  "key": "D",
+  "mode": "aeolian",
+  "bpm": 74,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "bass": "sub",
+   "drums": "brush",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.3,
+    "keys": "arp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "6",
+     "3",
+     "7"
+    ],
+    "energy": 0.5,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "5",
+     "1",
+     "5sus"
+    ],
+    "energy": 0.65,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "arp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   -1,
+   0,
+   2,
+   0,
+   -1,
+   -3,
+   0
+  ],
+  "seed": 4207,
+  "added": "2026-12-15",
+  "isNew": true,
+  "swing": 0.14,
+  "arpStep": 2,
+  "leadDensity": 2
  }
 }
