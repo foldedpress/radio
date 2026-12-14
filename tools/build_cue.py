@@ -456,7 +456,10 @@ class Builder:
                     if x['k'] == 'song' and cut - x['s'] > 20: x['d'] = round(cut - x['s'], 2); break
                     if x['k'] in ('talk',) and x.get('lines'):
                         keep = [L for L in x['lines'] if x['s'] + L['s'] + L['d'] <= cut]
-                        if keep: x['lines'] = keep; x['d'] = round(keep[-1]['s'] + keep[-1]['d'] + 0.3, 2); continue
+                        if keep:   # 남은 줄은 모두 cut 안에 끝나므로 꼬리 0.3초만 cut에 맞춰 자르고 끝낸다
+                            x['lines'] = keep
+                            x['d'] = min(round(keep[-1]['s'] + keep[-1]['d'] + 0.3, 2), round(cut - x['s'], 2))
+                            break
                     self.items.pop()
                 if not self.items or self.items[-1]['s'] + self.items[-1]['d'] <= cut + 0.05:
                     self.items.append({'s': cut, 'd': 4, 'k': 'chime', 'p': show})
