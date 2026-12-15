@@ -2794,5 +2794,163 @@
   "swing": 0.14,
   "arpStep": 2,
   "leadDensity": 2
+ },
+ "s043": {
+  "title": "기권 한 표",
+  "by": "banhana",
+  "key": "E",
+  "mode": "phrygian",
+  "bpm": 80,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "pluck",
+   "drums": "lofi",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.25,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "1",
+     "7"
+    ],
+    "energy": 0.5,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "6",
+     "7",
+     "1",
+     "2"
+    ],
+    "energy": 0.62,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.18,
+    "keys": "pad"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   0,
+   -2,
+   -3,
+   -2,
+   0,
+   1
+  ],
+  "seed": 4319,
+  "added": "2026-12-16",
+  "isNew": true,
+  "leadDensity": 2
+ },
+ "s044": {
+  "title": "예약 발송 09:00",
+  "by": "ondo",
+  "key": "Bb",
+  "mode": "mixolydian",
+  "bpm": 92,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "7"
+    ],
+    "energy": 0.3,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "7",
+     "4",
+     "1"
+    ],
+    "energy": 0.55,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 16,
+    "prog": [
+     "4",
+     "5",
+     "7",
+     "1sus"
+    ],
+    "energy": 0.68,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "7",
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   2,
+   -1,
+   0,
+   2,
+   0
+  ],
+  "seed": 4402,
+  "added": "2026-12-16",
+  "isNew": true,
+  "swing": 0.18,
+  "leadDensity": 3
  }
 }
