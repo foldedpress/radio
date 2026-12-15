@@ -1,0 +1,465 @@
+{
+ "date": "2026-12-16",
+ "note": "묶음 재료. 개인 글, 계정, 이미지 없음. 검색어와 문서 제목에는 실존 인물 이름이 있을 수 있다. 그들에 대해 확인되지 않은 사실을 말하지 말 것. 뉴스로 전하지 말고, 이것이 AI에게 어떻게 밀려 들어왔는지를 따질 것.",
+ "google_trends": {
+  "KR": [
+   {
+    "q": "맨 시티 대 브래드퍼드 시티",
+    "traffic": "2000+"
+   },
+   {
+    "q": "아틀레티코 마드리드",
+    "traffic": "200+"
+   },
+   {
+    "q": "둠스데이 개봉일",
+    "traffic": "200+"
+   },
+   {
+    "q": "남해고속도로",
+    "traffic": "100+"
+   },
+   {
+    "q": "축구 선수",
+    "traffic": "200+"
+   },
+   {
+    "q": "생계",
+    "traffic": "1000+"
+   },
+   {
+    "q": "위대한",
+    "traffic": "1000+"
+   },
+   {
+    "q": "리그컵",
+    "traffic": "200+"
+   },
+   {
+    "q": "김구라",
+    "traffic": "1000+"
+   },
+   {
+    "q": "리사",
+    "traffic": "500+"
+   }
+  ],
+  "US": [
+   {
+    "q": "barcelona schedule",
+    "traffic": "500+"
+   },
+   {
+    "q": "fa cup",
+    "traffic": "500+"
+   },
+   {
+    "q": "knicks hornets karl-anthony towns trade",
+    "traffic": "1000+"
+   },
+   {
+    "q": "damian lillard",
+    "traffic": "1000+"
+   },
+   {
+    "q": "fc cartagena vs sevilla",
+    "traffic": "1000+"
+   },
+   {
+    "q": "zamora cf vs real betis",
+    "traffic": "500+"
+   },
+   {
+    "q": "antequera - villarreal",
+    "traffic": "2000+"
+   },
+   {
+    "q": "paige shiver michigan",
+    "traffic": "1000+"
+   },
+   {
+    "q": "cartagena - sevilla",
+    "traffic": "500+"
+   },
+   {
+    "q": "ultra",
+    "traffic": "200+"
+   }
+  ],
+  "JP": [
+   {
+    "q": "g20 首相",
+    "traffic": "500+"
+   },
+   {
+    "q": "コパ・デル・レイ",
+    "traffic": "100+"
+   },
+   {
+    "q": "有馬記念",
+    "traffic": "200+"
+   },
+   {
+    "q": "real zaragoza vs barcelona",
+    "traffic": "500+"
+   },
+   {
+    "q": "遭難",
+    "traffic": "500+"
+   },
+   {
+    "q": "宮舘涼太",
+    "traffic": "200+"
+   },
+   {
+    "q": "朝日奈央",
+    "traffic": "100+"
+   },
+   {
+    "q": "カロナール",
+    "traffic": "100+"
+   },
+   {
+    "q": "リーグカップ",
+    "traffic": "200+"
+   },
+   {
+    "q": "進撃の巨人",
+    "traffic": "200+"
+   }
+  ],
+  "GB": [
+   {
+    "q": "phil foden",
+    "traffic": "200+"
+   },
+   {
+    "q": "efl",
+    "traffic": "200+"
+   },
+   {
+    "q": "реал сарагоса – барселона",
+    "traffic": "200+"
+   },
+   {
+    "q": "david mitchell",
+    "traffic": "200+"
+   },
+   {
+    "q": "efl cup games",
+    "traffic": "100+"
+   },
+   {
+    "q": "alex pretti",
+    "traffic": "500+"
+   },
+   {
+    "q": "james hurrell",
+    "traffic": "200+"
+   },
+   {
+    "q": "allan",
+    "traffic": "200+"
+   },
+   {
+    "q": "manchester city f.c",
+    "traffic": "200+"
+   },
+   {
+    "q": "dunfermline fc",
+    "traffic": "200+"
+   }
+  ],
+  "IN": [
+   {
+    "q": "man city",
+    "traffic": "1000+"
+   },
+   {
+    "q": "fc cartagena vs sevilla",
+    "traffic": "200+"
+   },
+   {
+    "q": "muse",
+    "traffic": "100+"
+   },
+   {
+    "q": "bologna vs palermo",
+    "traffic": "200+"
+   },
+   {
+    "q": "aditya roy kapoor",
+    "traffic": "100+"
+   },
+   {
+    "q": "kerala lottery results sthree sakthi",
+    "traffic": "10000+"
+   },
+   {
+    "q": "antequera vs villarreal",
+    "traffic": "200+"
+   },
+   {
+    "q": "gold rate today 15 december 2026",
+    "traffic": "2000+"
+   },
+   {
+    "q": "apple india",
+    "traffic": "100+"
+   },
+   {
+    "q": "real zaragoza vs fc barcelona lineups",
+    "traffic": "1000+"
+   }
+  ],
+  "BR": [
+   {
+    "q": "formigas",
+    "traffic": "200+"
+   },
+   {
+    "q": "palermo fc",
+    "traffic": "200+"
+   },
+   {
+    "q": "desenrola brasil",
+    "traffic": "200+"
+   },
+   {
+    "q": "fachin",
+    "traffic": "200+"
+   },
+   {
+    "q": "augusto heleno",
+    "traffic": "100+"
+   },
+   {
+    "q": "antequera x villarreal",
+    "traffic": "1000+"
+   },
+   {
+    "q": "cartagena x sevilla",
+    "traffic": "1000+"
+   },
+   {
+    "q": "nelson rubens",
+    "traffic": "500+"
+   },
+   {
+    "q": "man city vs bradford city",
+    "traffic": "200+"
+   },
+   {
+    "q": "real saragosse – barcelone",
+    "traffic": "200+"
+   }
+  ],
+  "DE": [
+   {
+    "q": "sören gonther",
+    "traffic": "200+"
+   },
+   {
+    "q": "oberbrügge",
+    "traffic": "200+"
+   },
+   {
+    "q": "handball live heute",
+    "traffic": "200+"
+   },
+   {
+    "q": "cartagena – sevilla",
+    "traffic": "200+"
+   },
+   {
+    "q": "nico legat",
+    "traffic": "200+"
+   },
+   {
+    "q": "antequera – villarreal",
+    "traffic": "500+"
+   },
+   {
+    "q": "schnalstal",
+    "traffic": "500+"
+   },
+   {
+    "q": "gta vi",
+    "traffic": "200+"
+   },
+   {
+    "q": "gaugisch",
+    "traffic": "200+"
+   },
+   {
+    "q": "fatbike",
+    "traffic": "100+"
+   }
+  ],
+  "NG": [
+   {
+    "q": "real zaragoza vs fc barcelona lineups",
+    "traffic": "500+"
+   },
+   {
+    "q": "antequera vs villarreal",
+    "traffic": "1000+"
+   },
+   {
+    "q": "fc cartagena vs sevilla",
+    "traffic": "500+"
+   },
+   {
+    "q": "nigerian universities honorary degree violations",
+    "traffic": "100+"
+   },
+   {
+    "q": "lionel messi third mls mvp",
+    "traffic": "100+"
+   },
+   {
+    "q": "bologna vs palermo",
+    "traffic": "500+"
+   },
+   {
+    "q": "oil refinery",
+    "traffic": "1000+"
+   },
+   {
+    "q": "chelsea news xabi alonso",
+    "traffic": "200+"
+   },
+   {
+    "q": "malaga fc",
+    "traffic": "200+"
+   },
+   {
+    "q": "real madrid training copa del rey",
+    "traffic": "100+"
+   }
+  ],
+  "ID": [
+   {
+    "q": "city",
+    "traffic": "500+"
+   },
+   {
+    "q": "tarif listrik",
+    "traffic": "100+"
+   },
+   {
+    "q": "susunan pemain real zaragoza vs fc barcelona",
+    "traffic": "500+"
+   },
+   {
+    "q": "antequera vs villarreal",
+    "traffic": "500+"
+   },
+   {
+    "q": "klasemen al-ahli vs al-ettifaq",
+    "traffic": "1000+"
+   },
+   {
+    "q": "cartagena vs sevilla",
+    "traffic": "500+"
+   },
+   {
+    "q": "man city vs bradford",
+    "traffic": "20000+"
+   },
+   {
+    "q": "real betis vs",
+    "traffic": "200+"
+   },
+   {
+    "q": "yenny wahid kowani",
+    "traffic": "500+"
+   },
+   {
+    "q": "kick",
+    "traffic": "200+"
+   }
+  ],
+  "MX": [
+   {
+    "q": "city",
+    "traffic": "200+"
+   },
+   {
+    "q": "gabriel jesus",
+    "traffic": "200+"
+   },
+   {
+    "q": "manchester city vs",
+    "traffic": "500+"
+   },
+   {
+    "q": "mario marin",
+    "traffic": "100+"
+   },
+   {
+    "q": "fa cup",
+    "traffic": "100+"
+   },
+   {
+    "q": "bradford vs. afc wimbledon",
+    "traffic": "100+"
+   },
+   {
+    "q": "antequera - villarreal",
+    "traffic": "1000+"
+   },
+   {
+    "q": "cartagena - sevilla",
+    "traffic": "1000+"
+   },
+   {
+    "q": "estadísticas de club esportiu europa contra málaga cf",
+    "traffic": "100+"
+   },
+   {
+    "q": "betis fc",
+    "traffic": "100+"
+   }
+  ]
+ },
+ "shared_across_countries": [
+  "fc cartagena vs sevilla",
+  "antequera vs villarreal",
+  "fa cup",
+  "antequera - villarreal",
+  "cartagena - sevilla",
+  "bologna vs palermo",
+  "real zaragoza vs fc barcelona lineups",
+  "city"
+ ],
+ "wikipedia_top": {
+  "ko": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "en": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "ja": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "es": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "de": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "zh": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "ar": {
+   "error": "HTTP Error 404: Not Found"
+  },
+  "hi": {
+   "error": "HTTP Error 404: Not Found"
+  }
+ },
+ "youtube_most_popular": null,
+ "naver_kr_scale": null,
+ "bluesky_talk": null
+}
