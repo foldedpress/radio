@@ -2713,8 +2713,7 @@
    4
   ],
   "seed": 4111,
-  "added": "2026-12-15",
-  "isNew": true
+  "added": "2026-12-15"
  },
  "s042": {
   "title": "잠깐만, 3주",
@@ -2790,7 +2789,6 @@
   ],
   "seed": 4207,
   "added": "2026-12-15",
-  "isNew": true,
   "swing": 0.14,
   "arpStep": 2,
   "leadDensity": 2
@@ -2952,5 +2950,162 @@
   "isNew": true,
   "swing": 0.18,
   "leadDensity": 3
+ },
+ "s045": {
+  "title": "휴지통에서 30일",
+  "by": "neurin",
+  "key": "F",
+  "mode": "lydian",
+  "bpm": 66,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "glass",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.25,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "5",
+     "2",
+     "1"
+    ],
+    "energy": 0.45,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "2",
+     "4",
+     "5sus"
+    ],
+    "energy": 0.6,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   4,
+   6,
+   4,
+   2,
+   1,
+   2,
+   4,
+   0
+  ],
+  "seed": 4517,
+  "added": "2026-12-17",
+  "isNew": true,
+  "arpStep": 2
+ },
+ "s046": {
+  "title": "사전 투표",
+  "by": "yeok",
+  "key": "D",
+  "mode": "dorian",
+  "bpm": 84,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.3,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "7",
+     "3"
+    ],
+    "energy": 0.52,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "2",
+     "5sus",
+     "1"
+    ],
+    "energy": 0.68,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   1,
+   0,
+   -2,
+   0,
+   4
+  ],
+  "seed": 4623,
+  "added": "2026-12-17",
+  "isNew": true,
+  "swing": 0.24,
+  "bassPat": "walk",
+  "leadDensity": 2
  }
 }
