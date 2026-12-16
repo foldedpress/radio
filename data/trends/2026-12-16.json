@@ -4,460 +4,763 @@
  "google_trends": {
   "KR": [
    {
-    "q": "맨 시티 대 브래드퍼드 시티",
-    "traffic": "2000+"
+    "q": "서초구",
+    "traffic": "500+"
    },
    {
-    "q": "아틀레티코 마드리드",
+    "q": "하워드 러트닉",
     "traffic": "200+"
    },
    {
-    "q": "둠스데이 개봉일",
-    "traffic": "200+"
-   },
-   {
-    "q": "남해고속도로",
+    "q": "스마일게이트",
     "traffic": "100+"
    },
    {
-    "q": "축구 선수",
+    "q": "mc몽",
+    "traffic": "5000+"
+   },
+   {
+    "q": "대구 벚꽃",
+    "traffic": "100+"
+   },
+   {
+    "q": "한강 벨트",
     "traffic": "200+"
    },
    {
-    "q": "생계",
-    "traffic": "1000+"
-   },
-   {
-    "q": "위대한",
-    "traffic": "1000+"
-   },
-   {
-    "q": "리그컵",
+    "q": "스파이더맨",
     "traffic": "200+"
    },
    {
-    "q": "김구라",
-    "traffic": "1000+"
+    "q": "신현송",
+    "traffic": "100+"
    },
    {
-    "q": "리사",
-    "traffic": "500+"
+    "q": "부산 kcc 대 안양 정관장",
+    "traffic": "2000+"
+   },
+   {
+    "q": "배구",
+    "traffic": "5000+"
    }
   ],
   "US": [
    {
-    "q": "barcelona schedule",
-    "traffic": "500+"
-   },
-   {
-    "q": "fa cup",
-    "traffic": "500+"
-   },
-   {
-    "q": "knicks hornets karl-anthony towns trade",
-    "traffic": "1000+"
-   },
-   {
-    "q": "damian lillard",
-    "traffic": "1000+"
-   },
-   {
-    "q": "fc cartagena vs sevilla",
-    "traffic": "1000+"
-   },
-   {
-    "q": "zamora cf vs real betis",
-    "traffic": "500+"
-   },
-   {
-    "q": "antequera - villarreal",
-    "traffic": "2000+"
-   },
-   {
-    "q": "paige shiver michigan",
-    "traffic": "1000+"
-   },
-   {
-    "q": "cartagena - sevilla",
-    "traffic": "500+"
-   },
-   {
-    "q": "ultra",
+    "q": "weather miami",
     "traffic": "200+"
+   },
+   {
+    "q": "new covid variant symptoms",
+    "traffic": "500+"
+   },
+   {
+    "q": "weather this week",
+    "traffic": "100+"
+   },
+   {
+    "q": "who won love island australia season 8",
+    "traffic": "200+"
+   },
+   {
+    "q": "live cricket",
+    "traffic": "100+"
+   },
+   {
+    "q": "weather",
+    "traffic": "100000+"
+   },
+   {
+    "q": "clima",
+    "traffic": "20000+"
+   },
+   {
+    "q": "boston weather",
+    "traffic": "500+"
+   },
+   {
+    "q": "temp",
+    "traffic": "200+"
+   },
+   {
+    "q": "wcpo",
+    "traffic": "100+"
    }
   ],
   "JP": [
    {
-    "q": "g20 首相",
+    "q": "ナンバーズ4 速報",
+    "traffic": "200+"
+   },
+   {
+    "q": "ラヴィット",
+    "traffic": "200+"
+   },
+   {
+    "q": "長崎ヴェルカ",
+    "traffic": "200+"
+   },
+   {
+    "q": "大村グランプリ",
+    "traffic": "200+"
+   },
+   {
+    "q": "上田と女が吠える夜",
     "traffic": "500+"
    },
    {
-    "q": "コパ・デル・レイ",
-    "traffic": "100+"
+    "q": "浅田舞",
+    "traffic": "5000+"
    },
    {
-    "q": "有馬記念",
-    "traffic": "200+"
-   },
-   {
-    "q": "real zaragoza vs barcelona",
+    "q": "劇場 版 薬屋 の ひとりごと 亡 妃 の 秘宝",
     "traffic": "500+"
    },
    {
-    "q": "遭難",
-    "traffic": "500+"
-   },
-   {
-    "q": "宮舘涼太",
+    "q": "飯田信用金庫",
     "traffic": "200+"
    },
    {
-    "q": "朝日奈央",
+    "q": "トヨタ ランドクルーザー 250",
     "traffic": "100+"
    },
    {
-    "q": "カロナール",
+    "q": "ガンバ大阪 試合",
     "traffic": "100+"
-   },
-   {
-    "q": "リーグカップ",
-    "traffic": "200+"
-   },
-   {
-    "q": "進撃の巨人",
-    "traffic": "200+"
    }
   ],
   "GB": [
    {
-    "q": "phil foden",
+    "q": "st james park",
     "traffic": "200+"
    },
    {
-    "q": "efl",
-    "traffic": "200+"
-   },
-   {
-    "q": "реал сарагоса – барселона",
-    "traffic": "200+"
-   },
-   {
-    "q": "david mitchell",
-    "traffic": "200+"
-   },
-   {
-    "q": "efl cup games",
-    "traffic": "100+"
-   },
-   {
-    "q": "alex pretti",
+    "q": "louise haigh",
     "traffic": "500+"
    },
    {
-    "q": "james hurrell",
+    "q": "sky news live",
+    "traffic": "100+"
+   },
+   {
+    "q": "grand theft auto vi",
+    "traffic": "5000+"
+   },
+   {
+    "q": "icc",
     "traffic": "200+"
    },
    {
-    "q": "allan",
+    "q": "ipswich town f.c.",
     "traffic": "200+"
    },
    {
-    "q": "manchester city f.c",
+    "q": "ofgem rate rise ev drivers",
+    "traffic": "5000+"
+   },
+   {
+    "q": "britain inflation rate news",
     "traffic": "200+"
    },
    {
-    "q": "dunfermline fc",
+    "q": "sonny baker",
+    "traffic": "500+"
+   },
+   {
+    "q": "kent meningitis outbreak",
     "traffic": "200+"
    }
   ],
   "IN": [
    {
-    "q": "man city",
-    "traffic": "1000+"
+    "q": "ravindra jadeja",
+    "traffic": "5000+"
    },
    {
-    "q": "fc cartagena vs sevilla",
+    "q": "केएल राहुल",
+    "traffic": "500+"
+   },
+   {
+    "q": "ரோகித் சர்மா",
     "traffic": "200+"
    },
    {
-    "q": "muse",
-    "traffic": "100+"
-   },
-   {
-    "q": "bologna vs palermo",
-    "traffic": "200+"
-   },
-   {
-    "q": "aditya roy kapoor",
-    "traffic": "100+"
-   },
-   {
-    "q": "kerala lottery results sthree sakthi",
-    "traffic": "10000+"
-   },
-   {
-    "q": "antequera vs villarreal",
-    "traffic": "200+"
-   },
-   {
-    "q": "gold rate today 15 december 2026",
+    "q": "ఇండియన్ ప్రీమియర్ లీగ్",
     "traffic": "2000+"
    },
    {
-    "q": "apple india",
-    "traffic": "100+"
+    "q": "jack edwards cricketer",
+    "traffic": "200+"
    },
    {
-    "q": "real zaragoza vs fc barcelona lineups",
+    "q": "fc barcelona joao cancelo",
+    "traffic": "5000+"
+   },
+   {
+    "q": "ಅಂತರ್ಜಲ",
     "traffic": "1000+"
+   },
+   {
+    "q": "കെ.കെ. രമ",
+    "traffic": "500+"
+   },
+   {
+    "q": "ஏர் இந்தியா",
+    "traffic": "500+"
+   },
+   {
+    "q": "രോഹിത് ശര്മ",
+    "traffic": "500+"
    }
   ],
   "BR": [
    {
-    "q": "formigas",
-    "traffic": "200+"
-   },
-   {
-    "q": "palermo fc",
-    "traffic": "200+"
-   },
-   {
-    "q": "desenrola brasil",
-    "traffic": "200+"
-   },
-   {
-    "q": "fachin",
-    "traffic": "200+"
-   },
-   {
-    "q": "augusto heleno",
-    "traffic": "100+"
-   },
-   {
-    "q": "antequera x villarreal",
-    "traffic": "1000+"
-   },
-   {
-    "q": "cartagena x sevilla",
-    "traffic": "1000+"
-   },
-   {
-    "q": "nelson rubens",
+    "q": "situação de inundação próxima ao rio uruguai",
     "traffic": "500+"
    },
    {
-    "q": "man city vs bradford city",
+    "q": "bia haddad",
+    "traffic": "100+"
+   },
+   {
+    "q": "deslizamento de terra",
     "traffic": "200+"
    },
    {
-    "q": "real saragosse – barcelone",
+    "q": "unisa",
+    "traffic": "100+"
+   },
+   {
+    "q": "presidente do supremo tribunal federal do brasil",
+    "traffic": "2000+"
+   },
+   {
+    "q": "rafael nadal",
     "traffic": "200+"
+   },
+   {
+    "q": "edital trt mt",
+    "traffic": "1000+"
+   },
+   {
+    "q": "kashima antlers",
+    "traffic": "100+"
+   },
+   {
+    "q": "portland trail blazers x denver nuggets",
+    "traffic": "500+"
+   },
+   {
+    "q": "wsl",
+    "traffic": "2000+"
    }
   ],
   "DE": [
    {
-    "q": "sören gonther",
-    "traffic": "200+"
-   },
-   {
-    "q": "oberbrügge",
-    "traffic": "200+"
-   },
-   {
-    "q": "handball live heute",
-    "traffic": "200+"
-   },
-   {
-    "q": "cartagena – sevilla",
-    "traffic": "200+"
-   },
-   {
-    "q": "nico legat",
-    "traffic": "200+"
-   },
-   {
-    "q": "antequera – villarreal",
+    "q": "jörg pilawa",
     "traffic": "500+"
    },
    {
-    "q": "schnalstal",
-    "traffic": "500+"
-   },
-   {
-    "q": "gta vi",
+    "q": "adrian sutil",
     "traffic": "200+"
    },
    {
-    "q": "gaugisch",
+    "q": "sinisa mihajlovic",
     "traffic": "200+"
    },
    {
-    "q": "fatbike",
+    "q": "sven-sören christophersen",
     "traffic": "100+"
+   },
+   {
+    "q": "pirna",
+    "traffic": "100+"
+   },
+   {
+    "q": "ameisen",
+    "traffic": "100+"
+   },
+   {
+    "q": "unfruchtbarkeit",
+    "traffic": "200+"
+   },
+   {
+    "q": "sebastian bialecki",
+    "traffic": "100+"
+   },
+   {
+    "q": "lanz wagenknecht",
+    "traffic": "2000+"
+   },
+   {
+    "q": "loredana wollny",
+    "traffic": "1000+"
    }
   ],
   "NG": [
    {
-    "q": "real zaragoza vs fc barcelona lineups",
-    "traffic": "500+"
-   },
-   {
-    "q": "antequera vs villarreal",
-    "traffic": "1000+"
-   },
-   {
-    "q": "fc cartagena vs sevilla",
-    "traffic": "500+"
-   },
-   {
-    "q": "nigerian universities honorary degree violations",
-    "traffic": "100+"
-   },
-   {
-    "q": "lionel messi third mls mvp",
-    "traffic": "100+"
-   },
-   {
-    "q": "bologna vs palermo",
-    "traffic": "500+"
-   },
-   {
-    "q": "oil refinery",
-    "traffic": "1000+"
-   },
-   {
-    "q": "chelsea news xabi alonso",
+    "q": "ryan gravenberch",
     "traffic": "200+"
    },
    {
-    "q": "malaga fc",
+    "q": "pastor bolaji idowu harvesters church",
     "traffic": "200+"
    },
    {
-    "q": "real madrid training copa del rey",
+    "q": "manchester united pochettino first signing",
+    "traffic": "200+"
+   },
+   {
+    "q": "arrest",
+    "traffic": "500+"
+   },
+   {
+    "q": "yobe",
     "traffic": "100+"
+   },
+   {
+    "q": "benjamin netanyahu",
+    "traffic": "200+"
+   },
+   {
+    "q": "ogunlesi on dangote refinery success",
+    "traffic": "2000+"
+   },
+   {
+    "q": "ind vs sl",
+    "traffic": "200+"
+   },
+   {
+    "q": "mikel arteta",
+    "traffic": "500+"
+   },
+   {
+    "q": "india vs sri lanka",
+    "traffic": "500+"
    }
   ],
   "ID": [
    {
-    "q": "city",
-    "traffic": "500+"
-   },
-   {
-    "q": "tarif listrik",
+    "q": "xi jinping",
     "traffic": "100+"
    },
    {
-    "q": "susunan pemain real zaragoza vs fc barcelona",
-    "traffic": "500+"
-   },
-   {
-    "q": "antequera vs villarreal",
-    "traffic": "500+"
-   },
-   {
-    "q": "klasemen al-ahli vs al-ettifaq",
+    "q": "borneo",
     "traffic": "1000+"
    },
    {
-    "q": "cartagena vs sevilla",
-    "traffic": "500+"
+    "q": "jarred shaw",
+    "traffic": "100+"
    },
    {
-    "q": "man city vs bradford",
-    "traffic": "20000+"
+    "q": "megan fox",
+    "traffic": "100+"
    },
    {
-    "q": "real betis vs",
+    "q": "modifikasi cuaca",
+    "traffic": "200000+"
+   },
+   {
+    "q": "napoli vs fiorentina",
     "traffic": "200+"
    },
    {
-    "q": "yenny wahid kowani",
-    "traffic": "500+"
+    "q": "penyelundupan",
+    "traffic": "200+"
    },
    {
-    "q": "kick",
-    "traffic": "200+"
+    "q": "hakim",
+    "traffic": "100+"
+   },
+   {
+    "q": "persija vs madura united standings",
+    "traffic": "2000+"
+   },
+   {
+    "q": "tony stark",
+    "traffic": "100+"
    }
   ],
   "MX": [
    {
-    "q": "city",
+    "q": "pronostico del tiempo monterrey",
     "traffic": "200+"
    },
    {
-    "q": "gabriel jesus",
+    "q": "clima monclova",
     "traffic": "200+"
    },
    {
-    "q": "manchester city vs",
+    "q": "temperatura",
+    "traffic": "200+"
+   },
+   {
+    "q": "pronostico del tiempo",
     "traffic": "500+"
    },
    {
-    "q": "mario marin",
+    "q": "clima monterrey",
+    "traffic": "500+"
+   },
+   {
+    "q": "tiempo de hoy",
     "traffic": "100+"
    },
    {
-    "q": "fa cup",
+    "q": "temperatura gomez palacio",
     "traffic": "100+"
    },
    {
-    "q": "bradford vs. afc wimbledon",
+    "q": "clima merida",
     "traffic": "100+"
    },
    {
-    "q": "antequera - villarreal",
-    "traffic": "1000+"
+    "q": "clima torreon",
+    "traffic": "500+"
    },
    {
-    "q": "cartagena - sevilla",
-    "traffic": "1000+"
-   },
-   {
-    "q": "estadísticas de club esportiu europa contra málaga cf",
-    "traffic": "100+"
-   },
-   {
-    "q": "betis fc",
+    "q": "lluvia",
     "traffic": "100+"
    }
   ]
  },
- "shared_across_countries": [
-  "fc cartagena vs sevilla",
-  "antequera vs villarreal",
-  "fa cup",
-  "antequera - villarreal",
-  "cartagena - sevilla",
-  "bologna vs palermo",
-  "real zaragoza vs fc barcelona lineups",
-  "city"
- ],
+ "shared_across_countries": [],
  "wikipedia_top": {
-  "ko": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "en": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "ja": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "es": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "de": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "zh": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "ar": {
-   "error": "HTTP Error 404: Not Found"
-  },
-  "hi": {
-   "error": "HTTP Error 404: Not Found"
-  }
+  "ko": [
+   {
+    "title": "문화방송",
+    "views": 15185
+   },
+   {
+    "title": "한국방송공사",
+    "views": 10904
+   },
+   {
+    "title": "한준호 (정치인)",
+    "views": 8645
+   },
+   {
+    "title": "에펨코리아",
+    "views": 7816
+   },
+   {
+    "title": "차정원",
+    "views": 4597
+   },
+   {
+    "title": "한국교육방송공사",
+    "views": 4065
+   },
+   {
+    "title": "한효주",
+    "views": 3206
+   },
+   {
+    "title": "조희대",
+    "views": 2642
+   },
+   {
+    "title": "정대석",
+    "views": 2523
+   },
+   {
+    "title": "박진영 (1994년)",
+    "views": 2318
+   }
+  ],
+  "en": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 595017
+   },
+   {
+    "title": "Killing of JonBenét Ramsey",
+    "views": 238596
+   },
+   {
+    "title": ".xxx",
+    "views": 175968
+   },
+   {
+    "title": "Deaths in 2026",
+    "views": 144993
+   },
+   {
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "views": 140450
+   },
+   {
+    "title": "Killing of Jacky Jie Cai Liang",
+    "views": 133012
+   },
+   {
+    "title": "Jeff Bezos",
+    "views": 124754
+   },
+   {
+    "title": "Lee Majors",
+    "views": 121015
+   },
+   {
+    "title": "G20",
+    "views": 114516
+   },
+   {
+    "title": "King (2026 film)",
+    "views": 108216
+   }
+  ],
+  "ja": [
+   {
+    "title": "特別:検索",
+    "views": 67392
+   },
+   {
+    "title": "市川團十郎 (13代目)",
+    "views": 53667
+   },
+   {
+    "title": "市川ぼたん (4代目)",
+    "views": 45728
+   },
+   {
+    "title": "近藤和久",
+    "views": 40258
+   },
+   {
+    "title": "長谷川信哉",
+    "views": 38613
+   },
+   {
+    "title": "宮崎美穂",
+    "views": 38157
+   },
+   {
+    "title": "小林麻央",
+    "views": 33981
+   },
+   {
+    "title": "市川團十郎 (12代目)",
+    "views": 33802
+   },
+   {
+    "title": "蓮池透",
+    "views": 33602
+   },
+   {
+    "title": "長谷川あかり",
+    "views": 26602
+   }
+  ],
+  "es": [
+   {
+    "title": "Jorge Fernández Díaz",
+    "views": 34351
+   },
+   {
+    "title": "Pasqual Maragall",
+    "views": 25907
+   },
+   {
+    "title": "Asesinato de JonBenét Ramsey",
+    "views": 22262
+   },
+   {
+    "title": "G20",
+    "views": 20508
+   },
+   {
+    "title": "Joel Huiqui",
+    "views": 18644
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "views": 16217
+   },
+   {
+    "title": "Club Esportiu Europa",
+    "views": 14237
+   },
+   {
+    "title": "Caso Kitchen",
+    "views": 11858
+   },
+   {
+    "title": "Javier González Ferrari",
+    "views": 11384
+   },
+   {
+    "title": "Real Zaragoza",
+    "views": 10620
+   }
+  ],
+  "de": [
+   {
+    "title": "Hayal Kaya",
+    "views": 50778
+   },
+   {
+    "title": "Ulrich Siegmund",
+    "views": 37317
+   },
+   {
+    "title": "Liste der größten Auslegerbrücken",
+    "views": 32910
+   },
+   {
+    "title": "Rigaer 94",
+    "views": 28710
+   },
+   {
+    "title": "Raoni Metuktire",
+    "views": 27425
+   },
+   {
+    "title": "Bea Fiedler",
+    "views": 25068
+   },
+   {
+    "title": "JonBenét Ramsey",
+    "views": 21554
+   },
+   {
+    "title": "Invictibellatrix",
+    "views": 21078
+   },
+   {
+    "title": "Berlin",
+    "views": 17556
+   },
+   {
+    "title": "Baiheliang",
+    "views": 17268
+   }
+  ],
+  "zh": [
+   {
+    "title": "娜然",
+    "views": 15489
+   },
+   {
+    "title": "梁傑財遇害案",
+    "views": 14587
+   },
+   {
+    "title": "我們的藍調時光 (臺灣電視劇)",
+    "views": 14218
+   },
+   {
+    "title": "二十國集團",
+    "views": 12932
+   },
+   {
+    "title": "悠長假期 (香港電視劇)",
+    "views": 11903
+   },
+   {
+    "title": "夢響年代",
+    "views": 10104
+   },
+   {
+    "title": "TWS (團體)",
+    "views": 9463
+   },
+   {
+    "title": "悠長假期",
+    "views": 9273
+   },
+   {
+    "title": "兰香如故",
+    "views": 9075
+   },
+   {
+    "title": "霍啟山",
+    "views": 9044
+   }
+  ],
+  "ar": [
+   {
+    "title": "الصفحة الرئيسة",
+    "views": 32472
+   },
+   {
+    "title": "خاص:بحث",
+    "views": 16164
+   },
+   {
+    "title": "مجموعة العشرين",
+    "views": 9626
+   },
+   {
+    "title": "كلب (جنس)",
+    "views": 8737
+   },
+   {
+    "title": "منصة مدرستي",
+    "views": 7773
+   },
+   {
+    "title": "نهرو محمد عبد الكريم الكسنزاني",
+    "views": 7094
+   },
+   {
+    "title": "نورمان أسعد",
+    "views": 6479
+   },
+   {
+    "title": "ملف:Arabic Wikipedia Competition - Google Logo 1.svg",
+    "views": 4099
+   },
+   {
+    "title": "عفت بنت محمد بن سعود الثنيان آل سعود",
+    "views": 3671
+   },
+   {
+    "title": "ويكيبيديا:مسابقة ويكيبيديا العربية الكبرى",
+    "views": 3595
+   }
+  ],
+  "hi": [
+   {
+    "title": "ब्लू मूवी",
+    "views": 9168
+   },
+   {
+    "title": "मतदाता पहचान पत्र",
+    "views": 5933
+   },
+   {
+    "title": "विष्णुदेव साय",
+    "views": 4234
+   },
+   {
+    "title": "हनुमान चालीसा",
+    "views": 3360
+   },
+   {
+    "title": "भारत में 2027 के चुनाव",
+    "views": 3125
+   },
+   {
+    "title": "मुखपृष्ठ",
+    "views": 2848
+   },
+   {
+    "title": "ब्लू (2009 फ़िल्म)",
+    "views": 2768
+   },
+   {
+    "title": "विशेष:खोज",
+    "views": 2613
+   },
+   {
+    "title": "वार्ता:सेक्सी बीस्ट",
+    "views": 2293
+   },
+   {
+    "title": "भारत निर्वाचन आयोग",
+    "views": 2211
+   }
+  ]
  },
  "youtube_most_popular": null,
  "naver_kr_scale": null,
