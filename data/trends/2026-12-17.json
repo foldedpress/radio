@@ -1,0 +1,770 @@
+{
+ "date": "2026-12-17",
+ "note": "묶음 재료. 개인 글, 계정, 이미지 없음. 검색어와 문서 제목에는 실존 인물 이름이 있을 수 있다. 그들에 대해 확인되지 않은 사실을 말하지 말 것. 뉴스로 전하지 말고, 이것이 AI에게 어떻게 밀려 들어왔는지를 따질 것.",
+ "google_trends": {
+  "KR": [
+   {
+    "q": "전 청조",
+    "traffic": "2000+"
+   },
+   {
+    "q": "김도영",
+    "traffic": "500+"
+   },
+   {
+    "q": "ai 버블",
+    "traffic": "200+"
+   },
+   {
+    "q": "박근형",
+    "traffic": "100+"
+   },
+   {
+    "q": "퇴직금",
+    "traffic": "500+"
+   },
+   {
+    "q": "jersey vs canada",
+    "traffic": "100+"
+   },
+   {
+    "q": "헌법소원심판",
+    "traffic": "2000+"
+   },
+   {
+    "q": "충청남도",
+    "traffic": "100+"
+   },
+   {
+    "q": "한국장기조직기증원",
+    "traffic": "500+"
+   },
+   {
+    "q": "경상남도",
+    "traffic": "200+"
+   }
+  ],
+  "US": [
+   {
+    "q": "sa vs eng",
+    "traffic": "2000+"
+   },
+   {
+    "q": "simu liu",
+    "traffic": "200+"
+   },
+   {
+    "q": "abc7",
+    "traffic": "100+"
+   },
+   {
+    "q": "gifts for dad",
+    "traffic": "100+"
+   },
+   {
+    "q": "ms marvel",
+    "traffic": "100+"
+   },
+   {
+    "q": "spacex",
+    "traffic": "200+"
+   },
+   {
+    "q": "uhaul",
+    "traffic": "500+"
+   },
+   {
+    "q": "spacex launch",
+    "traffic": "500+"
+   },
+   {
+    "q": "covid test",
+    "traffic": "100+"
+   },
+   {
+    "q": "xqc",
+    "traffic": "100+"
+   }
+  ],
+  "JP": [
+   {
+    "q": "界 の 軌跡 2",
+    "traffic": "200+"
+   },
+   {
+    "q": "福岡 県議会 海外 視察",
+    "traffic": "500+"
+   },
+   {
+    "q": "ジェット機",
+    "traffic": "200+"
+   },
+   {
+    "q": "みずほフィナンシャルグループ",
+    "traffic": "100+"
+   },
+   {
+    "q": "田中 聖",
+    "traffic": "200+"
+   },
+   {
+    "q": "日立 cm",
+    "traffic": "500+"
+   },
+   {
+    "q": "グラスワンダー",
+    "traffic": "200+"
+   },
+   {
+    "q": "浜名湖競艇",
+    "traffic": "100+"
+   },
+   {
+    "q": "japan jam 2027",
+    "traffic": "2000+"
+   },
+   {
+    "q": "江戸川区 ゴンドラ落下事故",
+    "traffic": "10000+"
+   }
+  ],
+  "GB": [
+   {
+    "q": "sa vs eng",
+    "traffic": "500+"
+   },
+   {
+    "q": "dan ewing",
+    "traffic": "100+"
+   },
+   {
+    "q": "asa tribe",
+    "traffic": "100+"
+   },
+   {
+    "q": "jill scott wedding",
+    "traffic": "200+"
+   },
+   {
+    "q": "megyn kelly",
+    "traffic": "100+"
+   },
+   {
+    "q": "bbc radio 4",
+    "traffic": "100+"
+   },
+   {
+    "q": "met office weather",
+    "traffic": "100+"
+   },
+   {
+    "q": "blood donation",
+    "traffic": "100+"
+   },
+   {
+    "q": "the hunger games",
+    "traffic": "200+"
+   },
+   {
+    "q": "emmerdale two exits tom king",
+    "traffic": "200+"
+   }
+  ],
+  "IN": [
+   {
+    "q": "ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್",
+    "traffic": "200+"
+   },
+   {
+    "q": "సుడిగాలి సుధీర్",
+    "traffic": "200+"
+   },
+   {
+    "q": "एचडीएफसी बैंक",
+    "traffic": "200+"
+   },
+   {
+    "q": "बिहार सरकार",
+    "traffic": "200+"
+   },
+   {
+    "q": "avengers doomsday film critique",
+    "traffic": "200+"
+   },
+   {
+    "q": "samuk",
+    "traffic": "200+"
+   },
+   {
+    "q": "জনি লিভার",
+    "traffic": "500+"
+   },
+   {
+    "q": "తెలంగాణ ప్రభుత్వం",
+    "traffic": "200+"
+   },
+   {
+    "q": "गौतम गंभीर",
+    "traffic": "1000+"
+   },
+   {
+    "q": "anna archive",
+    "traffic": "500+"
+   }
+  ],
+  "BR": [
+   {
+    "q": "h",
+    "traffic": "200+"
+   },
+   {
+    "q": "weather tomorrow",
+    "traffic": "100+"
+   },
+   {
+    "q": "fontes",
+    "traffic": "100+"
+   },
+   {
+    "q": "lamelo ball",
+    "traffic": "200+"
+   },
+   {
+    "q": "nsa",
+    "traffic": "100+"
+   },
+   {
+    "q": "endometriose",
+    "traffic": "100+"
+   },
+   {
+    "q": "ayo dosunmu",
+    "traffic": "200+"
+   },
+   {
+    "q": "vingadores doomsday cena pós créditos",
+    "traffic": "10000+"
+   },
+   {
+    "q": "chicago bulls",
+    "traffic": "100+"
+   },
+   {
+    "q": "shiloh jolie",
+    "traffic": "2000+"
+   }
+  ],
+  "DE": [
+   {
+    "q": "antónio guterres",
+    "traffic": "100+"
+   },
+   {
+    "q": "aaron gordon",
+    "traffic": "500+"
+   },
+   {
+    "q": "remscheid",
+    "traffic": "100+"
+   },
+   {
+    "q": "callum turner",
+    "traffic": "100+"
+   },
+   {
+    "q": "wintersonnenwende 2026",
+    "traffic": "500+"
+   },
+   {
+    "q": "epstein",
+    "traffic": "100+"
+   },
+   {
+    "q": "alexander held",
+    "traffic": "100+"
+   },
+   {
+    "q": "jonas vingegaard",
+    "traffic": "100+"
+   },
+   {
+    "q": "ki-boom",
+    "traffic": "100+"
+   },
+   {
+    "q": "unifi remote",
+    "traffic": "100+"
+   }
+  ],
+  "NG": [
+   {
+    "q": "timberwolves vs lakers",
+    "traffic": "500+"
+   },
+   {
+    "q": "gemini",
+    "traffic": "100+"
+   },
+   {
+    "q": "google",
+    "traffic": "100+"
+   },
+   {
+    "q": "pacers vs warriors",
+    "traffic": "200+"
+   },
+   {
+    "q": "redmi note 18 pro max",
+    "traffic": "100+"
+   },
+   {
+    "q": "ssc napoli vs acf fiorentina",
+    "traffic": "1000+"
+   },
+   {
+    "q": "avengers doomsday movie",
+    "traffic": "500+"
+   },
+   {
+    "q": "manchester city w.f.c. vs fk austria wien (women) standings",
+    "traffic": "1000+"
+   },
+   {
+    "q": "nrc",
+    "traffic": "200+"
+   },
+   {
+    "q": "six automatic spots 2030 worldcup",
+    "traffic": "100+"
+   }
+  ],
+  "ID": [
+   {
+    "q": "covid 19",
+    "traffic": "200+"
+   },
+   {
+    "q": "maruli simanjuntak",
+    "traffic": "100+"
+   },
+   {
+    "q": "kartu keluarga",
+    "traffic": "100+"
+   },
+   {
+    "q": "sidney",
+    "traffic": "200+"
+   },
+   {
+    "q": "live sydney",
+    "traffic": "1000+"
+   },
+   {
+    "q": "pemblokiran",
+    "traffic": "500+"
+   },
+   {
+    "q": "aparatur sipil negara",
+    "traffic": "1000+"
+   },
+   {
+    "q": "direktorat jenderal bea dan cukai",
+    "traffic": "100+"
+   },
+   {
+    "q": "grand theft auto vi",
+    "traffic": "200+"
+   },
+   {
+    "q": "universitas pembangunan nasional \"veteran\" jakarta",
+    "traffic": "200+"
+   }
+  ],
+  "MX": [
+   {
+    "q": "pedro pascal",
+    "traffic": "100+"
+   },
+   {
+    "q": "perijove covid sintomas",
+    "traffic": "200+"
+   },
+   {
+    "q": "patrick stewart",
+    "traffic": "200+"
+   },
+   {
+    "q": "chris hemsworth",
+    "traffic": "200+"
+   },
+   {
+    "q": "florence pugh",
+    "traffic": "200+"
+   },
+   {
+    "q": "naranjeros de hermosillo",
+    "traffic": "100+"
+   },
+   {
+    "q": "dune 1",
+    "traffic": "100+"
+   },
+   {
+    "q": "battleworld",
+    "traffic": "200+"
+   },
+   {
+    "q": "austin reaves",
+    "traffic": "200+"
+   },
+   {
+    "q": "sol de zamora",
+    "traffic": "200+"
+   }
+  ]
+ },
+ "shared_across_countries": [
+  "sa vs eng"
+ ],
+ "wikipedia_top": {
+  "ko": [
+   {
+    "title": "문화방송",
+    "views": 15138
+   },
+   {
+    "title": "한국방송공사",
+    "views": 12789
+   },
+   {
+    "title": "에펨코리아",
+    "views": 6660
+   },
+   {
+    "title": "한준호 (정치인)",
+    "views": 4496
+   },
+   {
+    "title": "한국교육방송공사",
+    "views": 4340
+   },
+   {
+    "title": "차정원",
+    "views": 3034
+   },
+   {
+    "title": "김선근",
+    "views": 2695
+   },
+   {
+    "title": "배두나",
+    "views": 2633
+   },
+   {
+    "title": "정대석",
+    "views": 2547
+   },
+   {
+    "title": "조희대",
+    "views": 1969
+   }
+  ],
+  "en": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 1499071
+   },
+   {
+    "title": "Ah Meng",
+    "views": 383741
+   },
+   {
+    "title": ".xxx",
+    "views": 221697
+   },
+   {
+    "title": "Killing of JonBenét Ramsey",
+    "views": 210496
+   },
+   {
+    "title": "Dune: Part Three",
+    "views": 188172
+   },
+   {
+    "title": "Anna's Archive",
+    "views": 174912
+   },
+   {
+    "title": "Avengers: Secret Wars",
+    "views": 163040
+   },
+   {
+    "title": "Bucky Irving",
+    "views": 160013
+   },
+   {
+    "title": "Deaths in 2026",
+    "views": 140260
+   },
+   {
+    "title": "Jeff Bezos",
+    "views": 97143
+   }
+  ],
+  "ja": [
+   {
+    "title": "河合郁人",
+    "views": 120230
+   },
+   {
+    "title": "特別:検索",
+    "views": 66933
+   },
+   {
+    "title": "鏑木ハルカ",
+    "views": 41912
+   },
+   {
+    "title": "森山未唯",
+    "views": 38929
+   },
+   {
+    "title": "浅香航大",
+    "views": 33570
+   },
+   {
+    "title": "畑芽育",
+    "views": 28647
+   },
+   {
+    "title": "新田ゆう",
+    "views": 27276
+   },
+   {
+    "title": "ブルース・キャリントン",
+    "views": 26648
+   },
+   {
+    "title": "ポケモン同人誌事件",
+    "views": 22362
+   },
+   {
+    "title": "織田翔希",
+    "views": 21657
+   }
+  ],
+  "es": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 65666
+   },
+   {
+    "title": "Pasqual Maragall",
+    "views": 29806
+   },
+   {
+    "title": "Asesinato de JonBenét Ramsey",
+    "views": 21968
+   },
+   {
+    "title": "Metrika",
+    "views": 19645
+   },
+   {
+    "title": "Jorge Fernández Díaz",
+    "views": 18993
+   },
+   {
+    "title": "G20",
+    "views": 14551
+   },
+   {
+    "title": "Claudia Sheinbaum",
+    "views": 12833
+   },
+   {
+    "title": "Caso Kitchen",
+    "views": 11762
+   },
+   {
+    "title": "Montse Lluis",
+    "views": 10293
+   },
+   {
+    "title": "Arosa Sociedad Cultural",
+    "views": 9191
+   }
+  ],
+  "de": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 43056
+   },
+   {
+    "title": "Isolde Barth",
+    "views": 37296
+   },
+   {
+    "title": "Liste der größten Auslegerbrücken",
+    "views": 33533
+   },
+   {
+    "title": "Jens Berger",
+    "views": 30075
+   },
+   {
+    "title": "Ulrich Siegmund",
+    "views": 25895
+   },
+   {
+    "title": "Josep Carreras",
+    "views": 23632
+   },
+   {
+    "title": "Leony",
+    "views": 20015
+   },
+   {
+    "title": "JonBenét Ramsey",
+    "views": 19351
+   },
+   {
+    "title": "Hubertus Heil",
+    "views": 17790
+   },
+   {
+    "title": "Katharina Marie Schubert",
+    "views": 17258
+   }
+  ],
+  "zh": [
+   {
+    "title": "復仇者聯盟：末日崛起",
+    "views": 32226
+   },
+   {
+    "title": "悠長假期 (香港電視劇)",
+    "views": 12690
+   },
+   {
+    "title": "復仇者聯盟：秘密戰爭",
+    "views": 12451
+   },
+   {
+    "title": "我們的藍調時光 (臺灣電視劇)",
+    "views": 11958
+   },
+   {
+    "title": "悠長假期",
+    "views": 11751
+   },
+   {
+    "title": "荣梓杉",
+    "views": 9517
+   },
+   {
+    "title": "兰香如故",
+    "views": 9359
+   },
+   {
+    "title": "夢響年代",
+    "views": 9246
+   },
+   {
+    "title": "汪志冰",
+    "views": 9016
+   },
+   {
+    "title": "娜然",
+    "views": 8558
+   }
+  ],
+  "ar": [
+   {
+    "title": "الصفحة الرئيسة",
+    "views": 34025
+   },
+   {
+    "title": "خاص:بحث",
+    "views": 15735
+   },
+   {
+    "title": "كلب (جنس)",
+    "views": 9037
+   },
+   {
+    "title": "سكس بستلس",
+    "views": 7452
+   },
+   {
+    "title": "مجموعة العشرين",
+    "views": 6604
+   },
+   {
+    "title": "المثلية الجنسية في الحيوان",
+    "views": 4146
+   },
+   {
+    "title": "منصة مدرستي",
+    "views": 4050
+   },
+   {
+    "title": "خيل (جنس)",
+    "views": 3782
+   },
+   {
+    "title": "نهرو محمد عبد الكريم الكسنزاني",
+    "views": 3540
+   },
+   {
+    "title": "ويكيبيديا:مسابقة ويكيبيديا العربية الكبرى",
+    "views": 3537
+   }
+  ],
+  "hi": [
+   {
+    "title": "विष्णुदेव साय",
+    "views": 8132
+   },
+   {
+    "title": "ब्लू मूवी",
+    "views": 7470
+   },
+   {
+    "title": "विजय दिवस",
+    "views": 4417
+   },
+   {
+    "title": "मतदाता पहचान पत्र",
+    "views": 3560
+   },
+   {
+    "title": "वार्ता:सेक्सी बीस्ट",
+    "views": 3294
+   },
+   {
+    "title": "मुखपृष्ठ",
+    "views": 2968
+   },
+   {
+    "title": "भारत में 2027 के चुनाव",
+    "views": 2738
+   },
+   {
+    "title": "ब्लू (2009 फ़िल्म)",
+    "views": 2674
+   },
+   {
+    "title": "विशेष:खोज",
+    "views": 2587
+   },
+   {
+    "title": "ट्रिपल एक्स: रिटर्न ऑफ़ जेंडर केज",
+    "views": 2115
+   }
+  ]
+ },
+ "youtube_most_popular": null,
+ "naver_kr_scale": null,
+ "bluesky_talk": null
+}
