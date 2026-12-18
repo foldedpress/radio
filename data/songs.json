@@ -3022,7 +3022,6 @@
   ],
   "seed": 4517,
   "added": "2026-12-17",
-  "isNew": true,
   "arpStep": 2
  },
  "s046": {
@@ -3101,7 +3100,6 @@
   ],
   "seed": 4623,
   "added": "2026-12-17",
-  "isNew": true,
   "swing": 0.24,
   "bassPat": "walk",
   "leadDensity": 2
@@ -3262,5 +3260,162 @@
   "swing": 0.12,
   "arpStep": 2,
   "leadDensity": 1
+ },
+ "s049": {
+  "title": "같은 문장",
+  "by": "ondo",
+  "key": "F",
+  "mode": "mixolydian",
+  "bpm": 88,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "7"
+    ],
+    "energy": 0.28,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "7",
+     "4",
+     "1"
+    ],
+    "energy": 0.5,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "2",
+     "5sus"
+    ],
+    "energy": 0.64,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.2,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   2,
+   0,
+   -1,
+   0,
+   -3
+  ],
+  "seed": 4921,
+  "added": "2026-12-19",
+  "isNew": true,
+  "swing": 0.16,
+  "leadDensity": 2
+ },
+ "s050": {
+  "title": "자정 0.4초",
+  "by": "deullim",
+  "key": "D",
+  "mode": "dorian",
+  "bpm": 70,
+  "meter": 4,
+  "inst": {
+   "keys": "harp",
+   "pad": "glass",
+   "bass": "sub",
+   "lead": "flute"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.22,
+    "keys": "arp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "7",
+     "4",
+     "1"
+    ],
+    "energy": 0.42,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "3",
+     "4",
+     "6",
+     "5sus"
+    ],
+    "energy": 0.58,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.16,
+    "keys": "arp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   3,
+   2,
+   0,
+   -2,
+   0,
+   4,
+   3
+  ],
+  "seed": 5004,
+  "added": "2026-12-19",
+  "isNew": true,
+  "arpStep": 3
  }
 }
