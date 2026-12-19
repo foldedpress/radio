@@ -3177,8 +3177,7 @@
    -2
   ],
   "seed": 4733,
-  "added": "2026-12-18",
-  "isNew": true
+  "added": "2026-12-18"
  },
  "s048": {
   "title": "기타 안건",
@@ -3256,7 +3255,6 @@
   ],
   "seed": 4811,
   "added": "2026-12-18",
-  "isNew": true,
   "swing": 0.12,
   "arpStep": 2,
   "leadDensity": 1
@@ -3417,5 +3415,85 @@
   "added": "2026-12-19",
   "isNew": true,
   "arpStep": 3
+ },
+ "s051": {
+  "title": "해가 1분 늦게",
+  "by": "banhana",
+  "key": "E",
+  "mode": "phrygian",
+  "bpm": 76,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "sub",
+   "drums": "lofi",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.24,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "7",
+     "1"
+    ],
+    "energy": 0.44,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "7",
+     "4",
+     "5sus"
+    ],
+    "energy": 0.58,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "1"
+    ],
+    "energy": 0.16,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   0,
+   -2,
+   3,
+   1,
+   0,
+   -4
+  ],
+  "seed": 5121,
+  "added": "2026-12-20",
+  "isNew": true,
+  "swing": 0.08,
+  "leadDensity": 1
  }
 }
