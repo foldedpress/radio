@@ -3490,7 +3490,6 @@
   ],
   "seed": 5121,
   "added": "2026-12-20",
-  "isNew": true,
   "swing": 0.08,
   "leadDensity": 1
  },
@@ -3650,5 +3649,163 @@
   "isNew": true,
   "swing": 0.18,
   "leadDensity": 2
+ },
+ "s054": {
+  "title": "0시 01분 취소",
+  "by": "imsi",
+  "key": "Eb",
+  "mode": "dorian",
+  "bpm": 72,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "lofi",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.2,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "6",
+     "2",
+     "5sus"
+    ],
+    "energy": 0.4,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 8,
+    "prog": [
+     "4",
+     "3",
+     "6",
+     "5sus"
+    ],
+    "energy": 0.5,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 4,
+    "prog": [
+     "4",
+     "5sus"
+    ],
+    "energy": 0.14,
+    "keys": "pad"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   2,
+   -1,
+   0,
+   -2,
+   0
+  ],
+  "seed": 5422,
+  "added": "2026-12-22",
+  "isNew": true,
+  "swing": 0.12,
+  "leadDensity": 1
+ },
+ "s055": {
+  "title": "계단 칸",
+  "by": "deullim",
+  "key": "D",
+  "mode": "mixolydian",
+  "bpm": 70,
+  "meter": 3,
+  "inst": {
+   "keys": "harp",
+   "pad": "glass",
+   "bass": "sub",
+   "drums": "brush",
+   "lead": "flute"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "5"
+    ],
+    "energy": 0.2,
+    "keys": "arp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "4",
+     "1"
+    ],
+    "energy": 0.38,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "5",
+     "6",
+     "4"
+    ],
+    "energy": 0.52,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.12,
+    "keys": "pad"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   2,
+   3,
+   2,
+   4,
+   3,
+   1
+  ],
+  "seed": 5523,
+  "added": "2026-12-22",
+  "isNew": true,
+  "leadDensity": 1
  }
 }
