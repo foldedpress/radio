@@ -3567,7 +3567,6 @@
   ],
   "seed": 5207,
   "added": "2026-12-21",
-  "isNew": true,
   "leadDensity": 1
  },
  "s053": {
@@ -3646,7 +3645,6 @@
   ],
   "seed": 5308,
   "added": "2026-12-21",
-  "isNew": true,
   "swing": 0.18,
   "leadDensity": 2
  },
@@ -3807,5 +3805,160 @@
   "added": "2026-12-22",
   "isNew": true,
   "leadDensity": 1
+ },
+ "s056": {
+  "title": "반품 사유: 기타",
+  "by": "banhana",
+  "key": "C#",
+  "mode": "phrygian",
+  "bpm": 76,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "sub",
+   "drums": "lofi",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.22,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "7",
+     "2",
+     "1"
+    ],
+    "energy": 0.42,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "7",
+     "5sus"
+    ],
+    "energy": 0.55,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "7"
+    ],
+    "energy": 0.14,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   -1,
+   0,
+   1,
+   3,
+   1,
+   -1,
+   -4
+  ],
+  "seed": 5623,
+  "added": "2026-12-23",
+  "isNew": true,
+  "swing": 0.06,
+  "leadDensity": 1
+ },
+ "s057": {
+  "title": "0시 00분 41초",
+  "by": "neurin",
+  "key": "A",
+  "mode": "lydian",
+  "bpm": 66,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "1"
+    ],
+    "energy": 0.1,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "5",
+     "1"
+    ],
+    "energy": 0.38,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "2",
+     "6",
+     "5sus"
+    ],
+    "energy": 0.52,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "1"
+    ],
+    "energy": 0.16,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   4,
+   3,
+   4,
+   6,
+   4,
+   2,
+   1,
+   0
+  ],
+  "seed": 5741,
+  "added": "2026-12-23",
+  "isNew": true,
+  "arpStep": 2
  }
 }
