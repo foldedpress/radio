@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-23",
+ "note": "묶음 재료. 개인 글, 계정, 이미지 없음. 검색어와 문서 제목에는 실존 인물 이름이 있을 수 있다. 그들에 대해 확인되지 않은 사실을 말하지 말 것. 뉴스로 전하지 말고, 이것이 AI에게 어떻게 밀려 들어왔는지를 따질 것.",
+ "google_trends": {
+  "KR": [
+   {
+    "q": "충남 혁신 도시",
+    "traffic": "1000+"
+   },
+   {
+    "q": "김수현",
+    "traffic": "500+"
+   },
+   {
+    "q": "그랜드 테프트 오토 vi",
+    "traffic": "500+"
+   },
+   {
+    "q": "파면",
+    "traffic": "2000+"
+   },
+   {
+    "q": "군용 수송기",
+    "traffic": "200+"
+   },
+   {
+    "q": "한국은행 기준금리",
+    "traffic": "200+"
+   },
+   {
+    "q": "대전광역시",
+    "traffic": "200+"
+   },
+   {
+    "q": "헌혈",
+    "traffic": "2000+"
+   },
+   {
+    "q": "warriors vs mavericks",
+    "traffic": "200+"
+   },
+   {
+    "q": "김용빈",
+    "traffic": "2000+"
+   }
+  ],
+  "US": [
+   {
+    "q": "paul atreides",
+    "traffic": "500+"
+   },
+   {
+    "q": "pregnancy",
+    "traffic": "1000+"
+   },
+   {
+    "q": "natal",
+    "traffic": "100+"
+   },
+   {
+    "q": "namor",
+    "traffic": "100+"
+   },
+   {
+    "q": "weather springfield mo",
+    "traffic": "500+"
+   },
+   {
+    "q": "apple security flaw",
+    "traffic": "2000+"
+   },
+   {
+    "q": "jack",
+    "traffic": "500+"
+   },
+   {
+    "q": "silksong steelslayer",
+    "traffic": "200+"
+   },
+   {
+    "q": "morez johnson jr.",
+    "traffic": "500+"
+   },
+   {
+    "q": "ralph fiennes",
+    "traffic": "200+"
+   }
+  ],
+  "JP": [
+   {
+    "q": "栗原陵矢",
+    "traffic": "200+"
+   },
+   {
+    "q": "ラヴィット!",
+    "traffic": "100+"
+   },
+   {
+    "q": "浜田雅功",
+    "traffic": "200+"
+   },
+   {
+    "q": "みずほフィナンシャルグループ",
+    "traffic": "200+"
+   },
+   {
+    "q": "門脇誠",
+    "traffic": "100+"
+   },
+   {
+    "q": "三浦淳宏",
+    "traffic": "200+"
+   },
+   {
+    "q": "ios 脆弱 性",
+    "traffic": "500+"
+   },
+   {
+    "q": "鈴木福",
+    "traffic": "1000+"
+   },
+   {
+    "q": "年末ジャンボ",
+    "traffic": "2000+"
+   },
+   {
+    "q": "ショウナン ガレオン",
+    "traffic": "1000+"
+   }
+  ],
+  "GB": [
+   {
+    "q": "bbc news uk",
+    "traffic": "500+"
+   },
+   {
+    "q": "christmas eve eve",
+    "traffic": "200+"
+   },
+   {
+    "q": "john wayne",
+    "traffic": "100+"
+   },
+   {
+    "q": "morrisons",
+    "traffic": "5000+"
+   },
+   {
+    "q": "sigourney weaver",
+    "traffic": "500+"
+   },
+   {
+    "q": "costa",
+    "traffic": "200+"
+   },
+   {
+    "q": "daily record",
+    "traffic": "100+"
+   },
+   {
+    "q": "darts results",
+    "traffic": "10000+"
+   },
+   {
+    "q": "lily collins",
+    "traffic": "200+"
+   },
+   {
+    "q": "bruce willis",
+    "traffic": "200+"
+   }
+  ],
+  "IN": [
+   {
+    "q": "ராஜ்மோகன்",
+    "traffic": "2000+"
+   },
+   {
+    "q": "anil ambani",
+    "traffic": "200+"
+   },
+   {
+    "q": "आज तक",
+    "traffic": "2000+"
+   },
+   {
+    "q": "நீர்",
+    "traffic": "500+"
+   },
+   {
+    "q": "வருண் சக்கரவர்த்தி",
+    "traffic": "200+"
+   },
+   {
+    "q": "kospi",
+    "traffic": "1000+"
+   },
+   {
+    "q": "meteorite",
+    "traffic": "200+"
+   },
+   {
+    "q": "christmas eve cold supermoon",
+    "traffic": "1000+"
+   },
+   {
+    "q": "अवकाश",
+    "traffic": "1000+"
+   },
+   {
+    "q": "nayara petrol price",
+    "traffic": "200+"
+   }
+  ],
+  "BR": [
+   {
+    "q": "79",
+    "traffic": "100+"
+   },
+   {
+    "q": "gui santos",
+    "traffic": "200+"
+   },
+   {
+    "q": "mercado da bola 2027",
+    "traffic": "200+"
+   },
+   {
+    "q": "cooper flagg",
+    "traffic": "2000+"
+   },
+   {
+    "q": "patrick stewart",
+    "traffic": "100+"
+   },
+   {
+    "q": "litoral",
+    "traffic": "100+"
+   },
+   {
+    "q": "bam margera",
+    "traffic": "200+"
+   },
+   {
+    "q": "aday mara",
+    "traffic": "100+"
+   },
+   {
+    "q": "isaiah joe",
+    "traffic": "100+"
+   },
+   {
+    "q": "navidad",
+    "traffic": "500+"
+   }
+  ],
+  "DE": [
+   {
+    "q": "a9",
+    "traffic": "2000+"
+   },
+   {
+    "q": "velbert",
+    "traffic": "100+"
+   },
+   {
+    "q": "sigourney weaver",
+    "traffic": "100+"
+   },
+   {
+    "q": "michael manousakis",
+    "traffic": "100+"
+   },
+   {
+    "q": "lohnsteuer",
+    "traffic": "500+"
+   },
+   {
+    "q": "christkindlmarkt",
+    "traffic": "100+"
+   },
+   {
+    "q": "lidl",
+    "traffic": "2000+"
+   },
+   {
+    "q": "robert redford",
+    "traffic": "100+"
+   },
+   {
+    "q": "международный валютный фонд",
+    "traffic": "200+"
+   },
+   {
+    "q": "fall rebecca reusch",
+    "traffic": "5000+"
+   }
+  ],
+  "NG": [
+   {
+    "q": "femi otedola",
+    "traffic": "200+"
+   },
+   {
+    "q": "travel visa",
+    "traffic": "500+"
+   },
+   {
+    "q": "rodri",
+    "traffic": "100+"
+   },
+   {
+    "q": "warriors vs mavericks",
+    "traffic": "500+"
+   },
+   {
+    "q": "thunder vs pistons",
+    "traffic": "200+"
+   },
+   {
+    "q": "clint eastwood",
+    "traffic": "2000+"
+   },
+   {
+    "q": "nrc",
+    "traffic": "100+"
+   },
+   {
+    "q": "christmas 2026",
+    "traffic": "20000+"
+   },
+   {
+    "q": "united bank for africa",
+    "traffic": "1000+"
+   },
+   {
+    "q": "paul scholes",
+    "traffic": "100+"
+   }
+  ],
+  "ID": [
+   {
+    "q": "ronaldo",
+    "traffic": "1000+"
+   },
+   {
+    "q": "live sydney",
+    "traffic": "500+"
+   },
+   {
+    "q": "peringkat",
+    "traffic": "1000+"
+   },
+   {
+    "q": "brandin podziemski",
+    "traffic": "100+"
+   },
+   {
+    "q": "dieng",
+    "traffic": "100+"
+   },
+   {
+    "q": "meteorite",
+    "traffic": "200+"
+   },
+   {
+    "q": "bts jakarta",
+    "traffic": "200+"
+   },
+   {
+    "q": "buruh",
+    "traffic": "500+"
+   },
+   {
+    "q": "megawati hangestri pertiwi",
+    "traffic": "500+"
+   },
+   {
+    "q": "komisi pemberantasan korupsi republik indonesia",
+    "traffic": "500+"
+   }
+  ],
+  "MX": [
+   {
+    "q": "flores",
+    "traffic": "100+"
+   },
+   {
+    "q": "coronavirus mers cov",
+    "traffic": "200+"
+   },
+   {
+    "q": "sorteos lotería nacional",
+    "traffic": "200+"
+   },
+   {
+    "q": "max christie",
+    "traffic": "100+"
+   },
+   {
+    "q": "morez johnson jr.",
+    "traffic": "100+"
+   },
+   {
+    "q": "charles bassey",
+    "traffic": "100+"
+   },
+   {
+    "q": "daniel gafford",
+    "traffic": "100+"
+   },
+   {
+    "q": "brandin podziemski",
+    "traffic": "200+"
+   },
+   {
+    "q": "temperatura",
+    "traffic": "500+"
+   },
+   {
+    "q": "yaxel lendeborg",
+    "traffic": "200+"
+   }
+  ]
+ },
+ "shared_across_countries": [
+  "warriors vs mavericks",
+  "morez johnson jr.",
+  "sigourney weaver",
+  "meteorite",
+  "brandin podziemski"
+ ],
+ "wikipedia_top": {
+  "ko": [
+   {
+    "title": "문화방송",
+    "views": 13846
+   },
+   {
+    "title": "한국방송공사",
+    "views": 12438
+   },
+   {
+    "title": "한국교육방송공사",
+    "views": 8059
+   },
+   {
+    "title": "조희대",
+    "views": 7895
+   },
+   {
+    "title": "동지",
+    "views": 5266
+   },
+   {
+    "title": "장나라",
+    "views": 4762
+   },
+   {
+    "title": "정유미 (1983년)",
+    "views": 4132
+   },
+   {
+    "title": "에일리",
+    "views": 3944
+   },
+   {
+    "title": "정유미 (1984년)",
+    "views": 3800
+   },
+   {
+    "title": "서영교",
+    "views": 2238
+   }
+  ],
+  "en": [
+   {
+    "title": "Avengers: Doomsday",
+    "views": 723906
+   },
+   {
+    "title": "Tommy DeVito (American football)",
+    "views": 241253
+   },
+   {
+    "title": "Dune: Part Three",
+    "views": 230553
+   },
+   {
+    "title": ".xxx",
+    "views": 203577
+   },
+   {
+    "title": "Frankie Valli",
+    "views": 186284
+   },
+   {
+    "title": "The Legend of Zelda (film)",
+    "views": 183252
+   },
+   {
+    "title": "Richard Portnow",
+    "views": 158334
+   },
+   {
+    "title": "Deaths in 2026",
+    "views": 146975
+   },
+   {
+    "title": "XXX: Return of Xander Cage",
+    "views": 138081
+   },
+   {
+    "title": "XXXX (beer)",
+    "views": 121973
+   }
+  ],
+  "ja": [
+   {
+    "title": "特別:検索",
+    "views": 60952
+   },
+   {
+    "title": "東郷青児",
+    "views": 55482
+   },
+   {
+    "title": "藏内勇夫",
+    "views": 50256
+   },
+   {
+    "title": "中林里茉",
+    "views": 45183
+   },
+   {
+    "title": "岡田眞澄",
+    "views": 38503
+   },
+   {
+    "title": "豪快キャプテン",
+    "views": 32072
+   },
+   {
+    "title": "岡田朋峰",
+    "views": 30544
+   },
+   {
+    "title": "ちゃんぴおんず",
+    "views": 29081
+   },
+   {
+    "title": "三浦綺羅",
+    "views": 28046
+   },
+   {
+    "title": "マット・ウォールナー",
+    "views": 27716
+   }
+  ],
+  "es": [
+   {
+    "title": "Cayetana Álvarez de Toledo",
+    "views": 140449
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "views": 30817
+   },
+   {
+    "title": "Deva Cassel",
+    "views": 18453
+   },
+   {
+    "title": "Sorteo Extraordinario de Navidad",
+    "views": 17241
+   },
+   {
+    "title": "Marquesado de Casa Fuerte",
+    "views": 15419
+   },
+   {
+    "title": "Colegio de San Ildefonso (Madrid)",
+    "views": 13552
+   },
+   {
+    "title": "Carlos Tevez",
+    "views": 13514
+   },
+   {
+    "title": "Francisca Toledo Echegaray",
+    "views": 12959
+   },
+   {
+    "title": "Mane de la Parra",
+    "views": 11632
+   },
+   {
+    "title": "Monica Bellucci",
+    "views": 10288
+   }
+  ],
+  "de": [
+   {
+    "title": "Cholera",
+    "views": 49279
+   },
+   {
+    "title": "Charité (Fernsehserie)",
+    "views": 41188
+   },
+   {
+    "title": "George Michael",
+    "views": 34869
+   },
+   {
+    "title": "Liste der größten Auslegerbrücken",
+    "views": 33429
+   },
+   {
+    "title": "Julia Roberts",
+    "views": 28539
+   },
+   {
+    "title": "Pretty Woman",
+    "views": 25073
+   },
+   {
+    "title": "Michael Jackson",
+    "views": 24494
+   },
+   {
+    "title": "PDC World Darts Championship 2027",
+    "views": 23625
+   },
+   {
+    "title": "Richard Gere",
+    "views": 23205
+   },
+   {
+    "title": "Johann Friedrich Dieffenbach",
+    "views": 19455
+   }
+  ],
+  "zh": [
+   {
+    "title": "復仇者聯盟：末日崛起",
+    "views": 14889
+   },
+   {
+    "title": "冬至",
+    "views": 14430
+   },
+   {
+    "title": "羅皓誼",
+    "views": 13423
+   },
+   {
+    "title": "台南雙警遇襲命案",
+    "views": 11183
+   },
+   {
+    "title": "夢響年代",
+    "views": 9334
+   },
+   {
+    "title": "兰香如故",
+    "views": 8137
+   },
+   {
+    "title": "我們的藍調時光 (臺灣電視劇)",
+    "views": 7818
+   },
+   {
+    "title": "警是個大佬",
+    "views": 7268
+   },
+   {
+    "title": "六四事件",
+    "views": 6438
+   },
+   {
+    "title": "习近平",
+    "views": 5803
+   }
+  ],
+  "ar": [
+   {
+    "title": "محمد منير",
+    "views": 52240
+   },
+   {
+    "title": "سكس بستلس",
+    "views": 51026
+   },
+   {
+    "title": "الصفحة الرئيسة",
+    "views": 40941
+   },
+   {
+    "title": "ناريمان عبد الكريم",
+    "views": 28396
+   },
+   {
+    "title": "خاص:بحث",
+    "views": 17896
+   },
+   {
+    "title": "نجلاء بدر",
+    "views": 13268
+   },
+   {
+    "title": "محمد الزواهرة",
+    "views": 11925
+   },
+   {
+    "title": "كلب (جنس)",
+    "views": 8531
+   },
+   {
+    "title": "عبد الكريم القواسمي",
+    "views": 7961
+   },
+   {
+    "title": "منصة مدرستي",
+    "views": 5760
+   }
+  ],
+  "hi": [
+   {
+    "title": "ब्लू मूवी",
+    "views": 8037
+   },
+   {
+    "title": "भारत में 2027 के चुनाव",
+    "views": 3544
+   },
+   {
+    "title": "हनुमान चालीसा",
+    "views": 3526
+   },
+   {
+    "title": "श्रीनिवास रामानुजन्",
+    "views": 3313
+   },
+   {
+    "title": "अनुसंधान",
+    "views": 3117
+   },
+   {
+    "title": "मुखपृष्ठ",
+    "views": 2935
+   },
+   {
+    "title": "प्रीति जिंटा की फिल्में",
+    "views": 2791
+   },
+   {
+    "title": "ब्लू (2009 फ़िल्म)",
+    "views": 2655
+   },
+   {
+    "title": "वार्ता:सेक्सी बीस्ट",
+    "views": 2490
+   },
+   {
+    "title": "विशेष:खोज",
+    "views": 2349
+   }
+  ]
+ },
+ "youtube_most_popular": null,
+ "naver_kr_scale": null,
+ "bluesky_talk": null
+}
