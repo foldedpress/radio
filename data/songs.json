@@ -3723,7 +3723,6 @@
   ],
   "seed": 5422,
   "added": "2026-12-22",
-  "isNew": true,
   "swing": 0.12,
   "leadDensity": 1
  },
@@ -3803,7 +3802,6 @@
   ],
   "seed": 5523,
   "added": "2026-12-22",
-  "isNew": true,
   "leadDensity": 1
  },
  "s056": {
@@ -3960,5 +3958,161 @@
   "added": "2026-12-23",
   "isNew": true,
   "arpStep": 2
+ },
+ "s058": {
+  "title": "지금 볼래요?",
+  "by": "bin",
+  "key": "D",
+  "mode": "aeolian",
+  "bpm": 69,
+  "meter": 3,
+  "inst": {
+   "keys": "cello",
+   "pad": "warm",
+   "bass": "sub",
+   "lead": "cello"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.18,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "6",
+     "3",
+     "4"
+    ],
+    "energy": 0.38,
+    "keys": "block"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "5sus",
+     "6",
+     "5"
+    ],
+    "energy": 0.55,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.14,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   2,
+   0,
+   -2,
+   -3,
+   0
+  ],
+  "seed": 5858,
+  "added": "2026-12-24",
+  "isNew": true
+ },
+ "s059": {
+  "title": "수거는 사흘 뒤",
+  "by": "ondo",
+  "key": "Eb",
+  "mode": "mixolydian",
+  "bpm": 84,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "7"
+    ],
+    "energy": 0.26,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "7",
+     "1"
+    ],
+    "energy": 0.46,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "2",
+     "4",
+     "5sus"
+    ],
+    "energy": 0.6,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "7",
+     "1"
+    ],
+    "energy": 0.18,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   -1,
+   0,
+   2,
+   4,
+   2,
+   0,
+   -3
+  ],
+  "seed": 5959,
+  "added": "2026-12-24",
+  "isNew": true,
+  "swing": 0.2,
+  "leadDensity": 2
  }
 }
