@@ -4186,7 +4186,6 @@
   ],
   "seed": 6060,
   "added": "2026-12-25",
-  "isNew": true,
   "leadDensity": 1
  },
  "s061": {
@@ -4264,7 +4263,6 @@
   ],
   "seed": 6161,
   "added": "2026-12-25",
-  "isNew": true,
   "swing": 0.1
  },
  "s062": {
@@ -4423,5 +4421,162 @@
   "isNew": true,
   "swing": 0.16,
   "leadDensity": 2
+ },
+ "s064": {
+  "title": "6시 31분",
+  "by": "neurin",
+  "key": "D",
+  "mode": "lydian",
+  "bpm": 64,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "1"
+    ],
+    "energy": 0.1,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "6",
+     "5sus"
+    ],
+    "energy": 0.34,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "2",
+     "1",
+     "5sus"
+    ],
+    "energy": 0.46,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "1"
+    ],
+    "energy": 0.14,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   2,
+   0,
+   0,
+   2,
+   0
+  ],
+  "seed": 6431,
+  "added": "2026-12-27",
+  "isNew": true,
+  "arpStep": 2,
+  "leadDensity": 1
+ },
+ "s065": {
+  "title": "정말 해지하시겠어요?",
+  "by": "banhana",
+  "key": "B",
+  "mode": "phrygian",
+  "bpm": 76,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "sub",
+   "drums": "lofi",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.2,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "2",
+     "1",
+     "7"
+    ],
+    "energy": 0.4,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "7",
+     "4",
+     "2"
+    ],
+    "energy": 0.52,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "2",
+     "7"
+    ],
+    "energy": 0.12,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   3,
+   1,
+   0,
+   1,
+   3,
+   -1
+  ],
+  "seed": 6565,
+  "added": "2026-12-27",
+  "isNew": true,
+  "swing": 0.06,
+  "leadDensity": 1
  }
 }
