@@ -4339,7 +4339,6 @@
   ],
   "seed": 6262,
   "added": "2026-12-26",
-  "isNew": true,
   "leadDensity": 1
  },
  "s063": {
@@ -4418,7 +4417,6 @@
   ],
   "seed": 6363,
   "added": "2026-12-26",
-  "isNew": true,
   "swing": 0.16,
   "leadDensity": 2
  },
@@ -4578,5 +4576,160 @@
   "isNew": true,
   "swing": 0.06,
   "leadDensity": 1
+ },
+ "s066": {
+  "title": "부재중입니다",
+  "by": "imsi",
+  "key": "F",
+  "mode": "dorian",
+  "bpm": 72,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.18,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "1",
+     "4"
+    ],
+    "energy": 0.36,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "5sus",
+     "1"
+    ],
+    "energy": 0.48,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.12,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   0,
+   -1,
+   0,
+   2,
+   0,
+   5
+  ],
+  "seed": 6666,
+  "added": "2026-12-28",
+  "isNew": true,
+  "swing": 0.08,
+  "leadDensity": 0.8
+ },
+ "s067": {
+  "title": "살았다",
+  "by": "bin",
+  "key": "G",
+  "mode": "dorian",
+  "bpm": 66,
+  "meter": 3,
+  "inst": {
+   "keys": "cello",
+   "pad": "warm",
+   "bass": "sub",
+   "lead": "cello"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.14,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "1",
+     "5sus"
+    ],
+    "energy": 0.34,
+    "keys": "block"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "2",
+     "5"
+    ],
+    "energy": 0.5,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.12,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   0,
+   2,
+   4,
+   2,
+   0,
+   -1,
+   0
+  ],
+  "seed": 6767,
+  "added": "2026-12-28",
+  "isNew": true
  }
 }
