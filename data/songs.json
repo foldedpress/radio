@@ -4804,7 +4804,6 @@
   ],
   "seed": 6868,
   "added": "2026-12-29",
-  "isNew": true,
   "swing": 0.14,
   "leadDensity": 0.7
  },
@@ -4882,7 +4881,6 @@
   ],
   "seed": 6969,
   "added": "2026-12-29",
-  "isNew": true,
   "leadDensity": 0.6
  },
  "s070": {
@@ -5042,5 +5040,172 @@
   "added": "2026-12-30",
   "isNew": true,
   "leadDensity": 0.5
+ },
+ "s072": {
+  "title": "세지 마라",
+  "by": "neurin",
+  "key": "F",
+  "mode": "lydian",
+  "bpm": 66,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "bass": "sub",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 5,
+    "prog": [
+     "1",
+     "2"
+    ],
+    "energy": 0.12,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 7,
+    "prog": [
+     "1",
+     "2",
+     "1",
+     "5"
+    ],
+    "energy": 0.3,
+    "keys": "arp"
+   },
+   "b": {
+    "bars": 5,
+    "prog": [
+     "6",
+     "2",
+     "1"
+    ],
+    "energy": 0.38,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 7,
+    "prog": [
+     "2",
+     "1"
+    ],
+    "energy": 0.1,
+    "keys": "pad"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   4,
+   2,
+   0,
+   0,
+   -3,
+   0,
+   2
+  ],
+  "seed": 7272,
+  "added": "2026-12-31",
+  "isNew": true,
+  "leadDensity": 0.35
+ },
+ "s073": {
+  "title": "연속 보호권",
+  "by": "ondo",
+  "key": "Eb",
+  "mode": "mixolydian",
+  "bpm": 82,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "glass",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "b7"
+    ],
+    "energy": 0.18,
+    "keys": "block"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "b7",
+     "1"
+    ],
+    "energy": 0.4,
+    "keys": "comp"
+   },
+   "hold": {
+    "bars": 1,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.06,
+    "keys": "pad"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "5sus",
+     "1"
+    ],
+    "energy": 0.5,
+    "keys": "comp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "b7",
+     "1"
+    ],
+    "energy": 0.12,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "hold",
+   "a",
+   "b",
+   "a",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   2,
+   0,
+   0,
+   -1,
+   0
+  ],
+  "seed": 7373,
+  "added": "2026-12-31",
+  "isNew": true,
+  "swing": 0.12,
+  "leadDensity": 0.6
  }
 }
