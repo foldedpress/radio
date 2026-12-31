@@ -4959,7 +4959,6 @@
   ],
   "seed": 7070,
   "added": "2026-12-30",
-  "isNew": true,
   "swing": 0.05,
   "leadDensity": 0.8
  },
@@ -5038,7 +5037,6 @@
   ],
   "seed": 7171,
   "added": "2026-12-30",
-  "isNew": true,
   "leadDensity": 0.5
  },
  "s072": {
@@ -5207,5 +5205,85 @@
   "isNew": true,
   "swing": 0.12,
   "leadDensity": 0.6
+ },
+ "s074": {
+  "title": "내일로 옮김",
+  "by": "imsi",
+  "key": "D",
+  "mode": "dorian",
+  "bpm": 76,
+  "meter": 4,
+  "inst": {
+   "keys": "piano",
+   "pad": "warm",
+   "bass": "sub",
+   "drums": "lofi",
+   "lead": "reed"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.16,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 14,
+    "prog": [
+     "1",
+     "4",
+     "6",
+     "5sus"
+    ],
+    "energy": 0.36,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 10,
+    "prog": [
+     "4",
+     "5",
+     "1",
+     "6"
+    ],
+    "energy": 0.46,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "5sus"
+    ],
+    "energy": 0.1,
+    "keys": "pad"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   3,
+   2,
+   0,
+   -2,
+   0,
+   -3
+  ],
+  "seed": 7474,
+  "added": "2027-01-01",
+  "isNew": true,
+  "swing": 0.06,
+  "leadDensity": 0.55
  }
 }
