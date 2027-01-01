@@ -5114,7 +5114,6 @@
   ],
   "seed": 7272,
   "added": "2026-12-31",
-  "isNew": true,
   "leadDensity": 0.35
  },
  "s073": {
@@ -5202,7 +5201,6 @@
   ],
   "seed": 7373,
   "added": "2026-12-31",
-  "isNew": true,
   "swing": 0.12,
   "leadDensity": 0.6
  },
@@ -5285,5 +5283,181 @@
   "isNew": true,
   "swing": 0.06,
   "leadDensity": 0.55
+ },
+ "s075": {
+  "title": "99+",
+  "by": "yeok",
+  "key": "Bb",
+  "mode": "dorian",
+  "bpm": 86,
+  "meter": 4,
+  "inst": {
+   "keys": "epiano",
+   "pad": "warm",
+   "bass": "pluck",
+   "drums": "brush",
+   "lead": "bell"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1",
+     "4"
+    ],
+    "energy": 0.2,
+    "keys": "comp"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "2",
+     "5sus"
+    ],
+    "energy": 0.4,
+    "keys": "comp"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "4",
+     "5",
+     "1",
+     "6"
+    ],
+    "energy": 0.48,
+    "keys": "comp"
+   },
+   "ding": {
+    "bars": 1,
+    "prog": [
+     "5sus"
+    ],
+    "energy": 0.22,
+    "keys": "block"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.14,
+    "keys": "comp"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "ding",
+   "a",
+   "b",
+   "out"
+  ],
+  "motif": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   2,
+   0,
+   -2
+  ],
+  "seed": 7575,
+  "added": "2027-01-02",
+  "isNew": true,
+  "swing": 0.14,
+  "leadDensity": 0.4
+ },
+ "s076": {
+  "title": "점심까지 1",
+  "by": "deullim",
+  "key": "A",
+  "mode": "mixolydian",
+  "bpm": 72,
+  "meter": 3,
+  "inst": {
+   "keys": "harp",
+   "pad": "glass",
+   "bass": "sub",
+   "lead": "flute"
+  },
+  "sections": {
+   "in": {
+    "bars": 4,
+    "prog": [
+     "1"
+    ],
+    "energy": 0.12,
+    "keys": "pad"
+   },
+   "a": {
+    "bars": 16,
+    "prog": [
+     "1",
+     "4",
+     "1",
+     "5sus"
+    ],
+    "energy": 0.3,
+    "keys": "pad"
+   },
+   "b": {
+    "bars": 12,
+    "prog": [
+     "6",
+     "4",
+     "2",
+     "5sus"
+    ],
+    "energy": 0.38,
+    "keys": "pad"
+   },
+   "answer": {
+    "bars": 10,
+    "prog": [
+     "4",
+     "5",
+     "1"
+    ],
+    "energy": 0.36,
+    "keys": "arp"
+   },
+   "out": {
+    "bars": 6,
+    "prog": [
+     "4",
+     "1"
+    ],
+    "energy": 0.1,
+    "keys": "block"
+   }
+  },
+  "form": [
+   "in",
+   "a",
+   "b",
+   "a",
+   "answer",
+   "out"
+  ],
+  "motif": [
+   0,
+   2,
+   4,
+   2,
+   0,
+   -1,
+   0,
+   0
+  ],
+  "seed": 7676,
+  "added": "2027-01-02",
+  "isNew": true,
+  "leadDensity": 0.5
  }
 }
